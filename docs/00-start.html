@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Publish your first site with Chulapa · Chulapa</title>
+    <link rel="canonical" href="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start">
+    <meta property="og:url" content="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start">
+    <meta name="description" content="Create a blog from the template, change its title and edit a sample article, then open your published website.">
+    <meta property="og:description" content="Create a blog from the template, change its title and edit a sample article, then open your published website.">
+    <meta property="og:title" content="Publish your first site with Chulapa · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start#webpage",
+            "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start",
+            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Publish your first site with Chulapa",
+            "description": "Create a blog from the template, change its title and edit a sample article, then open your published website.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png"
+            },
+            "breadcrumb": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://dieghernan.github.io/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "https://dieghernan.github.io/chulapa2-test-docs/docs"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Publish your first site with Chulapa"
+              }
+            ]
+          },
+          {
+            "@type": "CreativeWorkSeries",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-first-site",
+            "name": "First-site guide",
+            "hasPart": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start#webpage" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/59-photo-page-tutorial#webpage" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="https://dieghernan.github.io/chulapa2-test-docs/">
+            <img src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link active fw-bold" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item active" href="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start" aria-current="page"><span>Start here</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
+        <div class="container py-7">
+          <div class="row justify-content-center">
+            <div class="col-12">
+              <h1 class="fs-5xl">Publish your first site with <span class="chulapa">Chulapa</span></h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle fs-2xl">See your own blog online using only your browser</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/docs">Docs</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start">Publish your first site with Chulapa</a></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5">
+            <p>By the end of this tutorial, you will open a public blog with your own site title
+and an edited article. Use the supplied example throughout; you can choose colors
+and add photographs after publishing.</p><h2 id="start-with-the-github-template">Start with the GitHub template<a href="#start-with-the-github-template" class="chulapa-heading-anchor" title="Permalink to Start with the GitHub template"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Start with the GitHub template</span></a></h2>
+
+<p>Sign in to a free <a href="https://github.com/signup">GitHub account</a> and use your browser,
+preferably on a computer. No software installation is needed.
+The <a href="https://dieghernan.github.io/chulapa-101/"><span class="chulapa">Chulapa</span> 101 example</a>
+shows the blog you will personalize.</p>
+
+<p class="alert alert-warning p-3 mx-2 mb-3">Your copy will be public. Do not add passwords, private photographs or other
+information you do not want to share.</p><h3 id="1-create-your-site">1. Create your site<a href="#1-create-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Create your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Create your site</span></a></h3>
+
+<p><a href="https://github.com/dieghernan/chulapa-101/generate">Open the template</a>.
+In <strong>Repository name</strong>, enter <code class="language-plaintext highlighter-rouge">my-blog</code>, choose <strong>Public</strong> and create the repository.
+A repository is the folder containing your site’s files on GitHub.</p>
+
+<p><strong>Check:</strong> the repository belongs to your account and shows a list of files.</p><h3 id="2-enable-publishing">2. Enable publishing<a href="#2-enable-publishing" class="chulapa-heading-anchor" title="Permalink to 2. Enable publishing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Enable publishing</span></a></h3>
+
+<p>In your new repository, open <strong>Settings &gt; Pages</strong>. Under <strong>Build and deployment</strong>,
+select <strong>GitHub Actions</strong> as the source. The template already includes the files
+needed to publish; you do not need to add a workflow.</p>
+
+<p><strong>Check:</strong> Pages shows GitHub Actions as its publishing source.</p><h3 id="3-name-your-blog">3. Name your blog<a href="#3-name-your-blog" class="chulapa-heading-anchor" title="Permalink to 3. Name your blog"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Name your blog</span></a></h3>
+
+<p>Return to <strong>Code</strong>, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil button. This is the
+file for your site settings. Find these existing entries and replace their values.
+For a GitHub account called <code class="language-plaintext highlighter-rouge">ana</code> and a repository called <code class="language-plaintext highlighter-rouge">my-blog</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">My</span><span class="nv"> </span><span class="s">first</span><span class="nv"> </span><span class="s">blog"</span>
+<span class="na">repository</span><span class="pi">:</span> <span class="s">ana/my-blog</span>
+<span class="na">url</span><span class="pi">:</span> <span class="s2">"</span><span class="s">https://ana.github.io"</span>
+<span class="na">description</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Stories</span><span class="nv"> </span><span class="s">from</span><span class="nv"> </span><span class="s">my</span><span class="nv"> </span><span class="s">everyday</span><span class="nv"> </span><span class="s">life"</span>
+</code></pre></div></div>
+
+<p>Use your own account and repository names. Replace the existing entries; do not
+paste another copy or replace the whole file. Keep the other settings and spaces,
+including <code class="language-plaintext highlighter-rouge">baseurl</code>: the template sets the site’s path for you.</p>
+
+<p>In the existing <code class="language-plaintext highlighter-rouge">author:</code> section, replace <code class="language-plaintext highlighter-rouge">name: Your name</code> with your name.
+Keep <code class="language-plaintext highlighter-rouge">name</code> indented under <code class="language-plaintext highlighter-rouge">author:</code> and preserve the other author settings.</p>
+
+<p>Click <strong>Commit changes</strong>. This saves a version of the file. Save to your
+repository’s default branch (<code class="language-plaintext highlighter-rouge">main</code> or <code class="language-plaintext highlighter-rouge">master</code> in the template); publishing
+starts automatically. You can edit the article while it runs.</p>
+
+<p>Next, open <code class="language-plaintext highlighter-rouge">index.html</code> in <strong>Code</strong> and click the pencil. Change only its existing
+<code class="language-plaintext highlighter-rouge">title</code> line, between the opening <code class="language-plaintext highlighter-rouge">---</code> lines, to:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">My</span><span class="nv"> </span><span class="s">first</span><span class="nv"> </span><span class="s">blog"</span>
+</code></pre></div></div>
+
+<p>Keep the filename <code class="language-plaintext highlighter-rouge">index.html</code> and all other content. Save with <strong>Commit changes</strong>
+on the same branch. This changes the heading visitors see on your home page.</p>
+
+<p><strong>Check:</strong> both saved files contain “My first blog” as their title.</p><h3 id="4-write-your-first-post">4. Write your first post<a href="#4-write-your-first-post" class="chulapa-heading-anchor" title="Permalink to 4. Write your first post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Write your first post</span></a></h3>
+
+<p>In <strong>Code</strong>, open <code class="language-plaintext highlighter-rouge">_posts/</code>, choose a sample article and click the pencil button.
+Keep its filename and the settings between the two <code class="language-plaintext highlighter-rouge">---</code> lines. Change only its
+<code class="language-plaintext highlighter-rouge">title</code> entry to:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Hello,</span><span class="nv"> </span><span class="s">this</span><span class="nv"> </span><span class="s">is</span><span class="nv"> </span><span class="s">my</span><span class="nv"> </span><span class="s">website"</span>
+</code></pre></div></div>
+
+<p>Replace the article text below the second <code class="language-plaintext highlighter-rouge">---</code> line with:</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Today I am publishing my first story.
+</code></pre></div></div>
+
+<p>Click <strong>Commit changes</strong> and save to the same default branch.</p>
+
+<p><strong>Check:</strong> the saved article contains your title and sentence.</p><h3 id="5-open-your-published-website">5. Open your published website<a href="#5-open-your-published-website" class="chulapa-heading-anchor" title="Permalink to 5. Open your published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Open your published website</span></a></h3>
+
+<p>Open <strong>Actions</strong> and find the publishing run for your latest saved change. Wait
+for it to finish successfully. Publishing may take a few minutes.</p>
+
+<p>If no publishing run appears, select <strong>Deploy Chulapa Jekyll site to Pages</strong>
+in the Actions sidebar, click <strong>Run workflow</strong>, choose the default branch you
+edited and click the green <strong>Run workflow</strong> button. If GitHub first asks you
+to enable workflows, enable them, then run this workflow.</p>
+
+<p>Open the website address shown in <strong>Settings &gt; Pages</strong>. Check the site title,
+then open your edited article. If you are viewing files on <code class="language-plaintext highlighter-rouge">github.com</code>, return
+to Pages and open the website address instead.</p>
+
+<p><strong>You have published your first site:</strong> its title is “My first blog” and the article
+shows “Hello, this is my website” with your sentence below it.</p>
+
+<p>If the run fails or your changes do not appear, follow
+<a href="./42-unpublished-changes">the publishing checks</a>, then return here
+to check the result.</p><h2 id="what-to-do-next">What to do next<a href="#what-to-do-next" class="chulapa-heading-anchor" title="Permalink to What to do next"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What to do next</span></a></h2>
+
+<p>Before sharing the site, replace the remaining sample articles and the example
+biography and contact details in <code class="language-plaintext highlighter-rouge">_pages/about.md</code>. Review the <code class="language-plaintext highlighter-rouge">author:</code> settings
+in <code class="language-plaintext highlighter-rouge">_config.yml</code> too. Keep the home page filename <code class="language-plaintext highlighter-rouge">index.html</code>.</p>
+
+<p>Continue with <a href="./59-photo-page-tutorial">Publish an illustrated page</a>,
+a guided exercise using the starter photograph and a fixed menu entry.</p>
+
+<p>Choose a next task when you need it:</p>
+
+<ul>
+  <li><a href="./14-site-details">Change your site’s name and author</a>.</li>
+  <li><a href="./17-add-image">Add a photograph</a>.</li>
+  <li><a href="./22-choose-skin">Choose a design</a>.</li>
+  <li><a href="./16-create-page">Create a page</a>.</li>
+</ul>
+
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#start-with-the-github-template" class="nav-link">Start with the GitHub template</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#1-create-your-site" class="nav-link">1. Create your site</a></li><li class="nav-item d-block"><a href="#2-enable-publishing" class="nav-link">2. Enable publishing</a></li><li class="nav-item d-block"><a href="#3-name-your-blog" class="nav-link">3. Name your blog</a></li><li class="nav-item d-block"><a href="#4-write-your-first-post" class="nav-link">4. Write your first post</a></li><li class="nav-item d-block"><a href="#5-open-your-published-website" class="nav-link">5. Open your published website</a></li></ul></li><li class="nav-item d-block"><a href="#what-to-do-next" class="nav-link">What to do next</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>

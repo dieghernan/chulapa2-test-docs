@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>PhotoSwipe image galleries · Chulapa</title>
+    <link rel="canonical" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">
+    <meta property="og:url" content="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">
+    <meta name="description" content="PhotoSwipe support is available in v2.2.0 and later. Follow Enable PhotoSwipe on a gallery to add the viewer to an existing gallery or carousel. No page YAML setting is needed. Each gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.">
+    <meta property="og:description" content="PhotoSwipe support is available in v2.2.0 and later. Follow Enable PhotoSwipe on a gallery to add the viewer to an existing gallery or carousel. No page YAML setting is needed. Each gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.">
+    <meta property="og:title" content="PhotoSwipe image galleries · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe#webpage",
+            "url": "https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe",
+            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "PhotoSwipe image galleries",
+            "description": "PhotoSwipe support is available in v2.2.0 and later. Follow Enable PhotoSwipe on a gallery to add the viewer to an existing gallery or carousel. No page YAML setting is needed. Each gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png"
+            },
+            "breadcrumb": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Demo",
+                "item": "https://dieghernan.github.io/chulapa2-test-docs/demo"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "PhotoSwipe image galleries"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="https://dieghernan.github.io/chulapa2-test-docs/">
+            <img src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link active fw-bold" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item active" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe" aria-current="page"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main>
+      <header class="chulapa-header text-start">
+        <div class="container pt-7">
+          <div class="row justify-content-center">
+            <div class="col-12 lg:col-8">
+              <h1 class="fs-4xl">PhotoSwipe image galleries</h1>
+              <p class="chulapa-subtitle fs-lg">Open, zoom and explore images</p>
+              <hr class="mb-0">
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo">Demo</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">PhotoSwipe image galleries</a></li>
+              </ol>
+            </nav>
+            <p class="chulapa-page-date mb-0">
+              <time datetime="2022-12-01T00:00:00+01:00">01 Dec 2022</time>
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
+            <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
+              <div class="d-flex lg:flex-column align-items-center gap-2">
+                <span class="avatar avatar-xl"><img class="avatar-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt=""></span>
+                <span class="fw-bold">dieghernan</span>
+              </div>
+              <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+                <ul class="list-unstyled d-flex flex-wrap lg:justify-content-center gap-2 mb-0">
+                  <li><a href="https://github.com/dieghernan/" rel="me" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+                  <li><a href="https://dieghernan.github.io/" rel="me" title="Blog" aria-label="Blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">Blog</span></a></li>
+                  <li><a href="https://stackoverflow.com/users/7877917/dieghernan" rel="me" title="StackOverflow" aria-label="StackOverflow"><!-- Icon "fab fa-stack-overflow" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-stack-overflow">StackOverflow</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+          <article class="col-12 lg:col-8 py-5" data-bs-spy="scroll" data-bs-target="#chulapa-toc">
+            <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Table of contents">
+              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#masonry-gallery" class="nav-link justify-content-start px-0 py-1">Masonry gallery</a></li><li class="nav-item d-block"><a href="#carousel-gallery" class="nav-link justify-content-start px-0 py-1">Carousel gallery</a></li></ul>
+            </nav>
+            <p>PhotoSwipe support is available in v2.2.0 and later.
+Follow <a href="../docs/31-photoswipe">Enable PhotoSwipe on a gallery</a> to add the viewer
+to an existing <a href="../docs/29-add-gallery">gallery</a> or
+<a href="../docs/30-add-carousel">carousel</a>. No page YAML setting is needed. Each
+gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.</p><h2 id="masonry-gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-heading-anchor" title="Permalink to Masonry gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry gallery</span></a></h2>
+
+<p>Click an image, or focus its link and press Enter. Inside the viewer, use the
+arrow keys to change images and Escape to close it. Focus returns to the image
+you opened. On touchscreens, swipe between images and pinch to zoom.</p>
+
+<div class="chulapa-masonry my-5">
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Gallery image 1" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Gallery image 2" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Gallery image 3" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Gallery image 4" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="Gallery image 5" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/city-spain-dense-17658.jpg" alt="Gallery image 6" loading="lazy" />
+</div>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">6</span><span class="w"> </span><span class="na">photoswipe</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div><h2 id="carousel-gallery">Carousel gallery<a href="#carousel-gallery" class="chulapa-heading-anchor" title="Permalink to Carousel gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel gallery</span></a></h2>
+
+<p>The carousel uses a separate group. Its slide remains in place while the viewer
+is open. PhotoSwipe loads only when you open an image, respects reduced motion
+and discovers image dimensions without a Jekyll image-processing plugin.</p>
+
+<div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="0">
+  <div class="carousel-inner">
+    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+  </div>
+  <div class="d-flex flex-wrap align-items-center justify-content-center gap-3">
+    <button class="btn-icon" type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide="prev" aria-label="Previous image"><span class="carousel-icon-prev" aria-hidden="true"></span></button>
+    <button class="btn-icon carousel-control-play-pause" type="button" data-bs-target="#chulapa-carousel-173" aria-label="Pause slideshow" data-bs-pause-label="Pause slideshow" data-bs-play-label="Play slideshow"><span class="carousel-icon-pause" aria-hidden="true"></span><span class="carousel-icon-play" aria-hidden="true"></span></button>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="0" aria-label="Show image 1" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="1" aria-label="Show image 2"></button>
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="2" aria-label="Show image 3"></button>
+    </div>
+    <button class="btn-icon" type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide="next" aria-label="Next image"><span class="carousel-icon-next" aria-hidden="true"></span></button>
+  </div>
+</div>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">3</span><span class="w"> </span><span class="na">interval</span><span class="o">=</span><span class="mi">0</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">photoswipe</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+
+<p>The examples use the existing <code class="language-plaintext highlighter-rouge">image_col: gallery</code> static-file defaults. External
+image lists work too. See <a href="../docs/04-layouts#photoswipe-lightbox">gallery setup and PhotoSwipe requirements</a>.</p>
+
+          </article>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <nav class="chulapa-post-nav" aria-label="Adjacent pages">
+          <ul class="row g-3 list-unstyled mb-0">
+            <li class="col-6">
+              <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid" rel="prev">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                <span class="text-truncate"><span class="visually-hidden">Previous: </span>Mermaid diagrams</span>
+              </a>
+            </li>
+            <li class="col-6 ms-auto">
+              <a class="btn-solid theme-primary w-100 justify-content-end rounded-start-0 rounded-end" href="https://dieghernan.github.io/chulapa2-test-docs/demo/starter-personal-blog" rel="next">
+                <span class="text-truncate"><span class="visually-hidden">Next: </span>My journal starter</span>
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-folder2-open small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Categories">
+              <li><a class="badge theme-secondary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/category#demo" rel="tag">demo</a></li>
+            </ul>
+          </div>
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#layout-default" rel="tag">layout-default</a></li>
+              <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#header-post" rel="tag">header-post</a></li>
+              <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#galleries" rel="tag">galleries</a></li>
+              <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#photoswipe" rel="tag">photoswipe</a></li>
+              <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#images" rel="tag">images</a></li>
+            </ul>
+          </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>
