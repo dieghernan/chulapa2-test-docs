@@ -141,6 +141,7 @@
         ]
       }
     </script>
+    <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -231,6 +232,25 @@
                     <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/showcase"><span>Showcase</span></a>
                     <a class="menu-item" href="https://dieghernan.github.io/chulapa2-test-docs/contribute"><span>Contribute</span></a>
                     <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative" id="site-color-mode-control" hidden>
+                  <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
+                          aria-label="Color mode">
+                    <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
+                    <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="site-color-mode-options" aria-labelledby="site-color-mode">
+                    <button type="button" class="menu-item" data-color-mode="light" aria-pressed="false">
+                      <span class="bi bi-sun-fill" aria-hidden="true"></span> Light theme
+                    </button>
+                    <button type="button" class="menu-item" data-color-mode="dark" aria-pressed="false">
+                      <span class="bi bi-moon-stars-fill" aria-hidden="true"></span> Dark theme
+                    </button>
+                    <button type="button" class="menu-item" data-color-mode="system" aria-pressed="false">
+                      <span class="bi bi-circle-half" aria-hidden="true"></span> System theme
+                    </button>
                   </div>
                 </li>
               </ul>
@@ -869,22 +889,10 @@ in with PhotoSwipe.</p>
                 <div class="card chulapa-related h-100 overflow-hidden">
                   <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/06-guestauthor">A guest author</a></p>
-                    <p class="card-text small mb-0">And with a new project</p>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/11-related">Related</a></p>
                   </div>
                   <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-02-29T00:00:00+01:00">February 29, 2020</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/03-postheader">Post header</a></p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-01T00:00:00+01:00">January 01, 2020</time>
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
                   </div>
                 </div>
               </li>
@@ -894,6 +902,18 @@ in with PhotoSwipe.</p>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/02-plainpage-img">Plain page with image</a></p>
                     <p class="card-text small mb-0">Expanding the layout</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">PhotoSwipe image galleries</a></p>
+                    <p class="card-text small mb-0">Open, zoom and explore images</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
                   </div>
                 </div>
               </li>
@@ -913,10 +933,10 @@ in with PhotoSwipe.</p>
                 <div class="card chulapa-related h-100 overflow-hidden">
                   <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/11-related">Related</a></p>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/03-postheader">Post header</a></p>
                   </div>
                   <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-01T00:00:00+01:00">January 01, 2020</time>
                   </div>
                 </div>
               </li>
