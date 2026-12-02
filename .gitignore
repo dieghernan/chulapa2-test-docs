@@ -2,5 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
-chulapa2-test-docs.Rproj
+*.Rproj
+_site
+.jekyll-metadata
+vendor
+.bundle
 Gemfile.lock
+_algolia_api_key
