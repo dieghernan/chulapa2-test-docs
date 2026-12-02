@@ -24,6 +24,9 @@
     <meta property="article:tag" content="jekyll">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@dhernangomez">
+    <link rel="alternate" type="application/atom+xml" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="Atom feed">
+    <link rel="alternate" type="application/rss+xml" href="https://dieghernan.github.io/chulapa2-test-docs/rss.xml" title="RSS feed">
+    <link rel="alternate" type="application/feed+json" href="https://dieghernan.github.io/chulapa2-test-docs/feed.json" title="JSON Feed">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -70,7 +73,15 @@
             ],
             "image": [
               "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
-            ]
+            ],
+            "publisher": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#publisher" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/#publisher",
+            "name": "dieghernan",
+            "url": "https://dieghernan.github.io/chulapa2-test-docs/",
+            "image": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png"
           },
           {
             "@type": "BreadcrumbList",
@@ -112,12 +123,12 @@
             <img src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
             <span>Home</span>
           </a>
-          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-test-docs/search"
+          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-test-docs/search"
              aria-label="Search" title="Search"
              data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
             <i class="bi bi-search" aria-hidden="true"></i>
           </a>
-          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+          <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
           <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
