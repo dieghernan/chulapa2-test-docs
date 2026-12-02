@@ -210,13 +210,7 @@ chulapa-skin:
   highlight: "vs"
   skin: navi
   autothemer: true
-
-# Optional second skin (2.2.0). Leave blank to disable.
-chulapa-skin-dark:
-  skin:
-  highlight:
-  autothemer:
-  vars:
+  use-dual-mode: true
 
 # D. Jekyll defaults and collections
 # These collections and defaults configure the documentation and demo site.
