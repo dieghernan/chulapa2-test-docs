@@ -1,0 +1,47 @@
+---
+layout: minimal
+title: Tutorials
+permalink: /tutorials/
+show_header: false
+excerpt: Explore tutorials on <span class="chulapa">Chulapa</span> and Jekyll.
+description: Step-by-step tutorials on Chulapa, Jekyll, theme customization and web development.
+series_page: true
+---
+
+{%- include snippets/series-documents.html -%}
+
+<main class="container-lg py-4 py-md-5 flex-fill">
+  <h1 class="mb-4">Series</h1>
+  <p>Explore tutorials on <span class="chulapa">Chulapa</span> and Jekyll.</p>
+  <div class="row">
+    {% for entry in site.series %}
+      {% assign series_id = entry[0] %}
+      {% include snippets/series-data.html id=series_id %}
+      {% if series_label_nonblank == empty %}{% continue %}{% endif %}
+      {% assign series_accessible_name = series_label_text | escape_once %}
+      {% include snippets/series-ordered-chapters.html id=series_id %}
+      {% if series_chapters.size < 2 %}{% continue %}{% endif %}
+      {% assign first_chapter = series_chapters | first %}
+      <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+        <article class="card series-card h-100">
+          <div class="card-body">
+            <div class="card-title h6 mb-2" id="{{ series_id | escape }}" role="heading" aria-level="2">{{ series_label_html }}</div>
+            <div class="card-text">
+              <details class="small">
+                <summary>{{ series_chapters.size }} parts<span class="sr-only"> in {{ series_accessible_name }}</span></summary>
+                <ol class="pl-4 mb-0 mt-2">
+                  {% for chapter in series_chapters %}
+                    <li class="mb-1"><a href="{{ chapter.url | relative_url | escape }}">{% include snippets/series-chapter-title.html chapter=chapter %}</a></li>
+                  {% endfor %}
+                </ol>
+              </details>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent">
+            <a class="btn btn-sm btn-outline-primary" href="{{ first_chapter.url | relative_url | escape }}">Start reading<span class="sr-only"> {{ series_accessible_name }}</span></a>
+          </div>
+        </article>
+      </div>
+    {% endfor %}
+  </div>
+</main>

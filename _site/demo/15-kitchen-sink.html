@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Kitchen Sink · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink">
+    <meta name="description" content="A Chulapa demo of editorial components, tables of contents, guest authorship, series navigation, citations and media.">
+    <meta property="og:description" content="A Chulapa demo of editorial components, tables of contents, guest authorship, series navigation, citations and media.">
+    <meta property="og:title" content="Kitchen Sink · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png">
+    <meta property="og:image:alt" content="Chulapa demo banner">
+    <meta property="article:published_time" content="2026-11-14T00:00:00+01:00">
+    <meta property="article:modified_time" content="2026-11-14T00:00:00+01:00">
+    <meta property="article:author" content="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">
+    <meta property="article:section" content="demo">
+    <meta property="article:tag" content="layout-default">
+    <meta property="article:tag" content="header-post">
+    <meta property="article:tag" content="social-links">
+    <meta property="article:tag" content="tags">
+    <meta property="article:tag" content="categories">
+    <meta property="article:tag" content="mermaid">
+    <meta property="article:tag" content="diagrams">
+    <meta property="article:tag" content="markdown">
+    <meta property="article:tag" content="math">
+    <meta property="article:tag" content="galleries">
+    <meta property="article:tag" content="photoswipe">
+    <meta property="article:tag" content="video">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en",
+            "name": "Kitchen Sink",
+            "description": "A Chulapa demo of editorial components, tables of contents, guest authorship, series navigation, citations and media.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#breadcrumb" },
+            "mainEntity": { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#article" }
+          },
+          {
+            "@type": "BlogPosting",
+            "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#article",
+            "mainEntityOfPage": { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#webpage" },
+            "headline": "Kitchen Sink",
+            "datePublished": "2026-11-14T00:00:00+01:00",
+            "dateModified": "2026-11-14T00:00:00+01:00",
+            "author": {
+              "@type": "Person",
+              "name": "Alex Rivera",
+              "url": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#guest-author",
+              "homeLocation": {
+                "@type": "Place",
+                "name": "Madrid, Spain"
+              }
+            },
+            "keywords": [
+              "layout-default",
+              "header-post",
+              "social-links",
+              "tags",
+              "categories",
+              "mermaid",
+              "diagrams",
+              "markdown",
+              "math",
+              "galleries",
+              "photoswipe",
+              "video"
+            ],
+            "articleSection": [
+              "demo"
+            ],
+            "image": [
+              "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "http://localhost:4000/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Demos",
+                "item": "http://localhost:4000/chulapa2-test-docs/demo"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kitchen Sink"
+              }
+            ]
+          },
+          {
+            "@type": "CreativeWorkSeries",
+            "@id": "http://localhost:4000/chulapa2-test-docs/#series-component-demos",
+            "name": "Component demos",
+            "hasPart": [
+              { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#article" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/demo/13-mermaid#webpage" }
+            ]
+          },
+          {
+            "@type": "CreativeWorkSeries",
+            "@id": "http://localhost:4000/chulapa2-test-docs/#series-site-content",
+            "name": "Site identity and content",
+            "hasPart": [
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/14-site-details#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/15-create-post#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/16-create-page#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/61-localize-date#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/58-content-toc#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/49-add-alert#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/50-add-caption#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/51-add-footnote#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/54-add-icon#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/63-tag-category-clouds#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#article" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link active fw-bold" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item active" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink" aria-current="page"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-start">
+        <img class="chulapa-header-banner d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png"
+             alt="">
+        <div class="container pt-7">
+          <div class="row justify-content-center">
+            <div class="col-12 lg:col-8">
+              <h1 class="fs-4xl">Kitchen Sink</h1>
+              <p class="chulapa-subtitle fs-lg">Post features and media in <span class="chulapa">Chulapa</span></p>
+              <ul class="list-unstyled d-flex flex-wrap gap-3 my-3">
+                <li>
+                  <a class="btn btn-solid theme-primary btn-sm" href="https://github.com/dieghernan/chulapa">
+                    <!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github" hidden></span>
+                    View on GitHub
+                  </a>
+                </li>
+              </ul>
+              <hr class="mb-0">
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-5 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/demo">Demos</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></li>
+              </ol>
+            </nav>
+            <p class="chulapa-page-date mb-0">
+              <time datetime="2026-11-14T00:00:00+01:00">14 Nov 2026</time>
+              <i class="bi bi-arrow-repeat" aria-hidden="true"></i><br>
+              <s class="fw-light"><time datetime="2026-11-14T00:00:00+01:00">14 Nov 2026</time></s>
+            </p>
+          </div>
+          <div class="col-auto lg:col-3 d-flex flex-wrap justify-content-end align-self-start gap-3 fs-lg chulapa-share-links">
+            <a href="https://twitter.com/intent/tweet?url=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fdemo%2F15-kitchen-sink&amp;text=Kitchen+Sink&amp;via=dhernangomez&amp;hashtags=layoutdefault%2Cheaderpost%2Csociallinks%2Ctags%2Ccategories%2Cmermaid%2Cdiagrams%2Cmarkdown%2Cmath%2Cgalleries%2Cphotoswipe%2Cvideo" title="Share on X" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://bsky.app/intent/compose?text=Kitchen+Sink+http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fdemo%2F15-kitchen-sink+%23layoutdefault+%23headerpost+%23sociallinks+%23tags+%23categories+%23mermaid+%23diagrams+%23markdown+%23math+%23galleries+%23photoswipe+%23video" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="bi bi-bluesky" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.facebook.com/sharer.php?u=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fdemo%2F15-kitchen-sink" title="Share on Facebook" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://api.whatsapp.com/send?text=Kitchen+Sink+http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fdemo%2F15-kitchen-sink" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.linkedin.com/shareArticle?url=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fdemo%2F15-kitchen-sink&amp;title=Kitchen+Sink" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="row">
+          <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
+            <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
+              <div class="d-flex lg:flex-column align-items-center gap-2">
+                <a class="fw-bold" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+              </div>
+              <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+                <ul class="list-unstyled d-flex flex-wrap lg:justify-content-center gap-2 mb-0">
+                  <li><a href="#guest-author" rel="me" title="About the guest author" aria-label="About the guest author"><!-- Icon "fas fa-user" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-user">About the guest author</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+          <article class="col-12 lg:col-8 py-5" data-bs-spy="scroll" data-bs-target="#chulapa-toc">
+            <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Table of contents">
+              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#tables-of-contents" class="nav-link justify-content-start px-0 py-1">Tables of contents</a></li><li class="nav-item d-block"><a href="#guest-author" class="nav-link justify-content-start px-0 py-1">Guest author</a></li><li class="nav-item d-block"><a href="#series-navigation" class="nav-link justify-content-start px-0 py-1">Series navigation</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#two-series-on-one-page" class="nav-link justify-content-start px-0 py-1">Two series on one page</a></li></ul></li><li class="nav-item d-block"><a href="#diagrams-equations-and-code" class="nav-link justify-content-start px-0 py-1">Diagrams, equations and code</a></li><li class="nav-item d-block"><a href="#callouts" class="nav-link justify-content-start px-0 py-1">Callouts</a></li><li class="nav-item d-block"><a href="#tabs" class="nav-link justify-content-start px-0 py-1">Tabs</a></li><li class="nav-item d-block"><a href="#tables" class="nav-link justify-content-start px-0 py-1">Tables</a></li><li class="nav-item d-block"><a href="#blockquotes" class="nav-link justify-content-start px-0 py-1">Blockquotes</a></li><li class="nav-item d-block"><a href="#footnotes" class="nav-link justify-content-start px-0 py-1">Footnotes</a></li><li class="nav-item d-block"><a href="#lists" class="nav-link justify-content-start px-0 py-1">Lists</a></li><li class="nav-item d-block"><a href="#action-links" class="nav-link justify-content-start px-0 py-1">Action links</a></li><li class="nav-item d-block"><a href="#image-galleries" class="nav-link justify-content-start px-0 py-1">Image galleries</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#masonry-gallery" class="nav-link justify-content-start px-0 py-1">Masonry gallery</a></li><li class="nav-item d-block"><a href="#carousel" class="nav-link justify-content-start px-0 py-1">Carousel</a></li></ul></li><li class="nav-item d-block"><a href="#video" class="nav-link justify-content-start px-0 py-1">Video</a></li><li class="nav-item d-block"><a href="#spotify" class="nav-link justify-content-start px-0 py-1">Spotify</a></li></ul>
+            </nav>
+            <p>Jump to an example from the table of contents above or open the sidebar using
+the button on the left edge of the page. At the end of the post, open the
+BibTeX citation, follow a related demo or leave a comment. See the
+<a href="https://github.com/dieghernan/chulapa/blob/main/docs/collections/_posts/2026-11-14-kitchen-sink.md">front matter on GitHub</a>
+for the settings used here.</p><h2 id="tables-of-contents">Tables of contents<a href="#tables-of-contents" class="chulapa-heading-anchor" title="Permalink to Tables of contents"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables of contents</span></a></h2>
+
+<p>Choose <strong>Carousel</strong> in the in-page or sidebar index, then scroll to <strong>Video</strong>
+to see the current section update. The expandable index below is generated
+by <a href="/chulapa2-test-docs/docs/58-content-toc">kramdown</a> from the same article.</p>
+
+<details>
+  <summary>Open the kramdown table of contents</summary>
+
+<ul id="markdown-toc">
+  <li><a href="#tables-of-contents" id="markdown-toc-tables-of-contents">Tables of contents</a></li>
+  <li><a href="#guest-author" id="markdown-toc-guest-author">Guest author</a></li>
+  <li><a href="#series-navigation" id="markdown-toc-series-navigation">Series navigation</a>    <ul>
+      <li><a href="#two-series-on-one-page" id="markdown-toc-two-series-on-one-page">Two series on one page</a></li>
+    </ul>
+  </li>
+  <li><a href="#diagrams-equations-and-code" id="markdown-toc-diagrams-equations-and-code">Diagrams, equations and code</a></li>
+  <li><a href="#callouts" id="markdown-toc-callouts">Callouts</a></li>
+  <li><a href="#tabs" id="markdown-toc-tabs">Tabs</a></li>
+  <li><a href="#tables" id="markdown-toc-tables">Tables</a></li>
+  <li><a href="#blockquotes" id="markdown-toc-blockquotes">Blockquotes</a></li>
+  <li><a href="#footnotes" id="markdown-toc-footnotes">Footnotes</a></li>
+  <li><a href="#lists" id="markdown-toc-lists">Lists</a></li>
+  <li><a href="#action-links" id="markdown-toc-action-links">Action links</a></li>
+  <li><a href="#image-galleries" id="markdown-toc-image-galleries">Image galleries</a>    <ul>
+      <li><a href="#masonry-gallery" id="markdown-toc-masonry-gallery">Masonry gallery</a></li>
+      <li><a href="#carousel" id="markdown-toc-carousel">Carousel</a></li>
+    </ul>
+  </li>
+  <li><a href="#video" id="markdown-toc-video">Video</a></li>
+  <li><a href="#spotify" id="markdown-toc-spotify">Spotify</a></li>
+</ul>
+
+</details><h2 id="guest-author">Guest author<a href="#guest-author" class="chulapa-heading-anchor" title="Permalink to Guest author"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Guest author</span></a></h2>
+
+<p>Alex Rivera is a fictional guest author. Open the profile link in the author
+card to jump back here. The <a href="#chulapa-citation-label">example citation</a>
+credits Alex and a fictional research group. The journal, identifiers
+and links are sample data.</p><h2 id="series-navigation">Series navigation<a href="#series-navigation" class="chulapa-heading-anchor" title="Permalink to Series navigation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Series navigation</span></a></h2>
+
+<p>Open <strong>Series index</strong> to see the full list, or select <strong>Next</strong> to continue to
+the diagram demo. See <a href="../docs/04-layouts#series-navigation">Series navigation</a>
+for setup.</p>
+
+<!-- chulapa-search-skip -->
+<div class="chulapa-series-indices chulapa-series-columns-2 bg-1 rounded-5 p-4 small mb-5">
+  <div class="chulapa-series">
+    
+    <p class="fw-bold mb-0">Component demos</p>
+    <p class="mb-0">Part 1 of 2</p>
+    <div class="chulapa-series-controls">
+      <progress class="chulapa-series-progress" value="1" max="2" aria-label="Component demos progress, Part 1 of 2">1 of 2</progress>
+      <nav class="chulapa-series-nav" aria-label="Component demos previous and next">
+        <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled=""><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous</button>
+        <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/demo/13-mermaid" title="Mermaid diagrams">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: Mermaid diagrams</span></a>
+      </nav>
+    </div>
+    <details class="chulapa-series-index chulapa-disclosure mt-2">
+      <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>Series index<span class="visually-hidden">: Component demos</span></summary>
+      <nav aria-label="Component demos">
+        <ol class="mb-0 ps-6">
+        <li><span class="chulapa-series-item fw-bold" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></li>
+        </ol>
+      </nav>
+    </details>
+  </div>
+  <div class="chulapa-series">
+    
+    <p class="fw-bold mb-0">Site identity and content</p>
+    <p class="mb-0">Part 11 of 11</p>
+    <div class="chulapa-series-controls">
+      <progress class="chulapa-series-progress" value="11" max="11" aria-label="Site identity and content progress, Part 11 of 11">11 of 11</progress>
+      <nav class="chulapa-series-nav" aria-label="Site identity and content previous and next">
+        <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/docs/63-tag-category-clouds" title="Add tag and category indexes for your posts"><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous<span class="visually-hidden">: Add tag and category indexes for your posts</span></a>
+        <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled="">Next<i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </nav>
+    </div>
+    <details class="chulapa-series-index chulapa-disclosure mt-2">
+      <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>Series index<span class="visually-hidden">: Site identity and content</span></summary>
+      <nav aria-label="Site identity and content">
+        <ol class="mb-0 ps-6">
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/14-site-details">Change your site’s name and author</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/58-content-toc">Add a table of contents inside an article</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/49-add-alert">Add an information or warning box</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/50-add-caption">Add a caption below an image</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/54-add-icon">Add a Font Awesome icon to an article</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/63-tag-category-clouds">Add tag and category indexes for your posts</a></li>
+        <li><span class="chulapa-series-item fw-bold" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        </ol>
+      </nav>
+    </details>
+  </div>
+</div>
+<!-- /chulapa-search-skip --><h3 id="two-series-on-one-page">Two series on one page<a href="#two-series-on-one-page" class="chulapa-heading-anchor" title="Permalink to Two series on one page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Two series on one page</span></a></h3>
+
+<p>This post also closes the <strong>Site identity and content</strong> series. Compare the two
+indexes above. <strong>Component demos</strong> offers a next chapter, while <strong>Site identity
+and content</strong> offers a previous chapter.</p><h2 id="diagrams-equations-and-code">Diagrams, equations and code<a href="#diagrams-equations-and-code" class="chulapa-heading-anchor" title="Permalink to Diagrams, equations and code"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Diagrams, equations and code</span></a></h2>
+
+<pre><code class="language-mermaid">flowchart LR
+    accTitle: Publishing workflow
+    accDescr: Draft a post, preview it, then publish it.
+    Draft --&gt; Preview --&gt; Publish
+</code></pre>
+
+<p>The sum of the first (n) positive integers is:</p>
+
+\[\sum_{k=1}^{n} k = \frac{n(n+1)}{2}\]
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">layout</span><span class="pi">:</span> <span class="s">default</span>
+<span class="na">show_toc</span><span class="pi">:</span> <span class="kc">true</span>
+<span class="na">mermaid</span><span class="pi">:</span> <span class="kc">true</span>
+</code></pre></div></div><h2 id="callouts">Callouts<a href="#callouts" class="chulapa-heading-anchor" title="Permalink to Callouts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Callouts</span></a></h2>
+
+<p>Use callouts to give publishing advice a clear purpose. Each type supplies its
+own heading and icon.</p>
+
+<p class="callout-note" role="note" aria-label="Note">The page preview uses your current draft.</p>
+
+<p class="callout-tip" role="note" aria-label="Tip">Open the preview on a narrow screen before publishing.</p>
+
+<p class="callout-warning" role="note" aria-label="Warning">Update internal links before you change a published URL.</p>
+
+<p class="callout-important" role="note" aria-label="Important">Remove private tokens from the files you publish.</p>
+
+<p class="callout-caution" role="note" aria-label="Caution">Save a copy of your working configuration before switching skins.</p><h2 id="tabs">Tabs<a href="#tabs" class="chulapa-heading-anchor" title="Permalink to Tabs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tabs</span></a></h2>
+
+<p>Switch between three stages of publishing an article. Use the arrow keys to
+move between tabs.</p>
+
+<div class="nav nav-tabs" role="tablist" aria-label="Publishing stages" id="kitchen-publishing-tabs">
+  <button class="nav-link active" id="kitchen-draft-tab" type="button" role="tab" data-toggle="tab" data-target="#kitchen-draft" aria-controls="kitchen-draft" aria-selected="true">Draft</button>
+  <button class="nav-link" id="kitchen-preview-tab" type="button" role="tab" data-toggle="tab" data-target="#kitchen-preview" aria-controls="kitchen-preview" aria-selected="false" tabindex="-1">Preview</button>
+  <button class="nav-link" id="kitchen-publish-tab" type="button" role="tab" data-toggle="tab" data-target="#kitchen-publish" aria-controls="kitchen-publish" aria-selected="false" tabindex="-1">Publish</button>
+</div>
+<div class="tab-content pt-3">
+  <div class="tab-pane active" id="kitchen-draft" role="tabpanel" aria-labelledby="kitchen-draft-tab" tabindex="0">
+    <p>Write your title and section headings before adding screenshots or code.</p>
+  </div>
+  <div class="tab-pane" id="kitchen-preview" role="tabpanel" aria-labelledby="kitchen-preview-tab" tabindex="0">
+    <p>Read the generated page and try its links and controls with the keyboard.</p>
+  </div>
+  <div class="tab-pane" id="kitchen-publish" role="tabpanel" aria-labelledby="kitchen-publish-tab" tabindex="0">
+    <p>Open the public URL after deployment and verify that it serves the latest article.</p>
+  </div>
+</div>
+<script>
+  const publishingTabs = document.getElementById('kitchen-publishing-tabs');
+  const stageTabs = Array.from(publishingTabs.querySelectorAll('[role="tab"]'));
+
+  publishingTabs.addEventListener('click', (event) => {
+    if (!stageTabs.includes(event.target)) return;
+    stageTabs.forEach((tab) => { tab.tabIndex = tab === event.target ? 0 : -1; });
+  });
+
+  publishingTabs.addEventListener('keydown', (event) => {
+    const index = stageTabs.indexOf(event.target);
+    if (index === -1) return;
+    const last = stageTabs.length - 1;
+    const destinations = {
+      ArrowLeft: index === 0 ? last : index - 1,
+      ArrowRight: index === last ? 0 : index + 1,
+      Home: 0,
+      End: last
+    };
+    if (!Object.hasOwn(destinations, event.key)) return;
+    event.preventDefault();
+    const tab = stageTabs[destinations[event.key]];
+    tab.click();
+    tab.focus();
+  });
+</script><h2 id="tables">Tables<a href="#tables" class="chulapa-heading-anchor" title="Permalink to Tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables</span></a></h2>
+
+<p>A short table pairs each file with its purpose.</p>
+
+<div class="table-responsive"><table class="table table-sm table-striped">
+  <thead>
+    <tr>
+      <th>File</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">_config.yml</code></td>
+      <td>Site settings</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">index.md</code></td>
+      <td>Home page</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Align text to the left, status labels to the center and durations to the right
+so readers can scan each column.</p>
+
+<div class="table-responsive"><table class="table table-sm table-striped">
+  <thead>
+    <tr>
+      <th style="text-align: left">Check</th>
+      <th style="text-align: center">Status</th>
+      <th style="text-align: right">Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Links</td>
+      <td style="text-align: center">Done</td>
+      <td style="text-align: right">2 min</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Mobile view</td>
+      <td style="text-align: center">Done</td>
+      <td style="text-align: right">5 min</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Keyboard</td>
+      <td style="text-align: center">Pending</td>
+      <td style="text-align: right">4 min</td>
+    </tr>
+  </tbody>
+</table></div><h2 id="blockquotes">Blockquotes<a href="#blockquotes" class="chulapa-heading-anchor" title="Permalink to Blockquotes"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Blockquotes</span></a></h2>
+
+<p>A blockquote sets a passage apart from the surrounding prose. Add a footer
+when the reader needs to know where the quotation came from.</p>
+
+<blockquote>
+  <p>Preview the article at the width your readers are likely to use.</p>
+</blockquote>
+
+<blockquote>
+  <p class="mb-0">Check the preview with a keyboard before signing off.</p>
+  <footer class="blockquote-footer">Alex Rivera, <cite>Sample editorial checklist</cite></footer>
+</blockquote><h2 id="footnotes">Footnotes<a href="#footnotes" class="chulapa-heading-anchor" title="Permalink to Footnotes"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Footnotes</span></a></h2>
+
+<p>Keep short explanations in footnotes when they would interrupt the article.
+Follow a note number to read it, then use its backlink to return.</p>
+
+<p>Preview the draft locally,<sup id="fnref:preview"><a href="#fn:preview" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> check its public URL after deployment,<sup id="fnref:canonical"><a href="#fn:canonical" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>
+and sign off after a keyboard pass.<sup id="fnref:keyboard"><a href="#fn:keyboard" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p><h2 id="lists">Lists<a href="#lists" class="chulapa-heading-anchor" title="Permalink to Lists"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Lists</span></a></h2>
+
+<p>Use an ordered list when the sequence matters, and bullets when readers can
+work through the items independently. A definition list pairs terms with explanations.</p>
+
+<ol>
+  <li>Write the draft.</li>
+  <li>Preview the generated page.</li>
+  <li>Publish after review.</li>
+</ol>
+
+<ul>
+  <li>Check the article metadata.</li>
+  <li>Review the media:
+    <ul>
+      <li>Check image descriptions.</li>
+      <li>Try the video controls.</li>
+    </ul>
+  </li>
+</ul>
+
+<dl>
+  <dt>Draft</dt>
+  <dd>An article still being edited.</dd>
+  <dt>Preview</dt>
+  <dd>A build you can inspect before publication.</dd>
+</dl><h2 id="action-links">Action links<a href="#action-links" class="chulapa-heading-anchor" title="Permalink to Action links"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Action links</span></a></h2>
+
+<p>Use button styles for links that lead to a clear action. Here the main action
+opens the starter guide, and the secondary links lead to supporting material.</p>
+
+<div class="d-flex flex-wrap">
+  <a class="btn btn-primary mr-2 mb-2" href="/chulapa2-test-docs/docs/00-start">Start a site</a>
+  <a class="btn btn-secondary mr-2 mb-2" href="/chulapa2-test-docs/demo">Browse demos</a>
+  <a class="btn btn-outline-primary mb-2" href="#tables-of-contents">Back to the index</a>
+</div><h2 id="image-galleries">Image galleries<a href="#image-galleries" class="chulapa-heading-anchor" title="Permalink to Image galleries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image galleries</span></a></h2><h3 id="masonry-gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-heading-anchor" title="Permalink to Masonry gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry gallery</span></a></h3>
+
+<p>Select an image to open PhotoSwipe. Use the arrow keys to browse and press
+Escape to return to the gallery.</p>
+
+<div class="chulapa-masonry my-5">
+  <img class="d-block w-100 rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Gallery image 1" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Gallery image 2" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Gallery image 3" loading="lazy" />
+</div><h3 id="carousel">Carousel<a href="#carousel" class="chulapa-heading-anchor" title="Permalink to Carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel</span></a></h3>
+
+<p>Use the previous and next controls to change slides, or open a slide to zoom
+in with PhotoSwipe.</p>
+
+<div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="0">
+  <div class="carousel-inner">
+    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3">
+      <img class="d-block object-fit-cover rounded-5" src="http://localhost:4000/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
+    </div>
+  </div>
+  <div class="d-flex flex-wrap align-items-center justify-content-center gap-3">
+    <button class="btn-icon" type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide="prev" aria-label="Previous image"><span class="carousel-icon-prev" aria-hidden="true"></span></button>
+    <button class="btn-icon carousel-control-play-pause" type="button" data-bs-target="#chulapa-carousel-173" aria-label="Pause slideshow" data-bs-pause-label="Pause slideshow" data-bs-play-label="Play slideshow"><span class="carousel-icon-pause" aria-hidden="true"></span><span class="carousel-icon-play" aria-hidden="true"></span></button>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="0" aria-label="Show image 1" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="1" aria-label="Show image 2"></button>
+      <button type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide-to="2" aria-label="Show image 3"></button>
+    </div>
+    <button class="btn-icon" type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide="next" aria-label="Next image"><span class="carousel-icon-next" aria-hidden="true"></span></button>
+  </div>
+</div><h2 id="video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
+
+<p>This aerial clip shows a lagoon from above.</p>
+
+<video class="d-block w-100 ratio-16x9 rounded-5 my-5" src="http://localhost:4000/chulapa2-test-docs/assets/mp4/sample.mp4" controls="" preload="metadata" aria-label="Aerial lagoon sample">
+  <a href="http://localhost:4000/chulapa2-test-docs/assets/mp4/sample.mp4">Aerial lagoon sample</a>
+</video>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "http://localhost:4000/chulapa2-test-docs/assets/mp4/sample.mp4#video",
+    "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink#webpage" },
+    "name": "Aerial lagoon sample",
+    "thumbnailUrl": "http://localhost:4000/chulapa2-test-docs/assets/mp4/sample-thumbnail.jpg",
+    "uploadDate": "2021-08-20T14:24:34+01:00",
+    "contentUrl": "http://localhost:4000/chulapa2-test-docs/assets/mp4/sample.mp4"
+  }
+</script><h2 id="spotify">Spotify<a href="#spotify" class="chulapa-heading-anchor" title="Permalink to Spotify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify</span></a></h2>
+
+<iframe class="chulapa-spotify d-block w-100 rounded-5 border-0 my-5" src="https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<p class="visually-hidden-focusable"><a href="https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs">Open Belief by John Mayer on Spotify</a></p>
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:preview">
+      <p>A local preview shows your current files before they reach the public site. <a href="#fnref:preview" class="reversefootnote" role="doc-backlink">&uarr;</a></p>
+    </li>
+    <li id="fn:canonical">
+      <p>The canonical URL is the preferred public address for a page. <a href="#fnref:canonical" class="reversefootnote" role="doc-backlink">&uarr;</a></p>
+    </li>
+    <li id="fn:keyboard">
+      <p>Test Tab and Enter on links and controls, and check that focus is visible. <a href="#fnref:keyboard" class="reversefootnote" role="doc-backlink">&uarr;</a></p>
+    </li>
+  </ol>
+</div>
+
+            <section class="chulapa-citation mt-7 border-start border-3 ps-5 small" lang="en" aria-labelledby="chulapa-citation-label">
+              <h2 class="fs-md fw-bold mb-2" id="chulapa-citation-label">How to cite this post</h2>
+              <p class="fg-2 mb-2">For attribution, please cite this work as:</p>
+              <p class="chulapa-citation-text ps-5 mb-0">
+                Rivera, A., &amp; Kitchen Sink Research Group. (2026). The Kitchen Sink experiment (fictional example). <cite>Journal of Imaginary Web Studies</cite>, <em>4</em>(2), 15–21. <a class="text-break" href="https://doi.org/10.0000/chulapa.kitchen-sink-demo">https://doi.org/10.0000/chulapa.kitchen-sink-demo</a>
+              </p>
+              <details class="chulapa-disclosure mt-3">
+                <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>BibTeX</summary>
+                <div class="language-bibtex highlighter-rouge mt-3">
+                  <div class="highlight">
+                    <pre class="highlight"><code><span class="nc">@article</span>{<span class="nl">rivera-2026-kitchen-sink-demo</span>,
+  <span class="na">author</span> = <span class="s">{Rivera, Alex and &#123;Kitchen Sink Research Group&#125;}</span>,
+  <span class="na">title</span> = <span class="s">{The Kitchen Sink experiment (fictional example)}</span>,
+  <span class="na">year</span> = <span class="s">{2026}</span>,
+  <span class="na">month</span> = <span class="s">nov</span>,
+  <span class="na">journal</span> = <span class="s">{Journal of Imaginary Web Studies}</span>,
+  <span class="na">volume</span> = <span class="s">{4}</span>,
+  <span class="na">number</span> = <span class="s">{2}</span>,
+  <span class="na">pages</span> = <span class="s">{15--21}</span>,
+  <span class="na">doi</span> = <span class="s">{10.0000/chulapa.kitchen-sink-demo}</span>,
+  <span class="na">url</span> = <span class="s">{https://example.invalid/kitchen-sink-demo}</span>,
+}</code></pre>
+                  </div>
+                </div>
+              </details>
+            </section>
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#tables-of-contents" class="nav-link">Tables of contents</a></li><li class="nav-item d-block"><a href="#guest-author" class="nav-link">Guest author</a></li><li class="nav-item d-block"><a href="#series-navigation" class="nav-link">Series navigation</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#two-series-on-one-page" class="nav-link">Two series on one page</a></li></ul></li><li class="nav-item d-block"><a href="#diagrams-equations-and-code" class="nav-link">Diagrams, equations and code</a></li><li class="nav-item d-block"><a href="#callouts" class="nav-link">Callouts</a></li><li class="nav-item d-block"><a href="#tabs" class="nav-link">Tabs</a></li><li class="nav-item d-block"><a href="#tables" class="nav-link">Tables</a></li><li class="nav-item d-block"><a href="#blockquotes" class="nav-link">Blockquotes</a></li><li class="nav-item d-block"><a href="#footnotes" class="nav-link">Footnotes</a></li><li class="nav-item d-block"><a href="#lists" class="nav-link">Lists</a></li><li class="nav-item d-block"><a href="#action-links" class="nav-link">Action links</a></li><li class="nav-item d-block"><a href="#image-galleries" class="nav-link">Image galleries</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#masonry-gallery" class="nav-link">Masonry gallery</a></li><li class="nav-item d-block"><a href="#carousel" class="nav-link">Carousel</a></li></ul></li><li class="nav-item d-block"><a href="#video" class="nav-link">Video</a></li><li class="nav-item d-block"><a href="#spotify" class="nav-link">Spotify</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <nav class="chulapa-post-nav" aria-label="Adjacent pages">
+          <ul class="row g-3 list-unstyled mb-0">
+            <li class="col-6">
+              <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="http://localhost:4000/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" rel="prev">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                <span class="text-truncate"><span class="visually-hidden">Previous: </span>Chulapa v2.2.0: more ways to make your site yours</span>
+              </a>
+            </li>
+            <li class="col-6 ms-auto">
+              <a class="btn-solid theme-primary w-100 justify-content-end rounded-start-0 rounded-end" href="http://localhost:4000/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0" rel="next">
+                <span class="text-truncate"><span class="visually-hidden">Next: </span>Series, citations and feeds in Chulapa v2.3.0</span>
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-folder2-open small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Categories">
+              <li><a class="badge theme-secondary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/category#demo" rel="tag">demo</a></li>
+            </ul>
+          </div>
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#layout-default" rel="tag">layout-default</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#header-post" rel="tag">header-post</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#social-links" rel="tag">social-links</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#%25tags" rel="tag">tags</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#categories" rel="tag">categories</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#mermaid" rel="tag">mermaid</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#diagrams" rel="tag">diagrams</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#markdown" rel="tag">markdown</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#math" rel="tag">math</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#galleries" rel="tag">galleries</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#photoswipe" rel="tag">photoswipe</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/demo/tags#video" rel="tag">video</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2 class="h5">Related demos</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></p>
+                    <p class="card-text small mb-0">Flowcharts and sequence diagrams from Markdown</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/12-related-random">Related and Random</a></p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/11-related">Related</a></p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/03-postheader">Post header</a></p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-01T00:00:00+01:00">January 01, 2020</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe">PhotoSwipe image galleries</a></p>
+                    <p class="card-text small mb-0">Open, zoom and explore images</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/07-guestauthor-no-avatar">Guest author</a></p>
+                    <p class="card-text small mb-0">But no location or image</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-03-01T00:00:00+01:00">March 01, 2020</time>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+            <nav class="pt-5 border-top" aria-label="Random articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-random" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2 class="h5">More demos</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-random" data-bs-slide="prev" aria-label="Previous random articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-random" data-bs-slide="next" aria-label="Next random articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/07-guestauthor-no-avatar">Guest author</a></p>
+                    <p class="card-text small mb-0">But no location or image</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-03-01T00:00:00+01:00">March 01, 2020</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/05-landinghero">Landing page</a></p>
+                    <p class="card-text small mb-0">First impression is the last impression</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-04T00:00:00+01:00">January 04, 2020</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></p>
+                    <p class="card-text small mb-0">Flowcharts and sequence diagrams from Markdown</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/02-plainpage-img">Plain page with image</a></p>
+                    <p class="card-text small mb-0">Expanding the layout</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/06-guestauthor">A guest author</a></p>
+                    <p class="card-text small mb-0">And with a new project</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-02-29T00:00:00+01:00">February 29, 2020</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/demo/04-heroproject">Use MathJax</a></p>
+                    <p class="card-text small mb-0">Project page with a hero header</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-02-03T00:00:00+01:00">February 03, 2020</time>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>
+                                             

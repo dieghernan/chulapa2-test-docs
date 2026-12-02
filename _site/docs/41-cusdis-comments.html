@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Connect an existing self-hosted Cusdis service · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments">
+    <meta name="description" content="Use this guide only if you already operate a working self-hosted Cusdis service and have its host URL and application ID.">
+    <meta property="og:description" content="Use this guide only if you already operate a working self-hosted Cusdis service and have its host URL and application ID.">
+    <meta property="og:title" content="Connect an existing self-hosted Cusdis service · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Connect an existing self-hosted Cusdis service",
+            "description": "Use this guide only if you already operate a working self-hosted Cusdis service and have its host URL and application ID.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "http://localhost:4000/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "http://localhost:4000/chulapa2-test-docs/docs"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Connect an existing self-hosted Cusdis service"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
+        <div class="container py-7">
+          <div class="row justify-content-center">
+            <div class="col-12">
+              <h1 class="fs-5xl">Connect an existing self-hosted Cusdis service</h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle fs-2xl">Configure the host and application ID for one post</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/docs">Docs</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/docs/41-cusdis-comments">Connect an existing self-hosted Cusdis service</a></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5">
+            <p>Use this guide only if you already operate a working self-hosted Cusdis service
+and have its host URL and application ID.</p>
+
+<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Compatibility:</strong> <a href="https://github.com/djyde/cusdis">Cusdis</a> is deprecated and
+archived; its original hosted service is unavailable. This guide connects an
+existing deployment, not a new hosted account. For another supported provider,
+see <a href="./13-giscus-comments">giscus</a> or <a href="./02-config#comments">the comments reference</a>.</p><h2 id="connect-the-host">Connect the host<a href="#connect-the-host" class="chulapa-heading-anchor" title="Permalink to Connect the host"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect the host</span></a></h2>
+
+<p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
+Replace the example URL and ID with values from your service’s embed code:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">comments</span><span class="pi">:</span>
+  <span class="na">provider</span><span class="pi">:</span> <span class="s">cusdis</span>
+  <span class="na">cusdis_host</span><span class="pi">:</span> <span class="s2">"</span><span class="s">https://comments.example.com"</span>
+  <span class="na">cusdis_app_id</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_APPLICATION_ID"</span>
+</code></pre></div></div>
+
+<p>Use the host’s HTTPS base URL, not a script URL. Preserve unrelated settings.
+Keep your existing application ID and page addresses when reconnecting old
+threads. Do not add a second Cusdis embed script; the theme supplies its adapter.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
+
+<p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
+its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">show_comments</span><span class="pi">:</span> <span class="kc">true</span>
+</code></pre></div></div>
+
+<p>Selecting a provider alone does not enable comments on the page. Save all changes
+on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
+on your public website.</p><h2 id="verify-the-connection">Verify the connection<a href="#verify-the-connection" class="chulapa-heading-anchor" title="Permalink to Verify the connection"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the connection</span></a></h2>
+
+<p>Check that the comment interface loads from your host below the article. If
+appropriate, submit a test comment and verify it in your service. Check existing
+threads too; the theme supplies page identifiers automatically, so a change of
+theme or provider may require service-side thread matching. Comments do not
+migrate automatically between providers.</p>
+
+<p>In the development version, an ordinary page without a Jekyll page ID uses its
+published URL as the discussion ID. Posts with a Jekyll ID retain it. If two
+older pages shared a blank ID, check those threads in your Cusdis service when
+upgrading.</p>
+
+<p>If it does not load, verify the host and app ID, <code class="language-plaintext highlighter-rouge">show_comments</code>, layout and site
+build. Check failed requests to your host, HTTPS/mixed-content errors, browser
+blockers and any Content Security Policy. Omitting <code class="language-plaintext highlighter-rouge">cusdis_host</code> uses the old
+<code class="language-plaintext highlighter-rouge">https://cusdis.com</code> default; it does not select your self-hosted service.</p>
+
+<p>For more posts, set <code class="language-plaintext highlighter-rouge">show_comments: true</code> individually or merge it into an
+appropriate existing <a href="./04-layouts#a-note-on-defaults">front matter default</a>.
+Other providers and exact fields are in <a href="./02-config#comments">the comments reference</a>.</p>
+
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#connect-the-host" class="nav-link">Connect the host</a></li><li class="nav-item d-block"><a href="#enable-one-post" class="nav-link">Enable one post</a></li><li class="nav-item d-block"><a href="#verify-the-connection" class="nav-link">Verify the connection</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#docs" rel="tag">docs</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#comments" rel="tag">comments</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2>Related documentation</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/40-welcomments-comments">Connect Welcomments</a></p>
+                    <p class="card-text small mb-0">Keep theme templates while connecting an existing website</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/39-cactus-comments">Connect Cactus comments</a></p>
+                    <p class="card-text small mb-0">Enable an already registered Cactus site on one post</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/38-disqus-comments">Connect Disqus comments</a></p>
+                    <p class="card-text small mb-0">Enable an existing Disqus site on one post</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/13-giscus-comments">Enable giscus comments on a post</a></p>
+                    <p class="card-text small mb-0">Connect GitHub Discussions and verify one published article</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>

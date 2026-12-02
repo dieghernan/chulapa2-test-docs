@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Check which theme version your site uses · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version">
+    <meta name="description" content="Use this guide for an existing site when an option does not match its documentation or you need to identify your current release. These checks do not upgrade the theme.">
+    <meta property="og:description" content="Use this guide for an existing site when an option does not match its documentation or you need to identify your current release. These checks do not upgrade the theme.">
+    <meta property="og:title" content="Check which theme version your site uses · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Check which theme version your site uses",
+            "description": "Use this guide for an existing site when an option does not match its documentation or you need to identify your current release. These checks do not upgrade the theme.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "http://localhost:4000/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "http://localhost:4000/chulapa2-test-docs/docs"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Check which theme version your site uses"
+              }
+            ]
+          },
+          {
+            "@type": "CreativeWorkSeries",
+            "@id": "http://localhost:4000/chulapa2-test-docs/#series-maintenance",
+            "name": "Maintenance and troubleshooting",
+            "hasPart": [
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/06-accessibility-performance#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/42-unpublished-changes#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/43-yaml-errors#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version#webpage" },
+              { "@id": "http://localhost:4000/chulapa2-test-docs/docs/05-faq#webpage" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
+        <div class="container py-7">
+          <div class="row justify-content-center">
+            <div class="col-12">
+              <h1 class="fs-5xl">Check which theme version your site uses</h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle fs-2xl">Identify the selected release before troubleshooting or upgrading</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/docs">Docs</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version">Check which theme version your site uses</a></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5">
+            <p>Use this guide for an existing site when an option does not match its
+documentation or you need to identify your current release. These checks do not
+upgrade the theme.</p><h2 id="check-the-selected-theme">Check the selected theme<a href="#check-the-selected-theme" class="chulapa-heading-anchor" title="Permalink to Check the selected theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the selected theme</span></a></h2>
+
+<p>For a remote-theme installation, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and find <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@</span>
+</code></pre></div></div>
+
+<p>Here, <code class="language-plaintext highlighter-rouge">@</code> selects that release. An unpinned value such as
+<code class="language-plaintext highlighter-rouge">dieghernan/chulapa</code> follows the repository’s default branch; it does not select
+a fixed release. An explicit branch can move too. Record the value you actually
+have rather than replacing it with this example.</p>
+
+<p>For a gem installation, open <code class="language-plaintext highlighter-rouge">Gemfile.lock</code> and find the <code class="language-plaintext highlighter-rouge">chulapa-jekyll</code> entry
+and its resolved version. The Gemfile’s version requirement alone may allow
+more than one version. If you have no lockfile, this check cannot identify the
+resolved gem used for the build; inspect the publishing build’s dependency output.</p><h2 id="compare-with-the-published-website">Compare with the published website<a href="#compare-with-the-published-website" class="chulapa-heading-anchor" title="Permalink to Compare with the published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Compare with the published website</span></a></h2>
+
+<p>Open the published page’s HTML source and search for this comment near the
+beginning, replacing the example text with the version displayed:</p>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Chulapa Jekyll Theme - VERSION NUMBER HERE --&gt;</span>
+</code></pre></div></div>
+
+<p>The marker can include a suffix such as <code class="language-plaintext highlighter-rouge">(development)</code> or <code class="language-plaintext highlighter-rouge">unreleased</code>.
+A locally built gem or version marker alone does not prove that a version has
+been published to RubyGems or tagged on GitHub.</p>
+
+<p>This marker is present on pages using the theme’s head include. If it is absent,
+check whether a local layout or head include replaced it. If the page is old,
+<a href="./42-unpublished-changes">verify the publishing run and website address</a>.</p>
+
+<p class="alert alert-info p-3 mx-2 mb-3"><strong>The marker is not an exact commit identifier.</strong> It cannot identify a specific
+unpinned remote-theme revision or describe local overrides. A version selected
+in source also does not prove that the latest build has been published.</p>
+
+<p>Keep the configured tag or resolved gem version with your troubleshooting
+notes. Before relying on a documented feature, check its release caveat. When
+ready to change versions, use the <a href="./20-remote-theme">remote-theme</a> or
+<a href="./21-gem-theme">gem installation guide</a>, and review
+<a href="./45-custom-hooks#scope-and-precedence">local overrides</a>.</p>
+
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#check-the-selected-theme" class="nav-link">Check the selected theme</a></li><li class="nav-item d-block"><a href="#compare-with-the-published-website" class="nav-link">Compare with the published website</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#docs" rel="tag">docs</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#installation" rel="tag">installation</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#theme-updates" rel="tag">theme-updates</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2>Related documentation</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/46-migration-fields">Migration field mappings</a></p>
+                    <p class="card-text small mb-0">Legacy patterns, supported fields and integration constraints</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/21-gem-theme">Install using the theme gem</a></p>
+                    <p class="card-text small mb-0">Add the released theme to an existing Jekyll site</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/20-remote-theme">Install using a remote theme</a></p>
+                    <p class="card-text small mb-0">Add the theme to an existing Jekyll site</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration">Migrating from another Jekyll theme</a></p>
+                    <p class="card-text small mb-0">Keep your content and URLs while switching themes</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/09-run-starter">Run and publish a starter example</a></p>
+                    <p class="card-text small mb-0">Set up one of the minimal Jekyll sites</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/08-starter-examples">Starter examples reference</a></p>
+                    <p class="card-text small mb-0">Small site sources and annotated demonstrations</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>

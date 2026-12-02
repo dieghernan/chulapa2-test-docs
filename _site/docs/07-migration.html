@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Migrating from another Jekyll theme · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/docs/07-migration">
+    <meta name="description" content="Move an existing Jekyll site to Chulapa with a pinned remote theme and a practical migration checklist.">
+    <meta property="og:description" content="Move an existing Jekyll site to Chulapa with a pinned remote theme and a practical migration checklist.">
+    <meta property="og:title" content="Migrating from another Jekyll theme · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/07-migration#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/docs/07-migration",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Migrating from another Jekyll theme",
+            "description": "Move an existing Jekyll site to Chulapa with a pinned remote theme and a practical migration checklist.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/docs/07-migration#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/07-migration#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "http://localhost:4000/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "http://localhost:4000/chulapa2-test-docs/docs"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Migrating from another Jekyll theme"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link active fw-bold" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item active" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration" aria-current="page"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
+        <div class="container py-7">
+          <div class="row justify-content-center">
+            <div class="col-12">
+              <h1 class="fs-5xl">Migrating from another Jekyll theme</h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle fs-2xl">Keep your content and URLs while switching themes</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/docs">Docs</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration">Migrating from another Jekyll theme</a></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5" data-bs-spy="scroll" data-bs-target="#chulapa-toc">
+            <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Table of contents">
+              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#1-prepare-your-site" class="nav-link justify-content-start px-0 py-1">1. Prepare your site</a></li><li class="nav-item d-block"><a href="#2-switch-to-a-pinned-remote-theme" class="nav-link justify-content-start px-0 py-1">2. Switch to a pinned remote theme</a></li><li class="nav-item d-block"><a href="#3-adapt-layouts-and-front-matter" class="nav-link justify-content-start px-0 py-1">3. Adapt layouts and front matter</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#layouts-and-page-front-matter" class="nav-link justify-content-start px-0 py-1">Layouts and page front matter</a></li></ul></li><li class="nav-item d-block"><a href="#4-reconnect-navigation-and-integrations" class="nav-link justify-content-start px-0 py-1">4. Reconnect navigation and integrations</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#site-configuration-and-integrations" class="nav-link justify-content-start px-0 py-1">Site configuration and integrations</a></li><li class="nav-item d-block"><a href="#local-overrides-and-release-boundary" class="nav-link justify-content-start px-0 py-1">Local overrides and release boundary</a></li></ul></li><li class="nav-item d-block"><a href="#5-preview-then-publish" class="nav-link justify-content-start px-0 py-1">5. Preview, then publish</a></li><li class="nav-item d-block"><a href="#upgrade-to-v230" class="nav-link justify-content-start px-0 py-1">Upgrade to v2.3.0</a></li><li class="nav-item d-block"><a href="#common-migration-problems" class="nav-link justify-content-start px-0 py-1">Common migration problems</a></li><li class="nav-item d-block"><a href="#migration-checklist" class="nav-link justify-content-start px-0 py-1">Migration checklist</a></li></ul>
+            </nav>
+            <p>Keep your posts, pages and images. This guide assumes your site already builds
+with Jekyll and has a <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">Gemfile</code>.</p>
+
+<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Before switching themes:</strong> save a backup or create a migration branch. Theme-specific
+settings and layouts are not converted automatically; check the preview before publishing.</p>
+
+<p>Follow steps 1–5, then use the <a href="#migration-checklist">migration checklist</a>.
+For field-by-field lookup, use the <a href="#layouts-and-page-front-matter">migration mappings</a> below.</p><h2 id="1-prepare-your-site">1. Prepare your site<a href="#1-prepare-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Prepare your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Prepare your site</span></a></h2>
+
+<p>Create a migration branch or backup. Record your home page, a post, a page,
+search and feed URLs so you can check them after switching themes.
+Keep your existing <code class="language-plaintext highlighter-rouge">url</code>, <code class="language-plaintext highlighter-rouge">baseurl</code>, <code class="language-plaintext highlighter-rouge">permalink</code> and custom domain settings
+unless you intend to change your public addresses.</p>
+
+<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Check local overrides first.</strong> Files in <code class="language-plaintext highlighter-rouge">_layouts</code>, <code class="language-plaintext highlighter-rouge">_includes</code> and <code class="language-plaintext highlighter-rouge">assets</code>
+with the same paths as theme files take precedence. Old copies can hide the new
+design or keep loading old scripts. Review them individually; move obsolete
+theme copies outside the site source, preserving your own content and customizations.</p>
+
+<p>Keep useful custom layouts and includes, then adapt their parent layouts, include
+paths and CSS to the new theme. For site-wide additions, prefer the supported
+<a href="./45-custom-hooks">custom hooks reference</a>
+over copying a complete theme layout.</p><h2 id="2-switch-to-a-pinned-remote-theme">2. Switch to a pinned remote theme<a href="#2-switch-to-a-pinned-remote-theme" class="chulapa-heading-anchor" title="Permalink to 2. Switch to a pinned remote theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Switch to a pinned remote theme</span></a></h2>
+
+<p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, remove the old <code class="language-plaintext highlighter-rouge">theme</code> and replace any existing <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@</span>
+</code></pre></div></div>
+
+<p>Add these entries to your existing <code class="language-plaintext highlighter-rouge">plugins</code> list, keeping unrelated plugins:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">plugins</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s">jekyll-remote-theme</span>
+  <span class="pi">-</span> <span class="s">jekyll-include-cache</span>
+</code></pre></div></div>
+
+<p>In your <code class="language-plaintext highlighter-rouge">Gemfile</code>, add these dependencies if missing:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"jekyll-remote-theme"</span>
+<span class="n">gem</span> <span class="s2">"jekyll-include-cache"</span>
+</code></pre></div></div>
+
+<p>Remove the old theme gem if nothing else uses it. Keep Jekyll and dependencies
+needed by your content or publishing workflow. The
+<a href="https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile">personal-blog Gemfile</a>
+provides a dependency reference; merge it with your file rather than replacing it.
+Run <code class="language-plaintext highlighter-rouge">bundle install</code>.</p>
+
+<p class="alert alert-info p-3 mx-2 mb-3">Use the published version above for the features described here. An unpinned
+theme follows <code class="language-plaintext highlighter-rouge">main</code>. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.</p><h2 id="3-adapt-layouts-and-front-matter">3. Adapt layouts and front matter<a href="#3-adapt-layouts-and-front-matter" class="chulapa-heading-anchor" title="Permalink to 3. Adapt layouts and front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Adapt layouts and front matter</span></a></h2>
+
+<p>Review <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults as well as the settings between <code class="language-plaintext highlighter-rouge">---</code> lines in
+posts and pages. Explicit page values override defaults: an old <code class="language-plaintext highlighter-rouge">layout: post</code>
+will still need changing even if you set a new post default.</p><h3 id="layouts-and-page-front-matter">Layouts and page front matter<a href="#layouts-and-page-front-matter" class="chulapa-heading-anchor" title="Permalink to Layouts and page front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Layouts and page front matter</span></a></h3>
+
+<div class="table-responsive"><table class="table table-sm table-striped">
+  <thead>
+    <tr>
+      <th>Existing setting or purpose</th>
+      <th>Field or combination in <span class="chulapa">Chulapa</span></th>
+      <th>Constraint or reference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">layout: post</code> for an article</td>
+      <td><code class="language-plaintext highlighter-rouge">layout: default</code>, <code class="language-plaintext highlighter-rouge">header_type: post</code></td>
+      <td><a href="./04-layouts#default">Layout reference</a>.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">layout: page</code> for a regular page</td>
+      <td><code class="language-plaintext highlighter-rouge">layout: default</code>, <code class="language-plaintext highlighter-rouge">header_type: base</code></td>
+      <td>Standalone page addresses still follow their configured permalink.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">image</code> or <code class="language-plaintext highlighter-rouge">cover</code> for a header photograph</td>
+      <td><code class="language-plaintext highlighter-rouge">header_img</code> with a suitable <code class="language-plaintext highlighter-rouge">header_type</code></td>
+      <td>The old field is not translated; <a href="./04-layouts#options">header options</a> specify the supported types.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">toc: true</code></td>
+      <td><code class="language-plaintext highlighter-rouge">show_toc: true</code></td>
+      <td><a href="./04-layouts#options">TOC options</a>.</td>
+    </tr>
+    <tr>
+      <td>Page <code class="language-plaintext highlighter-rouge">comments: true</code></td>
+      <td><code class="language-plaintext highlighter-rouge">show_comments: true</code></td>
+      <td>Also needs the site provider and a comment-capable layout.</td>
+    </tr>
+    <tr>
+      <td>Page <code class="language-plaintext highlighter-rouge">search: false</code></td>
+      <td><code class="language-plaintext highlighter-rouge">include_on_search: false</code></td>
+      <td>Local Lunr/Fuse/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive.</td>
+    </tr>
+    <tr>
+      <td>Post or collection document in built-in feeds</td>
+      <td><code class="language-plaintext highlighter-rouge">include_on_feed: true</code></td>
+      <td>Requires a date; set collection dates explicitly (in the development version, an undated document needs <code class="language-plaintext highlighter-rouge">last_modified_at</code>) and <code class="language-plaintext highlighter-rouge">output: true</code> to publish linked collection articles. Standalone pages are not selected. <a href="./56-publish-feeds">Feed constraints</a>.</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>Keep <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">categories</code>, <code class="language-plaintext highlighter-rouge">tags</code> and existing public permalinks.
+Replace obsolete includes and classes using the
+<a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p><h2 id="4-reconnect-navigation-and-integrations">4. Reconnect navigation and integrations<a href="#4-reconnect-navigation-and-integrations" class="chulapa-heading-anchor" title="Permalink to 4. Reconnect navigation and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Reconnect navigation and integrations</span></a></h2>
+
+<p>Translate old settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving unrelated settings,
+existing addresses and provider identifiers. In the preview, follow the
+edited menu and footer links, test search and open an old comment thread.</p><h3 id="site-configuration-and-integrations">Site configuration and integrations<a href="#site-configuration-and-integrations" class="chulapa-heading-anchor" title="Permalink to Site configuration and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration and integrations</span></a></h3>
+
+<div class="table-responsive"><table class="table table-sm table-striped">
+  <thead>
+    <tr>
+      <th>Purpose</th>
+      <th>Fields or output</th>
+      <th>Constraint or reference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Site author stored as a plain string</td>
+      <td><code class="language-plaintext highlighter-rouge">author</code> mapping with <code class="language-plaintext highlighter-rouge">name</code></td>
+      <td>Other profile fields are in <a href="./02-config#site-author">Site author</a>; guest page authors have their own mapping.</td>
+    </tr>
+    <tr>
+      <td>Appearance</td>
+      <td><code class="language-plaintext highlighter-rouge">chulapa-skin.skin</code></td>
+      <td>Exact supported skin name; fonts/color overrides remain separate. <a href="./03-theming">Theming reference</a>.</td>
+    </tr>
+    <tr>
+      <td>Navbar</td>
+      <td><code class="language-plaintext highlighter-rouge">navbar.nav</code> entries: <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">url</code>, optional <code class="language-plaintext highlighter-rouge">child</code></td>
+      <td>One dropdown level; old links are not imported. <a href="./02-config#navbar">Navbar</a>.</td>
+    </tr>
+    <tr>
+      <td>Footer</td>
+      <td><code class="language-plaintext highlighter-rouge">footer.links</code> entries: <code class="language-plaintext highlighter-rouge">label</code>, <code class="language-plaintext highlighter-rouge">icon</code>, <code class="language-plaintext highlighter-rouge">url</code>; <code class="language-plaintext highlighter-rouge">footer.copyright</code></td>
+      <td>Old links/copyright are not translated. <a href="./02-config#footer">Footer</a>.</td>
+    </tr>
+    <tr>
+      <td>Search</td>
+      <td><code class="language-plaintext highlighter-rouge">search.provider</code>, <code class="language-plaintext highlighter-rouge">search.landing_page</code>; page <code class="language-plaintext highlighter-rouge">layout: search</code>, matching <code class="language-plaintext highlighter-rouge">permalink</code></td>
+      <td>Default path <code class="language-plaintext highlighter-rouge">/search</code>; provider selection creates neither page nor hosted index. <a href="./02-config#search-engines">Search reference</a>.</td>
+    </tr>
+    <tr>
+      <td>Comments</td>
+      <td><code class="language-plaintext highlighter-rouge">comments.provider</code>, provider identifiers; page/default <code class="language-plaintext highlighter-rouge">show_comments</code></td>
+      <td>No automatic provider migration; existing discussion IDs and URLs affect matching. Cactus ID migration, corrected Welcomments URLs in v2.2.0 and legacy local corrections are in <a href="./02-config#comments">Comments</a>.</td>
+    </tr>
+    <tr>
+      <td>Existing subscriber addresses</td>
+      <td><code class="language-plaintext highlighter-rouge">/atom.xml</code>, <code class="language-plaintext highlighter-rouge">/rss.xml</code>, optional jekyll-feed <code class="language-plaintext highlighter-rouge">/feed.xml</code></td>
+      <td>Built-in feeds select dated posts/collection documents with <code class="language-plaintext highlighter-rouge">include_on_feed: true</code>; collection output must publish linked articles. jekyll-feed’s default path can coexist; two generators must not write the same path.</td>
+    </tr>
+    <tr>
+      <td>Google Analytics 4</td>
+      <td><code class="language-plaintext highlighter-rouge">gtag_id</code></td>
+      <td>Existing measurement ID; duplicate custom tracking scripts can count twice. <a href="./02-config#google-analytics">GA reference</a>.</td>
+    </tr>
+    <tr>
+      <td>GoatCounter</td>
+      <td><code class="language-plaintext highlighter-rouge">goatcounter</code></td>
+      <td>Requires v2.2.0; <a href="./02-config#goatcounter-analytics">version and production constraints</a>.</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<p>For setup steps, see <a href="./12-fusejs-search">local search</a>,
+<a href="./02-config#comments">comment providers</a> and
+<a href="./57-jekyll-feed">preserving a feed URL</a>.</p><h3 id="local-overrides-and-release-boundary">Local overrides and release boundary<a href="#local-overrides-and-release-boundary" class="chulapa-heading-anchor" title="Permalink to Local overrides and release boundary"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local overrides and release boundary</span></a></h3>
+
+<p>Local layouts, includes and assets can override either installation method.
+Keep useful overrides and adapt them using <a href="./45-custom-hooks">Custom hooks</a>.
+A version pin limits available features. Mermaid, PhotoSwipe and GoatCounter
+require v2.2.0 or later.</p><h2 id="5-preview-then-publish">5. Preview, then publish<a href="#5-preview-then-publish" class="chulapa-heading-anchor" title="Permalink to 5. Preview, then publish"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Preview, then publish</span></a></h2>
+
+<p>Run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve</code>. Restart it after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.
+Check representative pages against the URLs you recorded, including images
+and links when your site uses a <code class="language-plaintext highlighter-rouge">baseurl</code>. Review titles, descriptions and
+canonical URLs in the generated HTML.</p>
+
+<p>Keep an existing publishing workflow if it installs the new dependencies and
+builds your site successfully. If you need GitHub Actions publishing:</p>
+
+<ol>
+  <li>In your repository, open <strong>Settings &gt; Pages</strong> and select <strong>GitHub Actions</strong>.</li>
+  <li>Add a workflow under <code class="language-plaintext highlighter-rouge">.github/workflows/</code>, using the
+<a href="https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml">template workflow</a>
+as a starting point. Adapt its branch and build settings to your repository.</li>
+  <li>Keep the published version pin in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Merge the migration when the preview
+is ready, then check the publishing run in <strong>Actions</strong>.</li>
+  <li>Open the address in <strong>Settings &gt; Pages</strong> and repeat the checklist’s live checks.
+Analytics may load only in production; verify it there.</li>
+</ol><h2 id="upgrade-to-v230">Upgrade to v2.3.0<a href="#upgrade-to-v230" class="chulapa-heading-anchor" title="Permalink to Upgrade to v2.3.0"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upgrade to v2.3.0</span></a></h2>
+
+<p>When upgrading from v2.2.0, check these changes in v2.3.0:</p>
+
+<ul>
+  <li><strong>Icons.</strong> Font Awesome Free 7 is the default. Set <code class="language-plaintext highlighter-rouge">fa_version: 6</code> in
+<code class="language-plaintext highlighter-rouge">_config.yml</code> to keep the previous hosted version. If you use a kit with
+legacy icon names, enable v4 compatibility in the kit settings. See
+<a href="./02-config#font-awesome">Font Awesome settings</a>.</li>
+  <li><strong>Copied script includes.</strong> Update your copy of <code class="language-plaintext highlighter-rouge">_includes/components/scripts.html</code>
+to use Bootstrap 4.6.2 and Popper.js 1.16.1. Copy the matching integrity
+hashes with the script URLs. See <a href="./04-layouts#javascript-assets-and-local-overrides">JavaScript assets and local overrides</a>.</li>
+  <li><strong>Copied Fuse.js search pages.</strong> Use the updated adapter and load it as a
+module. Check the order and number of results for your usual queries. See
+<a href="./12-fusejs-search">Fuse.js setup</a>. The development version replaces the
+adapters with a shared search; see <a href="./12-fusejs-search#copied-search-pages">copied search pages</a>.</li>
+  <li><strong>Feeds.</strong> Check existing subscriptions at <code class="language-plaintext highlighter-rouge">/atom.xml</code> and <code class="language-plaintext highlighter-rouge">/rss.xml</code>.
+If your site already serves a custom <code class="language-plaintext highlighter-rouge">/feed.json</code> or <code class="language-plaintext highlighter-rouge">/subscribe/</code>, check
+which content the build publishes at those URLs. See <a href="./56-publish-feeds">Publish posts in the
+built-in feeds</a>.</li>
+</ul><h2 id="common-migration-problems">Common migration problems<a href="#common-migration-problems" class="chulapa-heading-anchor" title="Permalink to Common migration problems"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Common migration problems</span></a></h2>
+
+<div class="table-responsive"><table class="table table-sm table-striped">
+  <thead>
+    <tr>
+      <th>Problem</th>
+      <th>What to check or change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>The old design is still visible</td>
+      <td>Review local <code class="language-plaintext highlighter-rouge">_layouts</code>, <code class="language-plaintext highlighter-rouge">_includes</code> and matching assets. Move obsolete theme copies outside the source; adapt useful customizations rather than deleting all custom files. Rebuild and refresh.</td>
+    </tr>
+    <tr>
+      <td>Jekyll reports an unknown <code class="language-plaintext highlighter-rouge">include_cached</code> tag</td>
+      <td>Install <code class="language-plaintext highlighter-rouge">jekyll-include-cache</code>, enable it under <code class="language-plaintext highlighter-rouge">plugins</code>, run <code class="language-plaintext highlighter-rouge">bundle install</code> and restart Jekyll.</td>
+    </tr>
+    <tr>
+      <td>A layout is missing, or an old include fails</td>
+      <td>Check explicit page front matter and configuration defaults for old layout names. Translate theme-specific includes; use <code class="language-plaintext highlighter-rouge">layout: default</code> for ordinary posts and pages.</td>
+    </tr>
+    <tr>
+      <td>CSS or images return 404</td>
+      <td>Check <code class="language-plaintext highlighter-rouge">url</code>, <code class="language-plaintext highlighter-rouge">baseurl</code> and asset paths. Keep <code class="language-plaintext highlighter-rouge">url</code> as the domain and use <code class="language-plaintext highlighter-rouge">baseurl</code> for the site subpath. See <a href="./02-config#a-site-settingsseo">site settings</a>.</td>
+    </tr>
+    <tr>
+      <td>Search opens a missing page or returns no results</td>
+      <td>Check <code class="language-plaintext highlighter-rouge">search.provider</code>, create the search page and match its permalink to <code class="language-plaintext highlighter-rouge">search.landing_page</code>. For local providers check <code class="language-plaintext highlighter-rouge">include_on_search</code>; Algolia needs its uploaded index and uses <code class="language-plaintext highlighter-rouge">files_to_exclude</code> for exclusions. Check the chosen <a href="./02-config#search-engines">provider guide</a>.</td>
+    </tr>
+    <tr>
+      <td>Readers’ feed URL stops working, or posts are missing</td>
+      <td>Preserve the existing feed URL. Keep <code class="language-plaintext highlighter-rouge">jekyll-feed</code> for <code class="language-plaintext highlighter-rouge">/feed.xml</code> if needed; built-in feeds require dates and <code class="language-plaintext highlighter-rouge">include_on_feed: true</code>. Avoid duplicate output paths.</td>
+    </tr>
+  </tbody>
+</table></div><h2 id="migration-checklist">Migration checklist<a href="#migration-checklist" class="chulapa-heading-anchor" title="Permalink to Migration checklist"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Migration checklist</span></a></h2>
+
+<ul class="task-list">
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Save a backup or migration branch and record important URLs.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Review local layouts, includes and assets for old theme overrides.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Set <code class="language-plaintext highlighter-rouge">remote_theme: dieghernan/chulapa@</code> and remove conflicting theme settings.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Install and enable both remote-theme and include-cache plugins.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Translate layouts and front matter, including <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Replace old theme-specific includes and classes used in content.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Adapt author details and skin; rebuild navbar/footer links and check destinations.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Test search and an existing comment thread, if enabled.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Open the feed URLs used by your readers and check recent posts.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Check analytics configuration and remove duplicate tracking snippets.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Preview on mobile and with a keyboard; verify images, URLs and metadata.</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Publish, check the build result and repeat the key checks on the live site.</li>
+</ul>
+
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#1-prepare-your-site" class="nav-link">1. Prepare your site</a></li><li class="nav-item d-block"><a href="#2-switch-to-a-pinned-remote-theme" class="nav-link">2. Switch to a pinned remote theme</a></li><li class="nav-item d-block"><a href="#3-adapt-layouts-and-front-matter" class="nav-link">3. Adapt layouts and front matter</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#layouts-and-page-front-matter" class="nav-link">Layouts and page front matter</a></li></ul></li><li class="nav-item d-block"><a href="#4-reconnect-navigation-and-integrations" class="nav-link">4. Reconnect navigation and integrations</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#site-configuration-and-integrations" class="nav-link">Site configuration and integrations</a></li><li class="nav-item d-block"><a href="#local-overrides-and-release-boundary" class="nav-link">Local overrides and release boundary</a></li></ul></li><li class="nav-item d-block"><a href="#5-preview-then-publish" class="nav-link">5. Preview, then publish</a></li><li class="nav-item d-block"><a href="#upgrade-to-v230" class="nav-link">Upgrade to v2.3.0</a></li><li class="nav-item d-block"><a href="#common-migration-problems" class="nav-link">Common migration problems</a></li><li class="nav-item d-block"><a href="#migration-checklist" class="nav-link">Migration checklist</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#docs" rel="tag">docs</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#installation" rel="tag">installation</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#theme-updates" rel="tag">theme-updates</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2>Related documentation</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/55-check-theme-version">Check which theme version your site uses</a></p>
+                    <p class="card-text small mb-0">Identify the selected release before troubleshooting or upgrading</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/46-migration-fields">Migration field mappings</a></p>
+                    <p class="card-text small mb-0">Legacy patterns, supported fields and integration constraints</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/21-gem-theme">Install using the theme gem</a></p>
+                    <p class="card-text small mb-0">Add the released theme to an existing Jekyll site</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/20-remote-theme">Install using a remote theme</a></p>
+                    <p class="card-text small mb-0">Add the theme to an existing Jekyll site</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/09-run-starter">Run and publish a starter example</a></p>
+                    <p class="card-text small mb-0">Set up one of the minimal Jekyll sites</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/08-starter-examples">Starter examples reference</a></p>
+                    <p class="card-text small mb-0">Small site sources and annotated demonstrations</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>

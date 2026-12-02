@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Welcome · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome">
+    <meta name="description" content="The first post introduces Chulapa and explains how Bootstrap and a few configuration settings let each site have its own look without writing CSS.">
+    <meta property="og:description" content="The first post introduces Chulapa and explains how Bootstrap and a few configuration settings let each site have its own look without writing CSS.">
+    <meta property="og:title" content="Welcome · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg">
+    <meta property="og:image:alt" content="A woman in traditional Madrid dress seen from behind in a black-and-white photograph.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="article:published_time" content="2020-05-15T00:00:00+01:00">
+    <meta property="article:tag" content="news">
+    <meta property="article:tag" content="bootstrap">
+    <meta property="article:tag" content="jekyll">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Welcome",
+            "description": "The first post introduces Chulapa and explains how Bootstrap and a few configuration settings let each site have its own look without writing CSS.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#breadcrumb" },
+            "mainEntity": { "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#article" }
+          },
+          {
+            "@type": "BlogPosting",
+            "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#article",
+            "mainEntityOfPage": { "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#webpage" },
+            "headline": "Welcome",
+            "datePublished": "2020-05-15T00:00:00+01:00",
+            "author": {
+              "@type": "Person",
+              "name": "dieghernan",
+              "image": "http://localhost:4000/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png",
+              "homeLocation": {
+                "@type": "Place",
+                "name": "Madrid, Spain"
+              },
+              "sameAs": [
+                "https://github.com/dieghernan/",
+                "https://dieghernan.github.io/",
+                "https://stackoverflow.com/users/7877917/dieghernan"
+              ]
+            },
+            "keywords": [
+              "news",
+              "bootstrap",
+              "jekyll"
+            ],
+            "image": [
+              "http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Blog",
+                "item": "http://localhost:4000/chulapa2-test-docs/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Welcome"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main>
+      <header class="chulapa-header text-start">
+        <img class="chulapa-header-banner d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
+             alt="">
+        <div class="container pt-7">
+          <div class="row justify-content-center">
+            <div class="col-12 lg:col-8">
+              <h1 class="fs-4xl">Welcome</h1>
+              <p class="chulapa-subtitle fs-lg">Why I built a Jekyll theme for my GitHub Pages sites</p>
+              <hr class="mb-0">
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-5 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/blog/">Blog</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></li>
+              </ol>
+            </nav>
+            <p class="chulapa-page-date mb-0">
+              <time datetime="2020-05-15T00:00:00+01:00">15 May 2020</time>
+            </p>
+          </div>
+          <div class="col-auto lg:col-3 d-flex flex-wrap justify-content-end align-self-start gap-3 fs-lg chulapa-share-links">
+            <a href="https://twitter.com/intent/tweet?url=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fblog%2F20200515_welcome&amp;text=Welcome&amp;via=dhernangomez&amp;hashtags=news%2Cbootstrap%2Cjekyll" title="Share on X" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://bsky.app/intent/compose?text=Welcome+http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fblog%2F20200515_welcome+%23news+%23bootstrap+%23jekyll" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="bi bi-bluesky" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.facebook.com/sharer.php?u=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fblog%2F20200515_welcome" title="Share on Facebook" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://api.whatsapp.com/send?text=Welcome+http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fblog%2F20200515_welcome" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.linkedin.com/shareArticle?url=http%3A%2F%2Flocalhost%3A4000%2Fchulapa2-test-docs%2Fblog%2F20200515_welcome&amp;title=Welcome" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="row">
+          <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
+            <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
+              <div class="d-flex lg:flex-column align-items-center gap-2">
+                <span class="avatar avatar-xl"><img class="avatar-img" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt=""></span>
+                <span class="fw-bold">dieghernan</span>
+              </div>
+              <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+                <ul class="list-unstyled d-flex flex-wrap lg:justify-content-center gap-2 mb-0">
+                  <li><a href="https://github.com/dieghernan/" rel="me" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+                  <li><a href="https://dieghernan.github.io/" rel="me" title="Blog" aria-label="Blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">Blog</span></a></li>
+                  <li><a href="https://stackoverflow.com/users/7877917/dieghernan" rel="me" title="StackOverflow" aria-label="StackOverflow"><!-- Icon "fab fa-stack-overflow" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-stack-overflow">StackOverflow</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+          <article class="col-12 lg:col-8 py-5">
+            <p>Welcome to <span class="chulapa">Chulapa</span>. This is another Jekyll theme
+that you can use for creating your site.</p><h2 id="motivation">Motivation<a href="#motivation" class="chulapa-heading-anchor" title="Permalink to Motivation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Motivation</span></a></h2>
+
+<p>In the last couple of years I created some tiny websites using GitHub Pages.
+However, I was not very happy with some of the thousands of Jekyll themes
+available, since I didn’t find one that met all my requirements:</p>
+
+<ul>
+  <li>Easy to use</li>
+  <li>Awesome looking</li>
+  <li>Plenty of add-ons</li>
+  <li>Feed</li>
+</ul>
+
+<p>So, as a way to challenge myself, I decided to build this one from scratch. My main references were <a href="https://beautifuljekyll.com/">Beautiful Jekyll</a> and <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a>, that are two pretty good options, much more mature than this one and with hundreds of users. So, why not learn from them? There are pieces and components of these themes on this one.</p><h2 id="one-theme-a-thousand-looks">One theme, a thousand looks<a href="#one-theme-a-thousand-looks" class="chulapa-heading-anchor" title="Permalink to One theme, a thousand looks"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to One theme, a thousand looks</span></a></h2>
+
+<p>Without prior knowledge of CSS, I taught myself about rules, specificities,
+flexboxes, etc. through implementing <strong>Bootstrap v4</strong> as the CSS base of <span class="chulapa">Chulapa</span>.</p>
+
+<p>This is not the first theme with this implementation, but I found the way to
+configure it via <code class="language-plaintext highlighter-rouge">_config.yml</code>, which allows any user to easily change the look of
+the site without needing to write CSS or SCSS. On top of that, implementing
+Bootstrap themes from third parties is fast and reliable.</p>
+
+<p>The huge advantage is that, if you give it a go, you can use <span class="chulapa">Chulapa</span> in any site you want but still define a unique
+look to each of them. No one could notice that the theme is the same!</p><h2 id="next-steps">Next steps<a href="#next-steps" class="chulapa-heading-anchor" title="Permalink to Next steps"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Next steps</span></a></h2>
+
+<p>When this post was written in May 2020, <span class="chulapa">Chulapa</span> was still in development. Stable releases are now available; see the <a href="http://localhost:4000/chulapa2-test-docs/docs/01-install">installation guide</a> for setup instructions.</p>
+
+<p>The theme uses Bootstrap 4. See the <a href="http://localhost:4000/chulapa2-test-docs/docs/02-config#font-awesome">Font Awesome reference</a> for icon versions and compatibility settings.</p>
+
+          </article>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <nav class="chulapa-post-nav" aria-label="Adjacent pages">
+          <ul class="row g-3 list-unstyled mb-0">
+            <li class="col-6 ms-auto">
+              <a class="btn-solid theme-primary w-100 justify-content-end rounded-start-0 rounded-end" href="http://localhost:4000/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot" rel="next">
+                <span class="text-truncate"><span class="visually-hidden">Next: </span>Ask Chulapa</span>
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/tags#news" rel="tag">news</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/tags#bootstrap" rel="tag">bootstrap</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/tags#jekyll" rel="tag">jekyll</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3 chulapa-recommendations-bare">
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></p>
+                    <p class="card-text small mb-0">Reading series, copyable citations, callouts and more ways to subscribe</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></p>
+                    <p class="card-text small mb-0">Dark mode, diagrams, galleries and new starter examples</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-10-22T00:00:00+01:00">October 22, 2026</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></p>
+                    <p class="card-text small mb-0">New looks, more search options and better metadata</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-10-09T00:00:00+01:00">October 09, 2026</time>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+  </body>
+</html>

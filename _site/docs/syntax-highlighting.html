@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en-US" data-bs-theme="light" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Syntax highlighting reference · Chulapa</title>
+    <link rel="canonical" href="http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting">
+    <meta property="og:url" content="http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting">
+    <meta name="description" content="Browse available syntax highlighting styles and compare rendered code examples.">
+    <meta property="og:description" content="Browse available syntax highlighting styles and compare rendered code examples.">
+    <meta property="og:title" content="Syntax highlighting reference · Chulapa">
+    <meta property="og:site_name" content="Chulapa">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting#webpage",
+            "url": "http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting",
+            "isPartOf": { "@id": "http://localhost:4000/chulapa2-test-docs/#website" },
+            "inLanguage": "en-US",
+            "name": "Syntax highlighting reference",
+            "description": "Browse available syntax highlighting styles and compare rendered code examples.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png"
+            },
+            "breadcrumb": { "@id": "http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "http://localhost:4000/chulapa2-test-docs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "http://localhost:4000/chulapa2-test-docs/docs"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Syntax highlighting reference"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;display=swap">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" href="http://localhost:4000/chulapa2-test-docs/assets/css/custom.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="http://localhost:4000/chulapa2-test-docs/">
+            <img src="http://localhost:4000/chulapa2-test-docs/assets/img/site/brand-white.png" width="30" height="30" alt="">
+            <span>Home</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="http://localhost:4000/chulapa2-test-docs/search"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-2"
+                          aria-controls="primary-submenu-2-items">
+                    <span>Docs</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-2-items" aria-labelledby="primary-submenu-2">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs"><span>Documentation</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/00-start"><span>Start here</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/07-migration"><span>Migrating from another theme</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs/02-config"><span>Configuration reference</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#appearance-and-branding"><span>Customize your site</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/docs#maintenance-and-troubleshooting"><span>Troubleshooting</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/tutorials"><span>Tutorials</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://localhost:4000/chulapa2-test-docs/skins"><span>Skins</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-4"
+                          aria-controls="primary-submenu-4-items">
+                    <span>Demos</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-4-items" aria-labelledby="primary-submenu-4">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo"><span>Index</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/archive"><span>Archive (all)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/tags"><span>Tag Cloud (2 cols)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/category"><span>Category Cloud (single)</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_google"><span>Search Google CSE</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_lunr"><span>Search LUNR</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_minisearch"><span>Search MiniSearch</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_fusejs"><span>Search Fuse.js</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/search_simple"><span>Search Simple Jekyll Search</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/13-mermaid"><span>Mermaid diagrams</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/14-photoswipe"><span>PhotoSwipe</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/minimal-header"><span>Minimal with header</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/demo/classic-navbar"><span>Classic Navbar</span></a>
+                  </div>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
+                    <span>About</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/license"><span>License</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/showcase"><span>Showcase</span></a>
+                    <a class="menu-item" href="http://localhost:4000/chulapa2-test-docs/contribute"><span>Contribute</span></a>
+                    <a class="menu-item" href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md"><span>Changelog</span></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-test-docs/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-test-docs/search" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <div id="chulapa-content" tabindex="-1"></div>
+    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
+        <div class="container py-7">
+          <div class="row justify-content-center">
+            <div class="col-12">
+              <h1 class="fs-5xl">Syntax highlighting reference</h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle fs-2xl">Available styles and rendered code specimens</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-8 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/">Home</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="http://localhost:4000/chulapa2-test-docs/docs">Docs</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="http://localhost:4000/chulapa2-test-docs/docs/syntax-highlighting">Syntax highlighting reference</a></li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5">
+            <p>Lookup for highlighting style identifiers and code specimens. The selector
+previews a style on this page and displays its configuration mapping. For the
+editing and publishing procedure, use <a href="./25-code-highlighting">Change code highlighting</a>.</p>
+
+<p class="alert alert-info p-3 mx-2 mb-3">Changing this preview does not save the style on your own website.</p>
+
+<p id="count" class="lead mb-2"></p>
+
+<div class="dropdown my-4">
+  <button class="btn btn-sm btn-primary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Select style</button>
+  <div id="list" class="dropdown-menu" aria-labelledby="dropdownMenuButton" style="max-height: 30vh;overflow-y: auto;">
+  </div>
+</div>
+
+<p><span id="config">None</span></p>
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">chulapa-skin</span><span class="pi">:</span>
+<span class="na">  highlight</span><span class="pi">:</span>  <span class="s" id="selected"></span></code></pre></div></div>
+
+<script>
+  var styles = ['abap','algol','algol_nu','arduino','autumn','base16','borland',
+  'bw','coffee','cobalt2','colorful','cran','default','dracula','emacs','friendly',
+  'friendly_grayscale','fruity','github.dark','github','gruvbox.dark',
+  'gruvbox.light','gruvbox','igor','igorpro','inkpot','lightbulb','lilypond',
+  'lovelace','magritte','manni','material','molokai','monokai',
+  'monokai.sublime','murphy','native','night-owl', 'nord.darker','nord','oksolar.dark',
+  'oksolar.light','one.dark','panda', 'paraiso.dark','paraiso.light','pastie','perldoc',
+  'rainbow_dash','rrt','sas','selenized.black','selenized.dark',
+  'selenized.light','selenized.white','skeletor','solarized.dark',
+  'solarized.light','stackoverflow.dark','stackoverflow.light','staroffice',
+  'stata.dark','stata.light','tango', 'thankful_eyes','trac','tulip','vim',
+  'vs','xcode','zenburn'].sort();
+  
+  styles.forEach(function(word) {
+  	var row = document.createElement('a');
+  	row.classList.add('dropdown-item');
+  	row.href = 'javascript:void(0)';
+    row.textContent = word;
+  	row.setAttribute("onclick", "reaplyStyles('" + word + "');");
+  	document.getElementById('list').appendChild(row);
+  });
+  document.getElementById("count").innerHTML = "A total of <span class='font-weight-bold'>" + styles.length + "</span> highlighting styles available";
+  
+  var csshigh = document.getElementById("csshigh");
+  	function reaplyStyles(themename){
+  		csshigh.href = 'https://dieghernan.github.io/chulapa/assets/css/highlighter/'+themename+'.css';
+  		
+  		title = document.getElementById("config");
+  		
+    title.innerHTML = 'Configuration mapping';
+  		
+  		sel = document.getElementById("selected");  	
+      sel.textContent = themename;
+  		btn = document.getElementById("dropdownMenuButton");  	
+      btn.textContent = themename;
+  		
+      return true;
+  }
+
+</script><h2 id="code-specimens">Code specimens<a href="#code-specimens" class="chulapa-heading-anchor" title="Permalink to Code specimens"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Code specimens</span></a></h2>
+
+<p>The examples below show the selected stylesheet across code languages.</p>
+
+<div><h2 id="javascript">JavaScript<a href="#javascript" class="chulapa-heading-anchor" title="Permalink to JavaScript"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to JavaScript</span></a></h2>
+
+  <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// Label the guides.</span>
+<span class="kd">const</span> <span class="nx">guides</span> <span class="o">=</span> <span class="p">[</span><span class="dl">"</span><span class="s2">Install</span><span class="dl">"</span><span class="p">,</span> <span class="dl">"</span><span class="s2">Publish</span><span class="dl">"</span><span class="p">];</span>
+<span class="nx">guides</span><span class="p">.</span><span class="nf">forEach</span><span class="p">((</span><span class="nx">title</span><span class="p">,</span> <span class="nx">index</span><span class="p">)</span> <span class="o">=&gt;</span> <span class="p">{</span>
+  <span class="nx">console</span><span class="p">.</span><span class="nf">log</span><span class="p">(</span><span class="s2">`</span><span class="p">${</span><span class="nx">index</span> <span class="o">+</span> <span class="mi">1</span><span class="p">}</span><span class="s2">. </span><span class="p">${</span><span class="nx">title</span><span class="p">}</span><span class="s2">`</span><span class="p">);</span>
+<span class="p">});</span>
+</code></pre></div>  </div><h2 id="python">Python<a href="#python" class="chulapa-heading-anchor" title="Permalink to Python"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Python</span></a></h2>
+
+  <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">from</span> <span class="n">pathlib</span> <span class="kn">import</span> <span class="n">Path</span>
+
+
+<span class="k">def</span> <span class="nf">markdown_pages</span><span class="p">(</span><span class="n">directory</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+    <span class="c1"># Exclude files whose names start with an underscore.
+</span>    <span class="k">return</span> <span class="nf">sorted</span><span class="p">(</span>
+        <span class="n">page</span><span class="p">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">page</span> <span class="ow">in</span> <span class="n">directory</span><span class="p">.</span><span class="nf">glob</span><span class="p">(</span><span class="sh">"</span><span class="s">*.md</span><span class="sh">"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">page</span><span class="p">.</span><span class="n">name</span><span class="p">.</span><span class="nf">startswith</span><span class="p">(</span><span class="sh">"</span><span class="s">_</span><span class="sh">"</span><span class="p">)</span>
+    <span class="p">)</span>
+
+
+<span class="nf">print</span><span class="p">(</span><span class="nf">markdown_pages</span><span class="p">(</span><span class="nc">Path</span><span class="p">(</span><span class="sh">"</span><span class="s">docs</span><span class="sh">"</span><span class="p">)))</span>
+</code></pre></div>  </div><h2 id="css">CSS<a href="#css" class="chulapa-heading-anchor" title="Permalink to CSS"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to CSS</span></a></h2>
+
+  <div class="language-css highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">/* Make keyboard focus visible. */</span>
+<span class="nc">.card</span> <span class="nt">a</span><span class="nd">:focus-visible</span> <span class="p">{</span>
+  <span class="nl">outline</span><span class="p">:</span> <span class="m">2px</span> <span class="nb">solid</span> <span class="nf">var</span><span class="p">(</span><span class="l">--accent</span><span class="p">,</span> <span class="nx">#0645ad</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="k">@media</span> <span class="p">(</span><span class="n">min-width</span><span class="p">:</span> <span class="m">48rem</span><span class="p">)</span> <span class="p">{</span>
+  <span class="nc">.card-grid</span> <span class="p">{</span>
+    <span class="nl">display</span><span class="p">:</span> <span class="nb">grid</span><span class="p">;</span>
+    <span class="nl">grid-template-columns</span><span class="p">:</span> <span class="nf">repeat</span><span class="p">(</span><span class="m">2</span><span class="p">,</span> <span class="m">1fr</span><span class="p">);</span>
+  <span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>  </div><h2 id="scss">SCSS<a href="#scss" class="chulapa-heading-anchor" title="Permalink to SCSS"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to SCSS</span></a></h2>
+
+  <div class="language-scss highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$accent</span><span class="p">:</span> <span class="mh">#0645ad</span><span class="p">;</span>
+
+<span class="nc">.card</span> <span class="p">{</span>
+  <span class="nl">padding</span><span class="p">:</span> <span class="m">1rem</span><span class="p">;</span>
+
+  <span class="k">&amp;</span><span class="nt">__title</span> <span class="p">{</span>
+    <span class="nl">color</span><span class="p">:</span> <span class="nv">$accent</span><span class="p">;</span>
+  <span class="p">}</span>
+
+  <span class="k">&amp;</span><span class="nd">:focus-within</span> <span class="p">{</span>
+    <span class="nl">box-shadow</span><span class="p">:</span> <span class="m">0</span> <span class="m">0</span> <span class="m">0</span> <span class="m">2px</span> <span class="nf">rgba</span><span class="p">(</span><span class="nv">$accent</span><span class="o">,</span> <span class="m">0</span><span class="mi">.4</span><span class="p">);</span>
+  <span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>  </div><h2 id="java">Java<a href="#java" class="chulapa-heading-anchor" title="Permalink to Java"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Java</span></a></h2>
+
+  <div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">import</span> <span class="nn">java.util.List</span><span class="o">;</span>
+
+<span class="kd">public</span> <span class="kd">class</span> <span class="nc">PageIndex</span> <span class="o">{</span>
+    <span class="kd">public</span> <span class="kd">static</span> <span class="kt">void</span> <span class="nf">main</span><span class="o">(</span><span class="nc">String</span><span class="o">[]</span> <span class="n">args</span><span class="o">)</span> <span class="o">{</span>
+        <span class="c1">// Print the names of the guides.</span>
+        <span class="k">for</span> <span class="o">(</span><span class="nc">String</span> <span class="n">title</span> <span class="o">:</span> <span class="nc">List</span><span class="o">.</span><span class="na">of</span><span class="o">(</span><span class="s">"Install"</span><span class="o">,</span> <span class="s">"Publish"</span><span class="o">))</span> <span class="o">{</span>
+            <span class="nc">System</span><span class="o">.</span><span class="na">out</span><span class="o">.</span><span class="na">printf</span><span class="o">(</span><span class="s">"Guide: %s%n"</span><span class="o">,</span> <span class="n">title</span><span class="o">);</span>
+        <span class="o">}</span>
+    <span class="o">}</span>
+<span class="o">}</span>
+</code></pre></div>  </div><h2 id="c">C#<a href="#c" class="chulapa-heading-anchor" title="Permalink to C#"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to C#</span></a></h2>
+
+  <div class="language-csharp highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">using</span> <span class="nn">System</span><span class="p">;</span>
+<span class="k">using</span> <span class="nn">System.Linq</span><span class="p">;</span>
+
+<span class="kt">var</span> <span class="n">titles</span> <span class="p">=</span> <span class="k">new</span><span class="p">[]</span> <span class="p">{</span> <span class="s">"Install"</span><span class="p">,</span> <span class="s">"Publish"</span><span class="p">,</span> <span class="s">"Customize"</span> <span class="p">};</span>
+<span class="c1">// Select titles that start with a vowel.</span>
+<span class="kt">var</span> <span class="n">matches</span> <span class="p">=</span> <span class="n">titles</span><span class="p">.</span><span class="nf">Where</span><span class="p">(</span><span class="n">title</span> <span class="p">=&gt;</span> <span class="s">"AEIOU"</span><span class="p">.</span><span class="nf">Contains</span><span class="p">(</span><span class="n">title</span><span class="p">[</span><span class="m">0</span><span class="p">]));</span>
+
+<span class="k">foreach</span> <span class="p">(</span><span class="kt">var</span> <span class="n">title</span> <span class="k">in</span> <span class="n">matches</span><span class="p">)</span>
+<span class="p">{</span>
+    <span class="n">Console</span><span class="p">.</span><span class="nf">WriteLine</span><span class="p">(</span><span class="s">$"Guide: </span><span class="p">{</span><span class="n">title</span><span class="p">}</span><span class="s">"</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>  </div><h2 id="html">HTML<a href="#html" class="chulapa-heading-anchor" title="Permalink to HTML"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to HTML</span></a></h2>
+
+  <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Link to the next chapter. --&gt;</span>
+<span class="nt">&lt;nav</span> <span class="na">aria-label=</span><span class="s">"Series navigation"</span><span class="nt">&gt;</span>
+  <span class="nt">&lt;ol</span> <span class="na">class=</span><span class="s">"chapters"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;li&gt;&lt;a</span> <span class="na">href=</span><span class="s">"/install/"</span> <span class="na">aria-current=</span><span class="s">"page"</span><span class="nt">&gt;</span>Install<span class="nt">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="nt">&lt;li&gt;&lt;a</span> <span class="na">href=</span><span class="s">"/publish/"</span><span class="nt">&gt;</span>Publish<span class="nt">&lt;/a&gt;&lt;/li&gt;</span>
+  <span class="nt">&lt;/ol&gt;</span>
+<span class="nt">&lt;/nav&gt;</span>
+</code></pre></div>  </div><h2 id="r">R<a href="#r" class="chulapa-heading-anchor" title="Permalink to R"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to R</span></a></h2>
+
+  <div class="language-r highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Count published pages by section.</span><span class="w">
+</span><span class="n">pages</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">data.frame</span><span class="p">(</span><span class="w">
+  </span><span class="n">section</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"Install"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Publish"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Install"</span><span class="p">),</span><span class="w">
+  </span><span class="n">published</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="kc">TRUE</span><span class="p">,</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">,</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w">
+</span><span class="p">)</span><span class="w">
+
+</span><span class="n">published</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">subset</span><span class="p">(</span><span class="n">pages</span><span class="p">,</span><span class="w"> </span><span class="n">published</span><span class="p">)</span><span class="w">
+</span><span class="n">counts</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">table</span><span class="p">(</span><span class="n">published</span><span class="o">$</span><span class="n">section</span><span class="p">)</span><span class="w">
+</span><span class="n">print</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span><span class="w">
+</span></code></pre></div>  </div><h2 id="ruby">Ruby<a href="#ruby" class="chulapa-heading-anchor" title="Permalink to Ruby"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Ruby</span></a></h2>
+
+  <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="no">Page</span> <span class="o">=</span> <span class="no">Struct</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="ss">:title</span><span class="p">,</span> <span class="ss">:published</span><span class="p">,</span> <span class="ss">keyword_init: </span><span class="kp">true</span><span class="p">)</span>
+
+<span class="c1"># Keep titles for published pages.</span>
+<span class="n">pages</span> <span class="o">=</span> <span class="p">[</span>
+  <span class="no">Page</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="ss">title: </span><span class="s1">'Install'</span><span class="p">,</span> <span class="ss">published: </span><span class="kp">true</span><span class="p">),</span>
+  <span class="no">Page</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="ss">title: </span><span class="s1">'Publish'</span><span class="p">,</span> <span class="ss">published: </span><span class="kp">false</span><span class="p">)</span>
+<span class="p">]</span>
+
+<span class="n">pages</span><span class="p">.</span><span class="nf">select</span><span class="p">(</span><span class="o">&amp;</span><span class="ss">:published</span><span class="p">).</span><span class="nf">each</span> <span class="k">do</span> <span class="o">|</span><span class="n">page</span><span class="o">|</span>
+  <span class="nb">puts</span> <span class="s2">"Guide: </span><span class="si">#{</span><span class="n">page</span><span class="p">.</span><span class="nf">title</span><span class="si">}</span><span class="s2">"</span>
+<span class="k">end</span>
+</code></pre></div>  </div><h2 id="php">PHP<a href="#php" class="chulapa-heading-anchor" title="Permalink to PHP"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PHP</span></a></h2>
+
+  <div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">&lt;?php</span>
+<span class="c1">// Choose which guide titles to print.</span>
+<span class="nv">$guides</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Install'</span> <span class="o">=&gt;</span> <span class="kc">true</span><span class="p">,</span> <span class="s1">'Publish'</span> <span class="o">=&gt;</span> <span class="kc">false</span><span class="p">];</span>
+
+<span class="k">foreach</span> <span class="p">(</span><span class="nv">$guides</span> <span class="k">as</span> <span class="nv">$title</span> <span class="o">=&gt;</span> <span class="nv">$published</span><span class="p">)</span> <span class="p">{</span>
+    <span class="k">if</span> <span class="p">(</span><span class="nv">$published</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">echo</span> <span class="s2">"Guide: </span><span class="nv">$title</span><span class="s2">"</span><span class="p">,</span> <span class="kc">PHP_EOL</span><span class="p">;</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>  </div><h2 id="markdown">Markdown<a href="#markdown" class="chulapa-heading-anchor" title="Permalink to Markdown"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Markdown</span></a></h2>
+
+  <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gh"># Install the theme</span>
+
+Use <span class="gs">**Settings**</span> to find the publishing controls and edit <span class="sb">`_config.yml`</span>
+to change the site title.
+<span class="p">
+1.</span> Check the publishing branch.
+<span class="p">2.</span> Open the <span class="p">[</span><span class="nv">published site</span><span class="p">](</span><span class="sx">https://example.org/</span><span class="p">)</span>.
+<span class="gt">
+&gt; Preview the site before sharing its URL.</span>
+</code></pre></div>  </div><h2 id="yaml">YAML<a href="#yaml" class="chulapa-heading-anchor" title="Permalink to YAML"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to YAML</span></a></h2>
+
+  <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Publish a collection of guides.</span>
+<span class="na">collections</span><span class="pi">:</span>
+  <span class="na">guides</span><span class="pi">:</span>
+    <span class="na">output</span><span class="pi">:</span> <span class="kc">true</span>
+    <span class="na">permalink</span><span class="pi">:</span> <span class="s">/guides/:name/</span>
+
+<span class="na">defaults</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="na">scope</span><span class="pi">:</span>
+      <span class="na">path</span><span class="pi">:</span> <span class="s2">"</span><span class="s">"</span>
+      <span class="na">type</span><span class="pi">:</span> <span class="s">guides</span>
+    <span class="na">values</span><span class="pi">:</span>
+      <span class="na">layout</span><span class="pi">:</span> <span class="s">default</span>
+      <span class="na">show_toc</span><span class="pi">:</span> <span class="kc">true</span>
+</code></pre></div>  </div><h2 id="json">JSON<a href="#json" class="chulapa-heading-anchor" title="Permalink to JSON"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to JSON</span></a></h2>
+
+  <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Install"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"published"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"series"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="nl">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"First-site guide"</span><span class="p">,</span><span class="w">
+    </span><span class="nl">"order"</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="w">
+  </span><span class="p">},</span><span class="w">
+  </span><span class="nl">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"docs"</span><span class="p">,</span><span class="w"> </span><span class="s2">"setup"</span><span class="p">],</span><span class="w">
+  </span><span class="nl">"updated"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div>  </div>
+
+</div>
+
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#code-specimens" class="nav-link">Code specimens</a></li><li class="nav-item d-block"><a href="#javascript" class="nav-link">JavaScript</a></li><li class="nav-item d-block"><a href="#python" class="nav-link">Python</a></li><li class="nav-item d-block"><a href="#css" class="nav-link">CSS</a></li><li class="nav-item d-block"><a href="#scss" class="nav-link">SCSS</a></li><li class="nav-item d-block"><a href="#java" class="nav-link">Java</a></li><li class="nav-item d-block"><a href="#c" class="nav-link">C#</a></li><li class="nav-item d-block"><a href="#html" class="nav-link">HTML</a></li><li class="nav-item d-block"><a href="#r" class="nav-link">R</a></li><li class="nav-item d-block"><a href="#ruby" class="nav-link">Ruby</a></li><li class="nav-item d-block"><a href="#php" class="nav-link">PHP</a></li><li class="nav-item d-block"><a href="#markdown" class="nav-link">Markdown</a></li><li class="nav-item d-block"><a href="#yaml" class="nav-link">YAML</a></li><li class="nav-item d-block"><a href="#json" class="nav-link">JSON</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
+            <i class="bi bi-tag small" aria-hidden="true"></i>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#docs" rel="tag">docs</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#appearance" rel="tag">appearance</a></li>
+              <li><a class="badge theme-primary p-category" href="http://localhost:4000/chulapa2-test-docs/docs/tags#code-highlighting" rel="tag">code-highlighting</a></li>
+            </ul>
+          </div>
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
+          <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
+            <div class="d-flex align-items-center gap-3">
+              <h2>Related documentation</h2>
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+            <ul class="carousel-inner list-unstyled mb-0">
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/28-custom-skin">Adapt a Sass skin</a></p>
+                    <p class="card-text small mb-0">Preview existing Sass assignments and apply them to your site</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/25-code-highlighting">Change code highlighting</a></p>
+                    <p class="card-text small mb-0">Apply a highlighting stylesheet to code blocks</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/03-theming">Theming <span class="chulapa">Chulapa</span></a></p>
+                    <p class="card-text small mb-0">Appearance settings reference</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/variable-dictionary">Variables dictionary</a></p>
+                    <p class="card-text small mb-0">Selected variable names, value types and constraints</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
+                    <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="http://localhost:4000/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="http://localhost:4000/chulapa2-test-docs/docs/27-autothemer">Enable Autothemer</a></p>
+                    <p class="card-text small mb-0">Generate colors that your skin has not already assigned</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
+            <li><a href="http://localhost:4000/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><!-- Icon "fa fa-rss" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fa fa-rss">RSS</span></a></li>
+            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><!-- Icon "fab fa-github" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fab fa-github">GitHub</span></a></li>
+            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><!-- Icon "fas fa-blog" needs Font Awesome, which is not enabled. --><span data-chulapa-missing-icon="fas fa-blog">My blog</span></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2021 <span class='chulapa'>Chulapa</span> developers
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/navbar.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/sidetoc.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
+    <script type="module" src="http://localhost:4000/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+  </body>
+</html>
