@@ -1,0 +1,67 @@
+{% assign demo_skin = include.skin %}
+
+
+/* {{ include.skin }} */
+
+{% assign main_skin_name = demo_skin | strip -%}
+{%- assign dark_skin_enabled = true -%}
+{%- include skins/resolve.html name=main_skin_name -%}
+{%- assign main_skin = resolved_skin -%}
+{%- assign main_skin_scheme = resolved_scheme -%}
+{%- assign main_skin_fonts = resolved_skin_fonts -%}
+{%- assign use_dual_mode = true -%}
+{%- assign automatic_variant = true -%}
+{%- assign dark_skin_name = resolved_skin_variant -%}
+{%- include skins/resolve.html name=dark_skin_name -%}
+{%- assign dark_skin = resolved_skin -%}
+{%- assign dark_skin_scheme = resolved_scheme -%}
+{%- assign dark_skin_fonts = resolved_skin_fonts -%}
+{%- assign generated_variant_scheme = nil -%}
+{%- if automatic_variant and main_skin and dark_skin == nil -%}
+  {%- assign dark_skin = main_skin -%}
+  {%- if main_skin_scheme == 'dark' -%}
+    {%- assign generated_variant_scheme = 'light' -%}
+  {%- else -%}
+    {%- assign generated_variant_scheme = 'dark' -%}
+  {%- endif -%}
+  {%- assign dark_skin_scheme = generated_variant_scheme -%}
+{%- endif -%}
+{%- comment -%}
+  Bootstrap keys its dark rules on data-bs-theme, so the primary appearance
+  uses the mode matching its own scheme and the alternate uses the other one.
+{%- endcomment -%}
+{%- assign main_mode = 'light' -%}
+{%- assign alternate_mode = 'dark' -%}
+{%- if main_skin_scheme == 'dark' -%}
+  {%- assign main_mode = 'dark' -%}
+  {%- assign alternate_mode = 'light' -%}
+{%- endif -%}
+{%- assign show_color_mode_selector = false -%}
+{%- if dark_skin_enabled or use_dual_mode == true -%}
+  {%- assign show_color_mode_selector = true -%}
+{%- endif -%}
+
+@import url('{{ main_skin_fonts }}');
+
+/* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
+{%- assign stages = 'generated,skin,base,explicit' | split: ',' -%}
+{%- assign slots = 'main,alternate' | split: ',' -%}
+{%- for stage in stages -%}
+  {%- for slot in slots -%}
+    {%- capture declarations -%}
+      {%- if slot == 'main' -%}
+        {%- include auto-themer/mode.css skin=main_skin generate=light_generate stage=stage -%}
+      {%- else -%}
+        {%- include auto-themer/mode.css skin=dark_skin variant_scheme=generated_variant_scheme generate=dark_generate stage=stage skip_mode_colors=automatic_variant -%}
+      {%- endif -%}
+    {%- endcapture -%}
+    {%- assign declarations = declarations | strip -%}
+    {%- unless declarations == empty -%}
+      {%- assign mode = main_mode -%}
+      {%- if slot == 'alternate' -%}{%- assign mode = alternate_mode -%}{%- endif %}
+:root:where([data-bs-theme="{{ mode }}"]) {
+  {{ declarations }}
+}
+    {% endunless -%}
+  {%- endfor -%}
+{%- endfor -%}

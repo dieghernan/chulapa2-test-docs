@@ -1,0 +1,6 @@
+---
+# Custom generator for demo skins
+layout: null
+---
+
+{% include custom/skin-generator.html skin="chulapa" %}

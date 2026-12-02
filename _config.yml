@@ -326,7 +326,7 @@ defaults:
     path: ""
     type: "skins"
   values:
-    header_type: "splash"
+    header_type: "hero"
     cloudtag_url: "/demo/tags"
     og_image: '/assets/img/site/banner-skins.png'
     include_on_search: true
