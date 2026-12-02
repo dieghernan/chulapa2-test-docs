@@ -7,6 +7,10 @@
 name: Push pages to branch
 
 on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["master","main"]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -38,6 +42,10 @@ jobs:
         id: pages
         uses: actions/configure-pages@v6
       - name: Build with Jekyll
+        # Outputs to the './_site' directory by default
+        run: |
+          cd  . # Change it to 'docs' if the site is hosted in (e.g.) 'docs' folder 
+          bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         shell: bash
         env:
           JEKYLL_ENV: production
@@ -46,3 +54,4 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
           branch: gh-pages
+          folder: _site/ # Change it to 'docs/_site/' if the site is hosted in (e.g.) 'docs' folder
