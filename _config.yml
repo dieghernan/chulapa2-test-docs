@@ -49,7 +49,7 @@ publisher:
   image: # Person defaults to author.avatar or GitHub avatar; optional for Organization
 
 # A.2. Font Awesome
-# Omitted settings use Font Awesome 7 without a kit or v4 support.
+fa_version: 7 # Needs to be set to activate. Either 6 or 7.
 
 # A.3. Analytics
 gtag_id:
