@@ -784,7 +784,7 @@
     <h2 id="bsd-navs">Navs</h2>
     <div class="row g-5">
       <div class="col-12 lg:col-6">
-        <h3 class="h5">Tabs</h3>
+        <h3 class="h5" id="tabs">Tabs</h3>
         <ul class="nav nav-tabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="bsd-home-tab" data-bs-toggle="tab" data-bs-target="#bsd-home" type="button" role="tab" aria-controls="bsd-home" aria-selected="true">Home</button>
@@ -815,7 +815,7 @@
         </div>
       </div>
       <div class="col-12 lg:col-6 vstack gap-4">
-        <h3 class="h5">Pills and underline</h3>
+        <h3 class="h5" id="pills">Pills and underline</h3>
         {%- assign nav_styles = 'nav-pills,nav-underline,nav-pills nav-fill,nav-underline nav-justified' | split: ',' %}
         {%- for style in nav_styles %}
         <ul class="nav {{ style }}">
@@ -858,7 +858,7 @@
 
     <div class="row g-5">
       <div class="col-12 lg:col-6 vstack gap-3">
-        <h3 class="h5">Breadcrumbs</h3>
+        <h3 class="h5" id="breadcrumbs">Breadcrumbs</h3>
         {%- assign dividers = 'chevron,slash' | split: ',' %}
         {%- for divider in dividers %}
         <nav aria-label="Breadcrumb with {{ divider }} dividers">
@@ -873,7 +873,7 @@
         {%- endfor %}
       </div>
       <div class="col-12 lg:col-6 vstack gap-3">
-        <h3 class="h5">Pagination</h3>
+        <h3 class="h5" id="pagination">Pagination</h3>
         {%- assign pager_sizes = 'lg,default,sm' | split: ',' %}
         {%- for size in pager_sizes %}
         <nav aria-label="{{ size | capitalize }} pagination">
@@ -891,38 +891,50 @@
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-3">
-        <h3 class="h5">Stepper</h3>
+      <h3 class="h5" id="stepper">Stepper</h3>
+      <div class="col-12 lg:col-2 vstack gap-3">
         <ol class="stepper" aria-label="Vertical publication steps">
           <li class="stepper-item active">Draft</li>
           <li class="stepper-item active" aria-current="step">Review</li>
           <li class="stepper-item">Publish</li>
+          <li class="stepper-item">Done</li>
         </ol>
+      </div>
+      <div class="col-12 lg:col-10 vstack gap-3">
         <div class="contains-inline">
-          <ol class="stepper stepper-horizontal" aria-label="Themed steps">
+          <ol class="stepper stepper-horizontal w-100" aria-label="Themed steps">
             <li class="stepper-item active theme-accent">Account</li>
             <li class="stepper-item">Email</li>
             <li class="stepper-item active theme-success">Profile</li>
             <li class="stepper-item active theme-danger">Finish</li>
           </ol>
-        </div>
-      </div>
-      <div class="col-12 lg:col-6 vstack gap-3">
-        <h3 class="h5">Scrollspy</h3>
-        <nav id="bsd-scrollspy-nav" class="nav nav-pills" aria-label="Scrollspy sections">
-          {%- for i in (1..3) %}
-          <a class="nav-link{% if forloop.first %} active{% endif %}" href="#bsd-scroll-{{ i }}">Section {{ i }}</a>
-          {%- endfor %}
-        </nav>
-        <div class="ratio-16x9 border rounded-5">
-          <div class="h-100 overflow-auto p-4" data-bs-spy="scroll" data-bs-target="#bsd-scrollspy-nav" tabindex="0" role="region" aria-label="Scrollable sections">
-            {%- for i in (1..3) %}
-            <h4 id="bsd-scroll-{{ i }}" class="h6">Section {{ i }}</h4>
-            <p>Scroll this panel to update the active link. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
-            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-            {%- endfor %}
+          <ol class="stepper stepper-horizontal w-100" aria-label="Complex steps">
+            <li class="stepper-item theme-success active">
+              <div>
+                <div>Create account</div>
+                <div class="badge badge-subtle">Complete</div>
+              </div>
+            </li>
+            <li class="stepper-item theme-success active">
+              <div>
+                <div>Confirm email</div>
+                <div class="badge badge-subtle">Complete</div>
+              </div>
+            </li>
+            <li class="stepper-item theme-primary active">
+              <div>
+                <div>Update profile</div>
+                <div class="badge badge-subtle">In-progress</div>
+              </div>
+            </li>
+            <li class="stepper-item theme-secondary">
+              <div>
+                <div>Finish</div>
+                <div class="badge badge-subtle">Pending</div>
+              </div>
+            </li>
+            </ol>
           </div>
-        </div>
       </div>
     </div>
   </section>
@@ -930,7 +942,7 @@
   <!-- Indicators -->
   <section class="vstack gap-5" aria-labelledby="bsd-indicators">
     <h2 id="bsd-indicators">Indicators</h2>
-    <h3 class="h5">Alerts</h3>
+    <h3 class="h5" id="alerts">Alerts</h3>
     <div class="alert theme-warning flex-column align-items-stretch" role="alert">
       <p class="alert-heading h4 mb-2">Warning!</p>
       <p>Best check yourself, you're not looking too good. Nulla vitae elit libero, a pharetra augue. <a href="#bsd-indicators" class="alert-link">Read the alert link</a>.</p>
@@ -949,7 +961,7 @@
       {%- endfor %}
     </div>
 
-    <h3 class="h5">Badges</h3>
+    <h3 class="h5" id="badges">Badges</h3>
     {%- assign badge_styles = ',badge-subtle,badge-outline' | split: ',' %}
     {%- for style in badge_styles %}
     <div class="d-flex flex-wrap gap-2">
@@ -975,7 +987,7 @@
       <span class="badge theme-muted">Muted badge</span>
     </div>
 
-    <h3 class="h5">Chips</h3>
+    <h3 class="h5" id="chips">Chips</h3>
     <div class="d-flex flex-wrap gap-2">
       <span class="chip">Default chip</span>
       {%- for role in roles limit: 4 %}
@@ -987,7 +999,7 @@
       <span class="chip">Dismissible <button type="button" class="chip-dismiss" aria-label="Remove chip"><i class="bi bi-x-lg" aria-hidden="true"></i></button></span>
     </div>
 
-    <h3 class="h5">Avatars</h3>
+    <h3 class="h5" id="avatars">Avatars</h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       {%- assign avatar_sizes = 'xs,sm,default,lg,xl' | split: ',' %}
       {%- for size in avatar_sizes %}
@@ -1009,7 +1021,7 @@
       </div>
     </div>
 
-    <h3 class="h5">Spinners</h3>
+    <h3 class="h5" id="spinners">Spinners</h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       {%- for role in roles %}
       <span class="spinner-border fg-{{ role }}" role="status"><span class="visually-hidden">Loading...</span></span>
@@ -1027,7 +1039,7 @@
       </button>
     </div>
 
-    <h3 class="h5">Placeholders</h3>
+    <h3 class="h5" id="placeholders">Placeholders</h3>
     <div class="row g-4">
       {%- assign placeholder_animations = 'placeholder-wave,placeholder-pulse' | split: ',' %}
       {%- for animation in placeholder_animations %}
