@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-02 -->
+    <!-- Page build 2026-12-03 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -211,13 +211,21 @@
       </dialog>
     </header>
     <div id="chulapa-content" tabindex="-1"></div>
-    <main data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming" hidden></a>
+      <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
+      <span class="p-author h-card" hidden>
+  <span class="p-name">dieghernan</span>
+  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+  <span class="p-region">Madrid, Spain</span>
+</span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
             <div class="col-12">
-              <h1 class="fs-5xl">Theming <span class="chulapa">Chulapa</span></h1><hr class="mx-auto my-5">
-              <p class="chulapa-subtitle fs-2xl">Appearance settings reference</p>
+              <h1 class="p-name fs-5xl">Theming <span class="chulapa">Chulapa</span></h1><hr class="mx-auto my-5">
+              <p class="chulapa-subtitle p-summary fs-2xl">Appearance settings reference</p>
             </div>
           </div>
         </div>
@@ -241,7 +249,8 @@
             <nav class="chulapa-toc bg-1 rounded-5 py-3 px-5 mb-5" id="chulapa-toc" aria-label="Table of contents">
               <ul class="nav flex-column"><li class="nav-item d-block"><a href="#skins" class="nav-link justify-content-start px-0 py-1">Skins</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#optional-lightdark-selector" class="nav-link justify-content-start px-0 py-1">Optional light/dark selector</a></li></ul></li><li class="nav-item d-block"><a href="#load-google-fonts" class="nav-link justify-content-start px-0 py-1">Load Google Fonts</a></li><li class="nav-item d-block"><a href="#code-highlighting" class="nav-link justify-content-start px-0 py-1">Code highlighting</a></li><li class="nav-item d-block"><a href="#autothemer" class="nav-link justify-content-start px-0 py-1">Autothemer</a></li><li class="nav-item d-block"><a href="#variables" class="nav-link justify-content-start px-0 py-1">Variables</a></li></ul>
             </nav>
-            <p>This page lists appearance settings. For a task, use <a href="./22-choose-skin">Choose a skin</a>,
+            <div class="e-content">
+              <p>This page lists appearance settings. For a task, use <a href="./22-choose-skin">Choose a skin</a>,
 <a href="./23-change-color">Change a color</a>, <a href="./24-change-fonts">Change fonts</a> or
 <a href="./25-code-highlighting">Change code highlighting</a>. For relationships between
 settings, read <a href="./26-appearance-precedence">How skins and overrides interact</a>.
@@ -354,6 +363,7 @@ contains the full Bootstrap definitions. See also the
 Custom CSS handles rules without exposed variables; see
 <a href="./45-custom-hooks">custom HTML and styles</a>.</p>
 
+            </div>
           </article>
           <div class="chulapa-sidetoc lg:col-2 print:d-none">
             <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
@@ -465,10 +475,10 @@ Custom CSS handles rules without exposed variables; see
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
-            <li><a href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
           </ul>
         </nav>
         <p class="mt-2 mb-3">

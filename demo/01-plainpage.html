@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-02 -->
+    <!-- Page build 2026-12-03 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -205,12 +205,20 @@
       </dialog>
     </header>
     <div id="chulapa-content" tabindex="-1"></div>
-    <main>
+    <main class="h-entry">
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/01-plainpage" hidden></a>
+      <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
+      <span class="p-author h-card" hidden>
+  <span class="p-name">dieghernan</span>
+  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+  <span class="p-region">Madrid, Spain</span>
+</span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
             <div class="col-12 lg:col-8">
-              <h1 class="fs-4xl">Plain page</h1>
+              <h1 class="p-name fs-4xl">Plain page</h1>
               <hr class="mb-0">
             </div>
           </div>
@@ -219,7 +227,8 @@
       <div class="container">
         <div class="row justify-content-center">
           <article class="col-12 lg:col-8 py-5">
-            <p>This example shows a plain page. The layout and header type are set as
+            <div class="e-content">
+              <p>This example shows a plain page. The layout and header type are set as
 defaults in <code class="language-plaintext highlighter-rouge">_config.yml</code>:</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  <span class="pi">-</span>
@@ -245,6 +254,7 @@ of this page is:</p>
 enabled. The declared <code class="language-plaintext highlighter-rouge">tags</code> and <code class="language-plaintext highlighter-rouge">categories</code> remain available for other uses,
 such as tag clouds.</p>
 
+            </div>
           </article>
         </div>
       </div>
@@ -253,10 +263,10 @@ such as tag clouds.</p>
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
-            <li><a href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
           </ul>
         </nav>
         <p class="mt-2 mb-3">
