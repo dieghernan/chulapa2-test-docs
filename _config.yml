@@ -59,6 +59,7 @@ goatcounter: https://chulapa.goatcounter.com/count
 # Algolia is the main search provider; Google CSE is used by the demo page.
 search:
   provider: minisearch
+  maxwords: 500
 
 # Algolia indexing options; search_only_api_key is a public search key.
 algolia:
