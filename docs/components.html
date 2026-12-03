@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/components" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -251,7 +251,7 @@
 block. Follow each guide for setup and version requirements.</p>
 
 <p><a href="#alert">Alert</a> · <a href="#callouts">Callouts</a> · <a href="#image-caption">Image caption</a> · <a href="#gallery">Gallery</a> ·
-<a href="#slideshow">Slideshow</a> · <a href="#diagram">Diagram</a> · <a href="#video">Video</a></p><h2 id="alert">Alert<a href="#alert" class="chulapa-heading-anchor" title="Permalink to Alert"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alert</span></a></h2>
+<a href="#slideshow">Slideshow</a> · <a href="#diagram">Diagram</a> · <a href="#video">Video</a></p><h2 id="alert" aria-label="Alert">Alert<a href="#alert" class="chulapa-heading-anchor" title="Permalink to Alert"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alert</span></a></h2>
 
 <div role="note" class="alert alert-info p-3 mx-2 mb-3">
   <p><strong>Note:</strong> Keep a copy of your draft before changing its permalink.</p>
@@ -266,7 +266,7 @@ You can include a second paragraph or a list.
 <span class="nt">&lt;/div&gt;</span>
 </code></pre></div></div>
 
-<p><a href="./49-add-alert">Add a callout or a one-paragraph alert</a>.</p><h2 id="callouts">Callouts<a href="#callouts" class="chulapa-heading-anchor" title="Permalink to Callouts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Callouts</span></a></h2>
+<p><a href="./49-add-alert">Add a callout or a one-paragraph alert</a>.</p><h2 id="callouts" aria-label="Callouts">Callouts<a href="#callouts" class="chulapa-heading-anchor" title="Permalink to Callouts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Callouts</span></a></h2>
 
 <p>Callouts are available in v2.3.0. Use one class to select the
 title, Font Awesome icon and skin color.</p>
@@ -296,7 +296,7 @@ Keep a copy of your draft before changing its permalink.
 <span class="nt">&lt;/div&gt;</span>
 </code></pre></div></div>
 
-<p><a href="./49-add-alert#use-a-callout">Choose a callout type and accessible label</a>.</p><h2 id="image-caption">Image caption<a href="#image-caption" class="chulapa-heading-anchor" title="Permalink to Image caption"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image caption</span></a></h2>
+<p><a href="./49-add-alert#use-a-callout">Choose a callout type and accessible label</a>.</p><h2 id="image-caption" aria-label="Image caption">Image caption<a href="#image-caption" class="chulapa-heading-anchor" title="Permalink to Image caption"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image caption</span></a></h2>
 
 <figure class="chulapa-figure"><img src="/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp" alt="The Plaza de España Metro entrance in Madrid" /><figcaption class="caption">Plaza de España, Madrid.</figcaption></figure>
 
@@ -306,18 +306,18 @@ Plaza de España, Madrid.
 {: .caption}
 </code></pre></div></div>
 
-<p>Replace the path, alternative text and caption with your own. <a href="./50-add-caption">Add an image caption</a>.</p><h2 id="gallery">Gallery<a href="#gallery" class="chulapa-heading-anchor" title="Permalink to Gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Gallery</span></a></h2>
+<p>Replace the path, alternative text and caption with your own. <a href="./50-add-caption">Add an image caption</a>.</p><h2 id="gallery" aria-label="Gallery">Gallery<a href="#gallery" class="chulapa-heading-anchor" title="Permalink to Gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Gallery</span></a></h2>
 
 <div class="chulapa-masonry my-5">
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Gallery image 1" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Gallery image 2" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Gallery image 3" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
 </div>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">3</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
-<p><a href="./29-add-gallery">Set up the <code class="language-plaintext highlighter-rouge">gallery</code> image group</a>. This example shows its first three images.</p><h2 id="slideshow">Slideshow<a href="#slideshow" class="chulapa-heading-anchor" title="Permalink to Slideshow"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Slideshow</span></a></h2>
+<p><a href="./29-add-gallery">Set up the <code class="language-plaintext highlighter-rouge">gallery</code> image group</a>. This example shows its first three images.</p><h2 id="slideshow" aria-label="Slideshow">Slideshow<a href="#slideshow" class="chulapa-heading-anchor" title="Permalink to Slideshow"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Slideshow</span></a></h2>
 
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="0">
   <div class="carousel-inner">
@@ -346,7 +346,7 @@ Plaza de España, Madrid.
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">3</span><span class="w"> </span><span class="na">interval</span><span class="o">=</span><span class="mi">0</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
-<p>Use the same image group as the gallery. <a href="./30-add-carousel">Add a manual slideshow</a>.</p><h2 id="diagram">Diagram<a href="#diagram" class="chulapa-heading-anchor" title="Permalink to Diagram"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Diagram</span></a></h2>
+<p>Use the same image group as the gallery. <a href="./30-add-carousel">Add a manual slideshow</a>.</p><h2 id="diagram" aria-label="Diagram">Diagram<a href="#diagram" class="chulapa-heading-anchor" title="Permalink to Diagram"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Diagram</span></a></h2>
 
 <pre><code class="language-mermaid">flowchart LR
   accTitle: Publishing workflow
@@ -364,7 +364,7 @@ Plaza de España, Madrid.
 <span class="p">```</span>
 </code></pre></div></div>
 
-<p><a href="./33-add-diagram">Add a Mermaid diagram</a>.</p><h2 id="video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
+<p><a href="./33-add-diagram">Add a Mermaid diagram</a>.</p><h2 id="video" aria-label="Video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
 
 <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0 my-5" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
 <script type="application/ld+json">

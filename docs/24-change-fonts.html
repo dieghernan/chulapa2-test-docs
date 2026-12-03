@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/24-change-fonts" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -273,7 +273,7 @@ font rather than an external stylesheet, use <a href="./53-chulapa-font">the bun
 previews. In <strong>2.2.0</strong>, a failed Google Fonts import leaves fallback
 text and does not prevent <a href="./22-choose-skin#let-visitors-switch-between-light-and-dark">Light/Dark/Auto switching</a>
 when the generated skin and highlighter CSS are complete. No additional font
-configuration is needed for those defaults.</p><h2 id="load-and-apply-the-fonts">Load and apply the fonts<a href="#load-and-apply-the-fonts" class="chulapa-heading-anchor" title="Permalink to Load and apply the fonts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Load and apply the fonts</span></a></h2>
+configuration is needed for those defaults.</p><h2 id="load-and-apply-the-fonts" aria-label="Load and apply the fonts">Load and apply the fonts<a href="#load-and-apply-the-fonts" class="chulapa-heading-anchor" title="Permalink to Load and apply the fonts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Load and apply the fonts</span></a></h2>
 
 <p>Choose families at <a href="https://fonts.google.com/">Google Fonts</a> and use their
 stylesheet URL. Add the URL to the existing <code class="language-plaintext highlighter-rouge">googlefonts</code> list, then set the
@@ -295,7 +295,7 @@ Raleway to headings. Loading a font alone does not apply it.</p>
 
 <p>For another provider, place its stylesheet link in
 <code class="language-plaintext highlighter-rouge">_includes/custom/custom_head.html</code> following that provider’s instructions, then
-set the family variables as above. See <a href="./44-custom-head">custom head instructions</a>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+set the family variables as above. See <a href="./44-custom-head">custom head instructions</a>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check body text and headings on your home page and an article. Confirm that

@@ -98,6 +98,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -238,8 +239,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/63-tag-category-clouds" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -278,7 +278,7 @@
               <p>Use this guide on an existing blog with tagged or categorized posts. The result
 is a Tags page and a Categories page whose grouped lists link to your articles.
 See the <a href="../demo/tags">tag demo</a> and <a href="../demo/category">category demo</a> for rendered
-examples; their collection choices differ from this post-only setup.</p><h2 id="create-or-update-the-index-pages">Create or update the index pages<a href="#create-or-update-the-index-pages" class="chulapa-heading-anchor" title="Permalink to Create or update the index pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create or update the index pages</span></a></h2>
+examples; their collection choices differ from this post-only setup.</p><h2 id="create-or-update-the-index-pages" aria-label="Create or update the index pages">Create or update the index pages<a href="#create-or-update-the-index-pages" class="chulapa-heading-anchor" title="Permalink to Create or update the index pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create or update the index pages</span></a></h2>
 
 <p>In the starter, edit <code class="language-plaintext highlighter-rouge">_pages/tags.md</code> and <code class="language-plaintext highlighter-rouge">_pages/categories.md</code>. If a page already
 exists, update its existing settings and keep unrelated front matter/content;
@@ -311,7 +311,7 @@ Browse posts by category.
 
 <p>Without the starter’s <code class="language-plaintext highlighter-rouge">_pages</code> setup, create <code class="language-plaintext highlighter-rouge">tags.md</code> and <code class="language-plaintext highlighter-rouge">categories.md</code> beside
 <code class="language-plaintext highlighter-rouge">_config.yml</code> instead. Preserve existing public paths when adapting an established
-site, and use those same paths in the next step.</p><h2 id="connect-the-article-badges">Connect the article badges<a href="#connect-the-article-badges" class="chulapa-heading-anchor" title="Permalink to Connect the article badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect the article badges</span></a></h2>
+site, and use those same paths in the next step.</p><h2 id="connect-the-article-badges" aria-label="Connect the article badges">Connect the article badges<a href="#connect-the-article-badges" class="chulapa-heading-anchor" title="Permalink to Connect the article badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect the article badges</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">defaults</code> entry whose scope has <code class="language-plaintext highlighter-rouge">path: ""</code>
 and <code class="language-plaintext highlighter-rouge">type: posts</code>. Merge these fields into its <code class="language-plaintext highlighter-rouge">values</code>, keeping its layout,
@@ -349,7 +349,7 @@ are not part of these collection indexes. Full scope/alias details remain in the
 <p>To hide dates for a collection’s entries in these indexes, set <code class="language-plaintext highlighter-rouge">show_date: false</code>
 on its documents or in its existing defaults. Cloud entries honor this setting
 in v2.2.0 and later; reading time remains visible. The
-v2.1.0 release does not include this fix.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+v2.1.0 release does not include this fix.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit the page, configuration and post edits on the publishing branch. Wait for
 <strong>Actions</strong> to succeed, then open the article. Follow its tag/category badges and

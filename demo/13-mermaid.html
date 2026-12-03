@@ -73,6 +73,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -213,8 +214,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry">
+    <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
 <data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
@@ -303,7 +303,7 @@
 Follow <a href="../docs/33-add-diagram">Add a Mermaid diagram</a> to enable diagrams on your
 page. See the <a href="../docs/04-layouts#mermaid-diagrams">Mermaid reference</a> for browser
 requirements, security restrictions and fallback behavior. The diagrams below
-show a publishing workflow and how rendering works in the browser.</p><h2 id="publishing-the-documentation">Publishing the documentation<a href="#publishing-the-documentation" class="chulapa-heading-anchor" title="Permalink to Publishing the documentation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publishing the documentation</span></a></h2>
+show a publishing workflow and how rendering works in the browser.</p><h2 id="publishing-the-documentation" aria-label="Publishing the documentation">Publishing the documentation<a href="#publishing-the-documentation" class="chulapa-heading-anchor" title="Permalink to Publishing the documentation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publishing the documentation</span></a></h2>
 
 <p>A push to <code class="language-plaintext highlighter-rouge">main</code> starts this repository’s GitHub Pages workflow. It installs
 Ruby dependencies from <code class="language-plaintext highlighter-rouge">docs/Gemfile</code>, builds the documentation with Jekyll,
@@ -324,7 +324,7 @@ on its schedule or be started manually.</p>
   end
   Artifact --&gt; Deploy[Deploy job: publish to GitHub Pages]
   Deploy --&gt; Site[Chulapa documentation website]
-</code></pre><h2 id="rendering-mermaid-in-a-chulapa-page">Rendering Mermaid in a <span class="chulapa">Chulapa</span> page<a href="#rendering-mermaid-in-a-chulapa-page" class="chulapa-heading-anchor" title="Permalink to Rendering Mermaid in a Chulapa page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rendering Mermaid in a Chulapa page</span></a></h2>
+</code></pre><h2 id="rendering-mermaid-in-a-chulapa-page" aria-label="Rendering Mermaid in a Chulapa page">Rendering Mermaid in a <span class="chulapa">Chulapa</span> page<a href="#rendering-mermaid-in-a-chulapa-page" class="chulapa-heading-anchor" title="Permalink to Rendering Mermaid in a Chulapa page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rendering Mermaid in a Chulapa page</span></a></h2>
 
 <p>The browser loads Mermaid from jsDelivr and replaces valid diagram blocks with
 diagrams. If loading or rendering fails, the source stays visible.</p>

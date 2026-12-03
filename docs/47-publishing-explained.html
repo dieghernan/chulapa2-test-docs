@@ -80,6 +80,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -220,8 +221,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -260,7 +260,7 @@
               <p>A saved file and a published web page are different things. The repository holds
 the source; a build turns it into a website; a hosting service makes the result
 available to visitors. This distinction explains why an edit can be visible on
-GitHub before it appears on your site.</p><h2 id="the-parts-and-their-roles">The parts and their roles<a href="#the-parts-and-their-roles" class="chulapa-heading-anchor" title="Permalink to The parts and their roles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to The parts and their roles</span></a></h2>
+GitHub before it appears on your site.</p><h2 id="the-parts-and-their-roles" aria-label="The parts and their roles">The parts and their roles<a href="#the-parts-and-their-roles" class="chulapa-heading-anchor" title="Permalink to The parts and their roles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to The parts and their roles</span></a></h2>
 
 <p>GitHub stores the files in a repository. Jekyll turns the content and settings
 into web pages. <span class="chulapa">Chulapa</span> supplies their design and
@@ -269,7 +269,7 @@ supported features. GitHub Pages hosts the finished website.</p>
 <p>With the starter template, GitHub Actions runs the publishing workflow when
 changes reach its publishing branch. Actions runs the build and deployment;
 it is not the theme or the place where readers visit the finished pages.
-Other Jekyll sites can use different build and hosting services.</p><h2 id="why-saving-does-not-always-change-the-website">Why saving does not always change the website<a href="#why-saving-does-not-always-change-the-website" class="chulapa-heading-anchor" title="Permalink to Why saving does not always change the website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why saving does not always change the website</span></a></h2>
+Other Jekyll sites can use different build and hosting services.</p><h2 id="why-saving-does-not-always-change-the-website" aria-label="Why saving does not always change the website">Why saving does not always change the website<a href="#why-saving-does-not-always-change-the-website" class="chulapa-heading-anchor" title="Permalink to Why saving does not always change the website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why saving does not always change the website</span></a></h2>
 
 <p>A commit records an edit in a branch. The public site reflects a successfully
 published build, which can take time and can fail. An edit on a separate branch
@@ -277,7 +277,7 @@ or a pull-request preview does not by itself replace the public website.</p>
 
 <p>The Markdown filename is also not necessarily the public page address. Jekyll’s
 permalink settings and a site’s repository path can affect that address.
-Preserving those settings matters when migrating an established site.</p><h2 id="local-preview-and-browser-editing">Local preview and browser editing<a href="#local-preview-and-browser-editing" class="chulapa-heading-anchor" title="Permalink to Local preview and browser editing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local preview and browser editing</span></a></h2>
+Preserving those settings matters when migrating an established site.</p><h2 id="local-preview-and-browser-editing" aria-label="Local preview and browser editing">Local preview and browser editing<a href="#local-preview-and-browser-editing" class="chulapa-heading-anchor" title="Permalink to Local preview and browser editing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local preview and browser editing</span></a></h2>
 
 <p>A local preview runs on your own computer. It can help you check a change, but
 it does not publish that change for visitors. The starter’s browser-based path

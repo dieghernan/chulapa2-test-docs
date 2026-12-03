@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/18-goatcounter" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -250,7 +250,7 @@
               <p>Use this guide when your site is already published and you have created a site
 in <a href="https://www.goatcounter.com/">GoatCounter</a>.</p>
 
-<p class="alert alert-info p-3 mx-2 mb-3">This integration requires <span class="chulapa">Chulapa</span> v2.2.0. It is not included in the v2.1.0 release or gem.</p><h2 id="set-the-counting-address">Set the counting address<a href="#set-the-counting-address" class="chulapa-heading-anchor" title="Permalink to Set the counting address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the counting address</span></a></h2>
+<p class="alert alert-info p-3 mx-2 mb-3">This integration requires <span class="chulapa">Chulapa</span> v2.2.0. It is not included in the v2.1.0 release or gem.</p><h2 id="set-the-counting-address" aria-label="Set the counting address">Set the counting address<a href="#set-the-counting-address" class="chulapa-heading-anchor" title="Permalink to Set the counting address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the counting address</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
 Find the existing <code class="language-plaintext highlighter-rouge">goatcounter</code> setting and edit it, or add it once if absent:</p>
@@ -267,7 +267,7 @@ No API key or extra Jekyll plugin is needed.</p>
 <p>If you want GoatCounter alone, clear existing <code class="language-plaintext highlighter-rouge">gtag_id</code> and <code class="language-plaintext highlighter-rouge">analytics_id</code>
 values. Otherwise the Google snippets also load. Remove any manually inserted
 copy of the same GoatCounter script from your custom includes to avoid counting
-a visit twice. Preserve unrelated settings.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+a visit twice. Preserve unrelated settings.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Visit a page and check your GoatCounter dashboard; the visit may take a little
@@ -282,7 +282,7 @@ locally with Jekyll, the equivalent build command is:</p>
 </code></pre></div></div>
 
 <p>Normal local preview does not load this tracker, and GoatCounter ignores localhost
-by default. Verify the published site instead.</p><h2 id="if-no-visit-appears">If no visit appears<a href="#if-no-visit-appears" class="chulapa-heading-anchor" title="Permalink to If no visit appears"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to If no visit appears</span></a></h2>
+by default. Verify the published site instead.</p><h2 id="if-no-visit-appears" aria-label="If no visit appears">If no visit appears<a href="#if-no-visit-appears" class="chulapa-heading-anchor" title="Permalink to If no visit appears"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to If no visit appears</span></a></h2>
 
 <ul>
   <li>Check the theme version, production build and exact HTTPS counting address.</li>

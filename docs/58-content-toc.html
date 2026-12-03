@@ -88,6 +88,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -228,8 +229,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -270,7 +270,7 @@ index of heading links where you place it in the article’s text.</p>
 
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>The two TOCs have different settings.</strong> This task uses Markdown’s <code class="language-plaintext highlighter-rouge">{:toc}</code>
 marker; the layout’s automatic TOC uses <code class="language-plaintext highlighter-rouge">show_toc</code>, <code class="language-plaintext highlighter-rouge">h_min</code> and <code class="language-plaintext highlighter-rouge">h_max</code>. Both
-exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p><h2 id="insert-the-marker">Insert the marker<a href="#insert-the-marker" class="chulapa-heading-anchor" title="Permalink to Insert the marker"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the marker</span></a></h2>
+exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p><h2 id="insert-the-marker" aria-label="Insert the marker">Insert the marker<a href="#insert-the-marker" class="chulapa-heading-anchor" title="Permalink to Insert the marker"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the marker</span></a></h2>
 
 <p>Edit the article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Keep its existing front matter (the settings
 between <code class="language-plaintext highlighter-rouge">---</code> lines). In the content below it, at the position where you want
@@ -296,7 +296,7 @@ attribute immediately below that heading:</p>
 
 <p>The <code class="language-plaintext highlighter-rouge">.no_toc</code> class also excludes this heading from the theme’s automatic TOC
 when <code class="language-plaintext highlighter-rouge">show_toc</code> or <code class="language-plaintext highlighter-rouge">show_sidetoc</code> is enabled. It is not an exclusion for only
-one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed">Limit the heading levels when needed<a href="#limit-the-heading-levels-when-needed" class="chulapa-heading-anchor" title="Permalink to Limit the heading levels when needed"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Limit the heading levels when needed</span></a></h2>
+one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed" aria-label="Limit the heading levels when needed">Limit the heading levels when needed<a href="#limit-the-heading-levels-when-needed" class="chulapa-heading-anchor" title="Permalink to Limit the heading levels when needed"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Limit the heading levels when needed</span></a></h2>
 
 <p>To list only levels 2 through 6, edit the existing <code class="language-plaintext highlighter-rouge">kramdown</code> mapping in
 <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving its parser and other settings. Add or update
@@ -308,7 +308,7 @@ one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed">Limit t
 
 <p>This setting affects kramdown content indexes across the site, not just this
 article. It does not change the theme’s automatic TOC. Skip this edit if your
-current heading range already suits your articles.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+current heading range already suits your articles.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Commit the article and any configuration edit on the publishing branch. Wait
 for <strong>Actions</strong> to succeed, then open the published article. For a local preview,

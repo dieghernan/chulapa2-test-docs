@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/39-cactus-comments" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -256,7 +256,7 @@ URL-encodes page paths and encodes underscores as <code class="language-plaintex
 <a href="https://cactus.chat/docs/client/introduction/">client requirements</a> that exclude
 <code class="language-plaintext highlighter-rouge">/</code> and <code class="language-plaintext highlighter-rouge">_</code>. This fix is absent from v2.1.0; use the local correction below on
 that release. Before upgrading an existing integration, record its current IDs
-and verify thread matching; the new mapping does not move old conversations.</p><h2 id="select-cactus">Select Cactus<a href="#select-cactus" class="chulapa-heading-anchor" title="Permalink to Select Cactus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Cactus</span></a></h2>
+and verify thread matching; the new mapping does not move old conversations.</p><h2 id="select-cactus" aria-label="Select Cactus">Select Cactus<a href="#select-cactus" class="chulapa-heading-anchor" title="Permalink to Select Cactus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Cactus</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example site name and preserve unrelated settings:</p>
@@ -266,7 +266,7 @@ Replace the example site name and preserve unrelated settings:</p>
   <span class="na">cactus_shortname</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_REGISTERED_SITE_NAME"</span>
 </code></pre></div></div>
 
-<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p><h2 id="correct-the-conversation-identifier">Correct the conversation identifier<a href="#correct-the-conversation-identifier" class="chulapa-heading-anchor" title="Permalink to Correct the conversation identifier"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the conversation identifier</span></a></h2>
+<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p><h2 id="correct-the-conversation-identifier" aria-label="Correct the conversation identifier">Correct the conversation identifier<a href="#correct-the-conversation-identifier" class="chulapa-heading-anchor" title="Permalink to Correct the conversation identifier"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the conversation identifier</span></a></h2>
 
 <p>On v2.1.0, copy <code class="language-plaintext highlighter-rouge">_includes/components/cactus.html</code> from your installed theme version into
 the same path in your repository. The <a href="https://github.com/dieghernan/chulapa/blob/main/_includes/components/cactus.html">development source</a>
@@ -289,7 +289,7 @@ A local adapter already using this exact mapping needs no second encoding step.<
 the IDs used by your existing integration and check their matching before
 publishing this override. If they differ, arrange migration with the provider
 or retain the existing valid mapping in your local adapter. Changing the theme’s
-identifier does not move Matrix conversations automatically.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
+identifier does not move Matrix conversations automatically.</p><h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
 
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
@@ -299,7 +299,7 @@ its existing <code class="language-plaintext highlighter-rouge">---</code> lines
 
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p><h2 id="verify-the-discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
+on your public website.</p><h2 id="verify-the-discussion" aria-label="Verify the discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
 
 <p>Scroll below the article and check that the comment interface loads. If
 appropriate, submit a test comment through the provider’s interface and verify

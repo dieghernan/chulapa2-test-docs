@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/44-custom-head" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -250,7 +250,7 @@
               <p>Use this guide for an existing site using the theme’s layouts. Have the HTML
 snippet you want in <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code> ready. For Google Analytics or GoatCounter, use
 the <a href="./18-goatcounter">analytics guides</a> and <a href="./19-google-analytics">GA4 guide</a>
-instead of installing the same script twice. Check their version requirements.</p><h2 id="edit-the-head-hook">Edit the head hook<a href="#edit-the-head-hook" class="chulapa-heading-anchor" title="Permalink to Edit the head hook"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the head hook</span></a></h2>
+instead of installing the same script twice. Check their version requirements.</p><h2 id="edit-the-head-hook" aria-label="Edit the head hook">Edit the head hook<a href="#edit-the-head-hook" class="chulapa-heading-anchor" title="Permalink to Edit the head hook"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the head hook</span></a></h2>
 
 <p>In your repository, create or edit <code class="language-plaintext highlighter-rouge">_includes/custom/custom_head.html</code>. Keep
 existing snippets in the file. Append the HTML required by your provider; no
@@ -267,7 +267,7 @@ provider. The hook inserts HTML after the theme’s stylesheets, near the end of
 
 <p>If the provider specifically requires insertion before CSS or at the end of
 <code class="language-plaintext highlighter-rouge">&lt;body&gt;</code>, choose the corresponding file in <a href="./45-custom-hooks">the hook reference</a>
-and follow that provider’s dependency/loading instructions instead.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+and follow that provider’s dependency/loading instructions instead.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit on the publishing branch and wait for <strong>Actions</strong> to finish successfully.
 Open an article on the website and inspect its HTML source: the sample <code class="language-plaintext highlighter-rouge">meta</code>

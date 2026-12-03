@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/38-disqus-comments" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -249,7 +249,7 @@
             <div class="e-content">
               <p>Use this guide if you already have a site registered with <a href="https://disqus.com/">Disqus</a>.
 Have its <strong>shortname</strong> ready: the identifier in
-<code class="language-plaintext highlighter-rouge">https://YOUR_SHORTNAME.disqus.com/admin/</code>, not the site’s display name.</p><h2 id="select-disqus">Select Disqus<a href="#select-disqus" class="chulapa-heading-anchor" title="Permalink to Select Disqus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Disqus</span></a></h2>
+<code class="language-plaintext highlighter-rouge">https://YOUR_SHORTNAME.disqus.com/admin/</code>, not the site’s display name.</p><h2 id="select-disqus" aria-label="Select Disqus">Select Disqus<a href="#select-disqus" class="chulapa-heading-anchor" title="Permalink to Select Disqus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Disqus</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example shortname and preserve unrelated settings:</p>
@@ -259,7 +259,7 @@ Replace the example shortname and preserve unrelated settings:</p>
   <span class="na">disqus_shortname</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_SHORTNAME"</span>
 </code></pre></div></div>
 
-<p>Do not paste a second embed script into your post; the theme supplies it.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
+<p>Do not paste a second embed script into your post; the theme supplies it.</p><h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
 
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
@@ -269,7 +269,7 @@ its existing <code class="language-plaintext highlighter-rouge">---</code> lines
 
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p><h2 id="verify-the-discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
+on your public website.</p><h2 id="verify-the-discussion" aria-label="Verify the discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
 
 <p>Scroll below the published article and check that the Disqus interface loads.
 If appropriate, post a test comment and confirm it is associated with that

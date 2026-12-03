@@ -81,6 +81,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -221,8 +222,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/60-person-publisher" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -261,7 +261,7 @@
               <p>Use this guide for a personal blog that you publish yourself. It changes the
 publisher recorded in structured data, the machine-readable description supplied
 to search engines. It does not change the author shown on an article or the
-site’s visible title. The publisher settings are available in v2.1.0 and later.</p><h2 id="edit-the-publisher">Edit the publisher<a href="#edit-the-publisher" class="chulapa-heading-anchor" title="Permalink to Edit the publisher"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the publisher</span></a></h2>
+site’s visible title. The publisher settings are available in v2.1.0 and later.</p><h2 id="edit-the-publisher" aria-label="Edit the publisher">Edit the publisher<a href="#edit-the-publisher" class="chulapa-heading-anchor" title="Permalink to Edit the publisher"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the publisher</span></a></h2>
 
 <p>Open <code class="language-plaintext highlighter-rouge">_config.yml</code> in your repository and edit its existing <code class="language-plaintext highlighter-rouge">publisher</code> mapping.
 If none exists, add this section once, replacing the example name with yours:</p>
@@ -279,7 +279,7 @@ you do not need to upload an organization logo for this task.</p>
 need a different existing image, set <code class="language-plaintext highlighter-rouge">publisher.image</code> in the same mapping to
 its uploaded path or full URL. Keep <code class="language-plaintext highlighter-rouge">publisher.url</code> only if you want a publisher
 website different from the site’s home page. Use the <a href="./02-config#publisher">field reference</a>
-for defaults, image fallbacks and organization settings.</p><h2 id="publish-and-inspect-the-result">Publish and inspect the result<a href="#publish-and-inspect-the-result" class="chulapa-heading-anchor" title="Permalink to Publish and inspect the result"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and inspect the result</span></a></h2>
+for defaults, image fallbacks and organization settings.</p><h2 id="publish-and-inspect-the-result" aria-label="Publish and inspect the result">Publish and inspect the result<a href="#publish-and-inspect-the-result" class="chulapa-heading-anchor" title="Permalink to Publish and inspect the result"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and inspect the result</span></a></h2>
 
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 published home page and a post. For a local preview, restart Jekyll after editing

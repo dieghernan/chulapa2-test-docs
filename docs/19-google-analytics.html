@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/19-google-analytics" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -250,7 +250,7 @@
               <p>Use this guide when your site is published and you have a Google Analytics 4
 property with a web data stream for it. In <a href="https://analytics.google.com/">Google Analytics</a>,
 open <strong>Admin &gt; Data streams</strong>, select that web stream and copy its
-<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p><h2 id="set-the-measurement-id">Set the measurement ID<a href="#set-the-measurement-id" class="chulapa-heading-anchor" title="Permalink to Set the measurement ID"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the measurement ID</span></a></h2>
+<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p><h2 id="set-the-measurement-id" aria-label="Set the measurement ID">Set the measurement ID<a href="#set-the-measurement-id" class="chulapa-heading-anchor" title="Permalink to Set the measurement ID"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the measurement ID</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
 Edit the existing <code class="language-plaintext highlighter-rouge">gtag_id</code> entry, or add it once if absent:</p>
@@ -264,7 +264,7 @@ Do not paste an additional Google tag into your custom includes; the theme adds
 it from this setting. Remove a manually inserted duplicate of the same tracker.</p>
 
 <p>If you want only Google Analytics, leave <code class="language-plaintext highlighter-rouge">goatcounter</code> empty. The two integrations
-are independent; configuring both loads both services.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+are independent; configuring both loads both services.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Visit a page and check the <strong>Realtime</strong> report in the matching Analytics property.

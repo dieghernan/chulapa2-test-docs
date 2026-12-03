@@ -64,6 +64,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -204,8 +205,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry">
+    <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
 <data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
@@ -261,23 +261,23 @@
 Follow <a href="../docs/31-photoswipe">Enable PhotoSwipe on a gallery</a> to add the viewer
 to an existing <a href="../docs/29-add-gallery">gallery</a> or
 <a href="../docs/30-add-carousel">carousel</a>. No page YAML setting is needed. Each
-gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.</p><h2 id="masonry-gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-heading-anchor" title="Permalink to Masonry gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry gallery</span></a></h2>
+gallery opens its own sequence; images remain ordinary links when JavaScript is disabled or the library cannot load.</p><h2 id="masonry-gallery" aria-label="Masonry gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-heading-anchor" title="Permalink to Masonry gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry gallery</span></a></h2>
 
 <p>Click an image, or focus its link and press Enter. Inside the viewer, use the
 arrow keys to change images and Escape to close it. Focus returns to the image
 you opened. On touchscreens, swipe between images and pinch to zoom.</p>
 
 <div class="chulapa-masonry my-5">
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Gallery image 1" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Gallery image 2" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Gallery image 3" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Gallery image 4" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="Gallery image 5" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/city-spain-dense-17658.jpg" alt="Gallery image 6" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/city-spain-dense-17658.jpg" alt="" loading="lazy" />
 </div>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">6</span><span class="w"> </span><span class="na">photoswipe</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div><h2 id="carousel-gallery">Carousel gallery<a href="#carousel-gallery" class="chulapa-heading-anchor" title="Permalink to Carousel gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel gallery</span></a></h2>
+</code></pre></div></div><h2 id="carousel-gallery" aria-label="Carousel gallery">Carousel gallery<a href="#carousel-gallery" class="chulapa-heading-anchor" title="Permalink to Carousel gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel gallery</span></a></h2>
 
 <p>The carousel uses a separate group. Its slide remains in place while the viewer
 is open. PhotoSwipe loads only when you open an image, respects reduced motion

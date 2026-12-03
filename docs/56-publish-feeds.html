@@ -80,6 +80,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -220,8 +221,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/56-publish-feeds" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -266,7 +266,7 @@ browser preview with recent entries and links to all three feeds.</p>
 <p>All three formats use the same entries. Atom and RSS include reading times.
 RSS provides a short description and the full article through
 <code class="language-plaintext highlighter-rouge">content:encoded</code>. JSON Feed includes the full article as HTML and uses
-plain text for titles and summaries.</p><h2 id="include-your-posts">Include your posts<a href="#include-your-posts" class="chulapa-heading-anchor" title="Permalink to Include your posts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Include your posts</span></a></h2>
+plain text for titles and summaries.</p><h2 id="include-your-posts" aria-label="Include your posts">Include your posts<a href="#include-your-posts" class="chulapa-heading-anchor" title="Permalink to Include your posts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Include your posts</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, find the existing <code class="language-plaintext highlighter-rouge">defaults</code> list. For an existing scope with
 <code class="language-plaintext highlighter-rouge">path: ""</code> and <code class="language-plaintext highlighter-rouge">type: posts</code>, add <code class="language-plaintext highlighter-rouge">include_on_feed: true</code> under its <code class="language-plaintext highlighter-rouge">values</code>,
@@ -296,7 +296,7 @@ such a document joins the feeds only when it sets <code class="language-plaintex
 becomes its feed date and its place in the order, with no publication date.
 An ordinary
 standalone page outside a collection is not selected just by adding these
-settings. See the <a href="./04-layouts#advanced-page-settings">field reference</a>.</p><h2 id="preserve-author-names-and-profiles">Preserve author names and profiles<a href="#preserve-author-names-and-profiles" class="chulapa-heading-anchor" title="Permalink to Preserve author names and profiles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preserve author names and profiles</span></a></h2>
+settings. See the <a href="./04-layouts#advanced-page-settings">field reference</a>.</p><h2 id="preserve-author-names-and-profiles" aria-label="Preserve author names and profiles">Preserve author names and profiles<a href="#preserve-author-names-and-profiles" class="chulapa-heading-anchor" title="Permalink to Preserve author names and profiles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preserve author names and profiles</span></a></h2>
 
 <p>In v2.3.0, each feed entry uses its document’s <code class="language-plaintext highlighter-rouge">author</code> mapping
 when present, otherwise the site’s <code class="language-plaintext highlighter-rouge">author</code> settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>.
@@ -310,11 +310,11 @@ Atom displays <code class="language-plaintext highlighter-rouge">Guest author</c
 profile URL when available. For other entries, Atom displays <code class="language-plaintext highlighter-rouge">Unknown author</code>
 if the site has no author name.
 Site-relative profile URLs such as <code class="language-plaintext highlighter-rouge">/about/</code> use the site’s <code class="language-plaintext highlighter-rouge">url</code> and <code class="language-plaintext highlighter-rouge">baseurl</code>.
-Hiding the author card with <code class="language-plaintext highlighter-rouge">show_author: false</code> does not remove feed authors.</p><h2 id="read-excerpts-and-full-articles-in-rss">Read excerpts and full articles in RSS<a href="#read-excerpts-and-full-articles-in-rss" class="chulapa-heading-anchor" title="Permalink to Read excerpts and full articles in RSS"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Read excerpts and full articles in RSS</span></a></h2>
+Hiding the author card with <code class="language-plaintext highlighter-rouge">show_author: false</code> does not remove feed authors.</p><h2 id="read-excerpts-and-full-articles-in-rss" aria-label="Read excerpts and full articles in RSS">Read excerpts and full articles in RSS<a href="#read-excerpts-and-full-articles-in-rss" class="chulapa-heading-anchor" title="Permalink to Read excerpts and full articles in RSS"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Read excerpts and full articles in RSS</span></a></h2>
 
 <p>In v2.3.0, RSS includes the excerpt and full article when an
 excerpt is available. If the excerpt is empty, RSS includes the full article
-once.</p><h2 id="publish-and-share-the-address">Publish and share the address<a href="#publish-and-share-the-address" class="chulapa-heading-anchor" title="Permalink to Publish and share the address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and share the address</span></a></h2>
+once.</p><h2 id="publish-and-share-the-address" aria-label="Publish and share the address">Publish and share the address<a href="#publish-and-share-the-address" class="chulapa-heading-anchor" title="Permalink to Publish and share the address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and share the address</span></a></h2>
 
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open
 <code class="language-plaintext highlighter-rouge">/atom.xml</code> on your published site, including its repository path if it has one:

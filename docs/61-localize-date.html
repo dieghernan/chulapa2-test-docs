@@ -88,6 +88,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -228,8 +229,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/61-localize-date" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -275,7 +275,7 @@ translate the article or replace every date elsewhere on the website.</p>
 
 <p>In the development version, the dates shown by <code class="language-plaintext highlighter-rouge">show_date</code> follow the page’s
 <code class="language-plaintext highlighter-rouge">locale</code> when set. Otherwise they use the site locale. The manual include below
-uses its own <code class="language-plaintext highlighter-rouge">lang</code> parameter or the site locale.</p><h2 id="insert-the-date">Insert the date<a href="#insert-the-date" class="chulapa-heading-anchor" title="Permalink to Insert the date"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the date</span></a></h2>
+uses its own <code class="language-plaintext highlighter-rouge">lang</code> parameter or the site locale.</p><h2 id="insert-the-date" aria-label="Insert the date">Insert the date<a href="#insert-the-date" class="chulapa-heading-anchor" title="Permalink to Insert the date"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the date</span></a></h2>
 
 <p>Open the article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Below its front matter (the settings between the
 <code class="language-plaintext highlighter-rouge">---</code> lines), insert this complete example, outside any code fence:</p>
@@ -293,7 +293,7 @@ translation does not rearrange them or capitalize the names.</p>
 An unsupported language retains the English names; it does not fetch a
 translation service. In the development version, English names keep the case
 of the formatted date and German names are capitalized. v2.3.0 and earlier show
-every name in lowercase.</p><h2 id="use-the-site-language-when-appropriate">Use the site language when appropriate<a href="#use-the-site-language-when-appropriate" class="chulapa-heading-anchor" title="Permalink to Use the site language when appropriate"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use the site language when appropriate</span></a></h2>
+every name in lowercase.</p><h2 id="use-the-site-language-when-appropriate" aria-label="Use the site language when appropriate">Use the site language when appropriate<a href="#use-the-site-language-when-appropriate" class="chulapa-heading-anchor" title="Permalink to Use the site language when appropriate"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use the site language when appropriate</span></a></h2>
 
 <p>To follow the site’s existing language setting, omit the <code class="language-plaintext highlighter-rouge">lang</code> parameter:</p>
 
@@ -308,7 +308,7 @@ parameter for an article that needs a different date language.</p>
 <p>Changing site <code class="language-plaintext highlighter-rouge">locale</code> also changes language metadata; it is not a switch that
 translates the whole interface. Keep it accurate for your website. Snippet
 parameters and supported-language behavior are in the
-<a href="./04-layouts#localization-of-dates">date reference</a>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+<a href="./04-layouts#localization-of-dates">date reference</a>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 published article. Check the date against the article’s actual date, including

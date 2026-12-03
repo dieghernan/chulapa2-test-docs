@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/45-custom-hooks" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -280,7 +280,7 @@
       <td>Compiles to <code class="language-plaintext highlighter-rouge">assets/css/custom.css</code>, loaded by the theme head.</td>
     </tr>
   </tbody>
-</table></div><h2 id="scope-and-precedence">Scope and precedence<a href="#scope-and-precedence" class="chulapa-heading-anchor" title="Permalink to Scope and precedence"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Scope and precedence</span></a></h2>
+</table></div><h2 id="scope-and-precedence" aria-label="Scope and precedence">Scope and precedence<a href="#scope-and-precedence" class="chulapa-heading-anchor" title="Permalink to Scope and precedence"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Scope and precedence</span></a></h2>
 
 <p>Matching local files override theme files with both <code class="language-plaintext highlighter-rouge">remote_theme</code> and the gem.
 The three HTML hooks require no YAML front matter. Existing snippets in an
@@ -303,7 +303,7 @@ missing hook to an independent layout.</p>
 
 <p>The HTML hooks accept HTML, including provider scripts or stylesheet links;
 plain CSS belongs in the CSS file. Script execution still depends on the
-provider, browser policy and dependency order.</p><h2 id="integration-constraints">Integration constraints<a href="#integration-constraints" class="chulapa-heading-anchor" title="Permalink to Integration constraints"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Integration constraints</span></a></h2>
+provider, browser policy and dependency order.</p><h2 id="integration-constraints" aria-label="Integration constraints">Integration constraints<a href="#integration-constraints" class="chulapa-heading-anchor" title="Permalink to Integration constraints"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Integration constraints</span></a></h2>
 
 <p>Google Analytics and GoatCounter have <a href="./02-config#google-analytics">built-in settings</a>;
 a duplicate custom embed can count twice. GoatCounter is absent from v2.1.0.

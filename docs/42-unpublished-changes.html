@@ -82,6 +82,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -222,8 +223,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -261,7 +261,7 @@
             <div class="e-content">
               <p>Use this guide when you have edited your site’s files but the public website
 still shows old content or a new article is missing. Keep the existing setup
-while checking the steps below.</p><h2 id="check-the-saved-edit-and-branch">Check the saved edit and branch<a href="#check-the-saved-edit-and-branch" class="chulapa-heading-anchor" title="Permalink to Check the saved edit and branch"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the saved edit and branch</span></a></h2>
+while checking the steps below.</p><h2 id="check-the-saved-edit-and-branch" aria-label="Check the saved edit and branch">Check the saved edit and branch<a href="#check-the-saved-edit-and-branch" class="chulapa-heading-anchor" title="Permalink to Check the saved edit and branch"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the saved edit and branch</span></a></h2>
 
 <p>In the repository’s <strong>Code</strong> tab, open the edited file. Confirm that your change
 is saved in a commit, not only in the editor. Check the branch selector: the
@@ -270,7 +270,7 @@ workflow or <strong>Settings &gt; Pages</strong> for its source.</p>
 
 <p>If your edit is on a separate branch or an unmerged pull request, use your
 normal review/merge process to place it on the publishing branch. A preview
-site and the public website can show different commits.</p><h2 id="check-the-publishing-run">Check the publishing run<a href="#check-the-publishing-run" class="chulapa-heading-anchor" title="Permalink to Check the publishing run"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the publishing run</span></a></h2>
+site and the public website can show different commits.</p><h2 id="check-the-publishing-run" aria-label="Check the publishing run">Check the publishing run<a href="#check-the-publishing-run" class="chulapa-heading-anchor" title="Permalink to Check the publishing run"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the publishing run</span></a></h2>
 
 <p>Open <strong>Actions</strong> and find the publishing run for that commit and branch. Wait
 for it to finish. If it fails, open the failed step and read the first relevant
@@ -283,7 +283,7 @@ and confirm with <strong>Run workflow</strong>. Enable workflows first if GitHub
 
 <p>For a <code class="language-plaintext highlighter-rouge">_config.yml</code> syntax error, follow <a href="./43-yaml-errors">Fix a YAML configuration error</a>.
 For missing plugins or theme dependencies, use your
-<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p><h2 id="check-the-right-website">Check the right website<a href="#check-the-right-website" class="chulapa-heading-anchor" title="Permalink to Check the right website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the right website</span></a></h2>
+<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p><h2 id="check-the-right-website" aria-label="Check the right website">Check the right website<a href="#check-the-right-website" class="chulapa-heading-anchor" title="Permalink to Check the right website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the right website</span></a></h2>
 
 <p>Open the website address in <strong>Settings &gt; Pages</strong>, then refresh the affected
 page. Check that you are visiting the public site rather than GitHub’s file
@@ -291,7 +291,7 @@ preview or another deployment. For a project site, retain its repository path.
 If the build succeeded but publication failed, inspect the deployment step too.</p>
 
 <p>For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. A successful
-local build alone does not publish those files to GitHub Pages.</p><h2 id="check-a-missing-post">Check a missing post<a href="#check-a-missing-post" class="chulapa-heading-anchor" title="Permalink to Check a missing post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a missing post</span></a></h2>
+local build alone does not publish those files to GitHub Pages.</p><h2 id="check-a-missing-post" aria-label="Check a missing post">Check a missing post<a href="#check-a-missing-post" class="chulapa-heading-anchor" title="Permalink to Check a missing post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a missing post</span></a></h2>
 
 <p>Verify the file is in <code class="language-plaintext highlighter-rouge">_posts/</code> and named <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-title.md</code>, with a real,
 non-future date. Check any explicit <code class="language-plaintext highlighter-rouge">date</code> or <code class="language-plaintext highlighter-rouge">published: false</code> in its settings

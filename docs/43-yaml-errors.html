@@ -82,6 +82,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -222,8 +223,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -260,14 +260,14 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide when your publishing run or local preview reports a YAML error,
-especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p><h2 id="locate-the-failed-edit">Locate the failed edit<a href="#locate-the-failed-edit" class="chulapa-heading-anchor" title="Permalink to Locate the failed edit"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Locate the failed edit</span></a></h2>
+especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p><h2 id="locate-the-failed-edit" aria-label="Locate the failed edit">Locate the failed edit<a href="#locate-the-failed-edit" class="chulapa-heading-anchor" title="Permalink to Locate the failed edit"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Locate the failed edit</span></a></h2>
 
 <p>Open the failed run in <strong>Actions</strong>, then its failed build step. Note the filename
 and line mentioned in the error. Compare that area and the preceding lines with
 your last commit; a missing quote can make the parser report a later line.</p>
 
 <p>For a local setup, run <code class="language-plaintext highlighter-rouge">bundle exec jekyll build</code> in your site directory to see
-the error. You do not need a local installation just to read the Actions log.</p><h2 id="correct-the-formatting">Correct the formatting<a href="#correct-the-formatting" class="chulapa-heading-anchor" title="Permalink to Correct the formatting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the formatting</span></a></h2>
+the error. You do not need a local installation just to read the Actions log.</p><h2 id="correct-the-formatting" aria-label="Correct the formatting">Correct the formatting<a href="#correct-the-formatting" class="chulapa-heading-anchor" title="Permalink to Correct the formatting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the formatting</span></a></h2>
 
 <p>Edit the existing file rather than replacing it with a full sample configuration.
 Use spaces for indentation, keeping sibling settings aligned. Complete any
@@ -291,7 +291,7 @@ second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> ma
 <p>A <a href="https://www.yamllint.com/">YAML checker</a> can help locate formatting mistakes.
 A syntax pass alone does not prove the configuration is correct: check duplicate
 keys and compare skin names, provider identifiers and field locations with
-<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p><h2 id="rebuild-and-verify">Rebuild and verify<a href="#rebuild-and-verify" class="chulapa-heading-anchor" title="Permalink to Rebuild and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rebuild and verify</span></a></h2>
+<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p><h2 id="rebuild-and-verify" aria-label="Rebuild and verify">Rebuild and verify<a href="#rebuild-and-verify" class="chulapa-heading-anchor" title="Permalink to Rebuild and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rebuild and verify</span></a></h2>
 
 <p>Commit the correction to the publishing branch and check the next <strong>Actions</strong>
 run. For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. Once the

@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/23-change-color" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -264,7 +264,7 @@
             <div class="e-content">
               <p>Use this guide for an already published site. In your repository’s <strong>Code</strong> tab,
 open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil. Edit existing entries and preserve
-unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p><h2 id="edit-the-color">Edit the color<a href="#edit-the-color" class="chulapa-heading-anchor" title="Permalink to Edit the color"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the color</span></a></h2>
+unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p><h2 id="edit-the-color" aria-label="Edit the color">Edit the color<a href="#edit-the-color" class="chulapa-heading-anchor" title="Permalink to Edit the color"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the color</span></a></h2>
 
 <p>Find the existing <code class="language-plaintext highlighter-rouge">vars</code> mapping under <code class="language-plaintext highlighter-rouge">chulapa-skin</code>, or add it once if absent.
 This example keeps the <code class="language-plaintext highlighter-rouge">journal</code> skin and changes its main color:</p>
@@ -279,7 +279,7 @@ This example keeps the <code class="language-plaintext highlighter-rouge">journa
 other overrides. For a specific component, use its name from the
 <a href="./variable-dictionary">variable dictionary</a>, such as <code class="language-plaintext highlighter-rouge">navbar-chulapa-bg-color</code>.
 A main-color change does not necessarily replace every color explicitly assigned
-by the skin; <a href="./26-appearance-precedence">the precedence explanation</a> describes why.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+by the skin; <a href="./26-appearance-precedence">the precedence explanation</a> describes why.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check the changed component, text/link contrast and hover/focus states on
@@ -290,7 +290,7 @@ are compiled into CSS during the build. If changes are missing, use
 <a href="./42-unpublished-changes">the publishing checks</a>.</p>
 
 <p>The <a href="./03-theming#variables">appearance reference</a> covers supported value syntax
-and calculated values that cannot be changed through <code class="language-plaintext highlighter-rouge">vars</code>.</p><h2 id="palette-contrast-220">Palette contrast (2.2.0)<a href="#palette-contrast-220" class="chulapa-heading-anchor" title="Permalink to Palette contrast (2.2.0)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Palette contrast (2.2.0)</span></a></h2>
+and calculated values that cannot be changed through <code class="language-plaintext highlighter-rouge">vars</code>.</p><h2 id="palette-contrast-220" aria-label="Palette contrast (2.2.0)">Palette contrast (2.2.0)<a href="#palette-contrast-220" class="chulapa-heading-anchor" title="Permalink to Palette contrast (2.2.0)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Palette contrast (2.2.0)</span></a></h2>
 
 <p>The bundled palettes receive small color and YIQ threshold adjustments while
 preserving their original primary colors and visual identity. Dark dim skins
@@ -310,7 +310,7 @@ Button corrections apply to unchanged stock colors. Setting a semantic color
 through <code class="language-plaintext highlighter-rouge">vars</code> keeps that variant on the skin’s normal color handling; stock
 outline corrections also stop applying if you change the page background.
 Autothemer fills palette defaults without importing the Auto skin’s button styles.
-No new configuration is required.</p><h3 id="shared-component-text-development">Shared component text (development)<a href="#shared-component-text-development" class="chulapa-heading-anchor" title="Permalink to Shared component text (development)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Shared component text (development)</span></a></h3>
+No new configuration is required.</p><h3 id="shared-component-text-development" aria-label="Shared component text (development)">Shared component text (development)<a href="#shared-component-text-development" class="chulapa-heading-anchor" title="Permalink to Shared component text (development)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Shared component text (development)</span></a></h3>
 
 <p>Chulapa chooses the text color of its own components to reach 4.5:1 against
 their backgrounds in every skin: the hero header without an image, the landing
@@ -327,7 +327,7 @@ and <code class="language-plaintext highlighter-rouge">footer-chulapa-link-color
 <p>Check text contrast on your actual page, particularly when using custom <code class="language-plaintext highlighter-rouge">vars</code>,
 generated palettes, fixed white text, translucent backgrounds or hover/focus
 states. Preserving a skin’s identity can require accepting a contrast limitation
-or choosing different text colors for your site’s components.</p><h3 id="original-bootswatch-skins-220">Original Bootswatch skins (2.2.0)<a href="#original-bootswatch-skins-220" class="chulapa-heading-anchor" title="Permalink to Original Bootswatch skins (2.2.0)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Original Bootswatch skins (2.2.0)</span></a></h3>
+or choosing different text colors for your site’s components.</p><h3 id="original-bootswatch-skins-220" aria-label="Original Bootswatch skins (2.2.0)">Original Bootswatch skins (2.2.0)<a href="#original-bootswatch-skins-220" class="chulapa-heading-anchor" title="Permalink to Original Bootswatch skins (2.2.0)"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Original Bootswatch skins (2.2.0)</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">cerulean</code>, <code class="language-plaintext highlighter-rouge">litera</code> and <code class="language-plaintext highlighter-rouge">pulse</code> retain Bootswatch 4.6.2’s original palettes,
 typography and component styles. Select one using the existing <code class="language-plaintext highlighter-rouge">chulapa-skin.skin</code>

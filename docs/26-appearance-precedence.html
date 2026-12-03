@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/26-appearance-precedence" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -249,7 +249,7 @@
             <div class="e-content">
               <p>A skin provides a coordinated starting design. Individual variables customize
 that design; Autothemer supplies a generated palette for values that are still
-undefined. These choices affect appearance rather than the content layout.</p><h2 id="why-a-color-change-can-leave-other-colors-unchanged">Why a color change can leave other colors unchanged<a href="#why-a-color-change-can-leave-other-colors-unchanged" class="chulapa-heading-anchor" title="Permalink to Why a color change can leave other colors unchanged"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why a color change can leave other colors unchanged</span></a></h2>
+undefined. These choices affect appearance rather than the content layout.</p><h2 id="why-a-color-change-can-leave-other-colors-unchanged" aria-label="Why a color change can leave other colors unchanged">Why a color change can leave other colors unchanged<a href="#why-a-color-change-can-leave-other-colors-unchanged" class="chulapa-heading-anchor" title="Permalink to Why a color change can leave other colors unchanged"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why a color change can leave other colors unchanged</span></a></h2>
 
 <p>The selected skin supplies variable assignments first. Values in
 <code class="language-plaintext highlighter-rouge">chulapa-skin.vars</code> override those assignments. Autothemer follows, using defaults
@@ -265,7 +265,7 @@ configuration overrides while cooperating with the default palette.</p>
 <p>Without an explicit skin/variable value, the navbar background uses <code class="language-plaintext highlighter-rouge">primary</code>;
 the footer and hero inherit the navbar background, and the landing page inherits
 the hero background. Many text colors are derived from backgrounds. Explicit
-component values take precedence over these defaults.</p><h2 id="variables-and-custom-css-serve-different-needs">Variables and custom CSS serve different needs<a href="#variables-and-custom-css-serve-different-needs" class="chulapa-heading-anchor" title="Permalink to Variables and custom CSS serve different needs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables and custom CSS serve different needs</span></a></h2>
+component values take precedence over these defaults.</p><h2 id="variables-and-custom-css-serve-different-needs" aria-label="Variables and custom CSS serve different needs">Variables and custom CSS serve different needs<a href="#variables-and-custom-css-serve-different-needs" class="chulapa-heading-anchor" title="Permalink to Variables and custom CSS serve different needs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables and custom CSS serve different needs</span></a></h2>
 
 <p>A supported variable controls a design value used by the theme. Some helper
 values are calculated, including <code class="language-plaintext highlighter-rouge">landingpage-card-bg</code> and <code class="language-plaintext highlighter-rouge">cactus-btn-text</code>;
@@ -276,7 +276,7 @@ CSS specificity and individual rules still determine which declaration wins.</p>
 <p>A local copy of a matching theme layout, include or asset takes precedence over
 the installed theme file. That can preserve a customization through an upgrade,
 but also keep an old implementation. A theme update does not automatically merge
-those copies. The same maintenance trade-off applies to a custom skin.</p><h2 id="choosing-the-right-scope-of-change">Choosing the right scope of change<a href="#choosing-the-right-scope-of-change" class="chulapa-heading-anchor" title="Permalink to Choosing the right scope of change"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Choosing the right scope of change</span></a></h2>
+those copies. The same maintenance trade-off applies to a custom skin.</p><h2 id="choosing-the-right-scope-of-change" aria-label="Choosing the right scope of change">Choosing the right scope of change<a href="#choosing-the-right-scope-of-change" class="chulapa-heading-anchor" title="Permalink to Choosing the right scope of change"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Choosing the right scope of change</span></a></h2>
 
 <p>A predefined skin suits a whole-site design choice. A variable override suits
 one color, font or component. A generated palette suits undefined colors that

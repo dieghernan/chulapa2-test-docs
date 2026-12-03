@@ -88,6 +88,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -228,8 +229,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/50-add-caption" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -267,7 +267,7 @@
             <div class="e-content">
               <p>Use this guide for an existing Markdown post or page with an uploaded image.
 For uploading and checking the path, follow <a href="./17-add-image">Add an image</a> first.
-The example uses the sample site’s kramdown Markdown parser.</p><h2 id="add-the-caption-paragraph">Add the caption paragraph<a href="#add-the-caption-paragraph" class="chulapa-heading-anchor" title="Permalink to Add the caption paragraph"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the caption paragraph</span></a></h2>
+The example uses the sample site’s kramdown Markdown parser.</p><h2 id="add-the-caption-paragraph" aria-label="Add the caption paragraph">Add the caption paragraph<a href="#add-the-caption-paragraph" class="chulapa-heading-anchor" title="Permalink to Add the caption paragraph"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the caption paragraph</span></a></h2>
 
 <p>Below the settings block at the top of the article, use your image followed by
 a separate paragraph and its attribute line:</p>
@@ -281,7 +281,7 @@ The riverside path in spring.
 <p>Replace the path with your uploaded file and both descriptions with text about
 your photograph. Keep <code class="language-plaintext highlighter-rouge">relative_url</code> for a repository-based site. The caption is
 visible to readers; it does not replace the alternative text in square brackets.
-Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit on the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 article on your website. Check that the image loads and that the caption appears

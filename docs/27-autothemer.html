@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/27-autothemer" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -264,7 +264,7 @@
             <div class="e-content">
               <p>Use this guide for an already published site. In your repository’s <strong>Code</strong> tab,
 open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil. Edit existing entries and preserve
-unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p><h2 id="enable-palette-generation">Enable palette generation<a href="#enable-palette-generation" class="chulapa-heading-anchor" title="Permalink to Enable palette generation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable palette generation</span></a></h2>
+unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p><h2 id="enable-palette-generation" aria-label="Enable palette generation">Enable palette generation<a href="#enable-palette-generation" class="chulapa-heading-anchor" title="Permalink to Enable palette generation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable palette generation</span></a></h2>
 
 <p>Set <code class="language-plaintext highlighter-rouge">autothemer</code> to the YAML boolean <code class="language-plaintext highlighter-rouge">true</code> and supply a quoted main color.
 For a palette without a predefined skin’s color assignments, use <code class="language-plaintext highlighter-rouge">none</code>:</p>
@@ -283,7 +283,7 @@ remain in effect. Keep other custom variables unless you mean to remove them.</p
 
 <p>To stop this extra palette-generation step, omit <code class="language-plaintext highlighter-rouge">autothemer</code> or set it to
 <code class="language-plaintext highlighter-rouge">false</code> without quotes. A <code class="language-plaintext highlighter-rouge">skin: auto</code> selection separately loads the generator;
-<a href="./03-theming#autothemer">the reference</a> distinguishes the two settings.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+<a href="./03-theming#autothemer">the reference</a> distinguishes the two settings.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check the main color, backgrounds, warnings, errors and text contrast across

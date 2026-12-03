@@ -88,6 +88,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -228,8 +229,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -266,7 +266,7 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide when your site is already published and you want a page such as
-Contact or About. Unlike a post, its filename does not need a date.</p><h2 id="create-or-edit-the-page">Create or edit the page<a href="#create-or-edit-the-page" class="chulapa-heading-anchor" title="Permalink to Create or edit the page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create or edit the page</span></a></h2>
+Contact or About. Unlike a post, its filename does not need a date.</p><h2 id="create-or-edit-the-page" aria-label="Create or edit the page">Create or edit the page<a href="#create-or-edit-the-page" class="chulapa-heading-anchor" title="Permalink to Create or edit the page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create or edit the page</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, choose <strong>Add file &gt; Create new file</strong>.
 For the <span class="chulapa">Chulapa</span> 101 template, name the file
@@ -292,13 +292,13 @@ When editing an existing page, preserve its address unless you intend to change
 links that already point to it.</p>
 
 <p>For a site without the starter’s <code class="language-plaintext highlighter-rouge">_pages</code> setup, create <code class="language-plaintext highlighter-rouge">contact.md</code> beside
-<code class="language-plaintext highlighter-rouge">_config.yml</code> instead. You do not need a new collection or layout.</p><h2 id="add-the-menu-link">Add the menu link<a href="#add-the-menu-link" class="chulapa-heading-anchor" title="Permalink to Add the menu link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the menu link</span></a></h2>
+<code class="language-plaintext highlighter-rouge">_config.yml</code> instead. You do not need a new collection or layout.</p><h2 id="add-the-menu-link" aria-label="Add the menu link">Add the menu link<a href="#add-the-menu-link" class="chulapa-heading-anchor" title="Permalink to Add the menu link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the menu link</span></a></h2>
 
 <p>Save the page with <strong>Commit changes</strong> on your publishing branch. Follow
 <a href="./10-edit-menu">Add or change a menu link</a> to add a Contact entry with
 <code class="language-plaintext highlighter-rouge">url: /contact/</code> to your existing navbar list. Keep other links and settings.
 For a site under <code class="language-plaintext highlighter-rouge">/my-blog</code>, use <code class="language-plaintext highlighter-rouge">/contact/</code>, not <code class="language-plaintext highlighter-rouge">/my-blog/contact/</code>:
-the theme adds the repository path.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+the theme adds the repository path.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Wait for the latest run in <strong>Actions</strong> to succeed. Open your website from
 <strong>Settings &gt; Pages</strong>, then follow Contact from the menu, including on a narrow

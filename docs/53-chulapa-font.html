@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -263,7 +263,7 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide on an existing site using the theme’s stylesheets. The
-<span class="chulapa">Chulapa</span> font is already supplied by the theme; no Google Fonts setup is needed.</p><h2 id="apply-it-to-headings">Apply it to headings<a href="#apply-it-to-headings" class="chulapa-heading-anchor" title="Permalink to Apply it to headings"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Apply it to headings</span></a></h2>
+<span class="chulapa">Chulapa</span> font is already supplied by the theme; no Google Fonts setup is needed.</p><h2 id="apply-it-to-headings" aria-label="Apply it to headings">Apply it to headings<a href="#apply-it-to-headings" class="chulapa-heading-anchor" title="Permalink to Apply it to headings"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Apply it to headings</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit your existing <code class="language-plaintext highlighter-rouge">chulapa-skin.vars</code> mapping, keeping your
 skin and other overrides. Add or update this family; do not create a second
@@ -292,7 +292,7 @@ matter. If the file does not exist, the complete example is:</p>
 </code></pre></div></div>
 
 <p>For an existing file, append only the rules; do not add another pair of front
-matter delimiters. For other font families, use <a href="./24-change-fonts">Change the fonts</a>.</p><h2 id="apply-it-to-selected-text-instead">Apply it to selected text instead<a href="#apply-it-to-selected-text-instead" class="chulapa-heading-anchor" title="Permalink to Apply it to selected text instead"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Apply it to selected text instead</span></a></h2>
+matter delimiters. For other font families, use <a href="./24-change-fonts">Change the fonts</a>.</p><h2 id="apply-it-to-selected-text-instead" aria-label="Apply it to selected text instead">Apply it to selected text instead<a href="#apply-it-to-selected-text-instead" class="chulapa-heading-anchor" title="Permalink to Apply it to selected text instead"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Apply it to selected text instead</span></a></h2>
 
 <p>If you only want the font on selected text, keep your heading configuration and
 use the existing <code class="language-plaintext highlighter-rouge">chulapa</code> class in a Markdown article. The class supplies both
@@ -305,7 +305,7 @@ the font and ligature styling:</p>
 
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>A relaxing cup of café con leche in Plaza Mayor.
 {: .chulapa}
-</code></pre></div></div><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+</code></pre></div></div><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open an
 article on the website. For a local preview, restart Jekyll after changing

@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/37-algolia-search" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -256,7 +256,7 @@ an account or index-upload workflow, use <a href="./12-fusejs-search">local sear
 and no longer maintained by Algolia. Check its compatibility with your build
 before adopting it; keep an existing working setup while testing changes.</p>
 
-<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p><h2 id="configure-browser-search">Configure browser search<a href="#configure-browser-search" class="chulapa-heading-anchor" title="Permalink to Configure browser search"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure browser search</span></a></h2>
+<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p><h2 id="configure-browser-search" aria-label="Configure browser search">Configure browser search<a href="#configure-browser-search" class="chulapa-heading-anchor" title="Permalink to Configure browser search"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure browser search</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing mappings, or add each once if absent.
 Replace the three example values with your account’s values:</p>
@@ -294,7 +294,7 @@ if absent, create <code class="language-plaintext highlighter-rouge">search.md</
 
 <p>Match <code class="language-plaintext highlighter-rouge">permalink</code> to <code class="language-plaintext highlighter-rouge">search.landing_page</code> without adding <code class="language-plaintext highlighter-rouge">baseurl</code>. Keep only
 one output page at that address. Selecting Algolia does not create the page or
-upload an index.</p><h2 id="upload-the-index">Upload the index<a href="#upload-the-index" class="chulapa-heading-anchor" title="Permalink to Upload the index"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload the index</span></a></h2>
+upload an index.</p><h2 id="upload-the-index" aria-label="Upload the index">Upload the index<a href="#upload-the-index" class="chulapa-heading-anchor" title="Permalink to Upload the index"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload the index</span></a></h2>
 
 <p>In the site’s <code class="language-plaintext highlighter-rouge">Gemfile</code>, add this gem inside the existing <code class="language-plaintext highlighter-rouge">:jekyll_plugins</code>
 group if it is missing; preserve the other gems. If the group does not exist,
@@ -352,7 +352,7 @@ adapt its branch triggers, Ruby version and <code class="language-plaintext high
 uses <code class="language-plaintext highlighter-rouge">docs</code>, while a site at the repository root uses <code class="language-plaintext highlighter-rouge">.</code>. Add the
 <code class="language-plaintext highlighter-rouge">ALGOLIA_API_KEY</code> repository secret before running it. Installing the theme
 does not copy or enable this workflow. Choose this action or the upload step
-above rather than running both upload methods.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+above rather than running both upload methods.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch. Confirm that the publishing workflow and index
 upload both succeed. In Algolia, verify that the expected index contains records

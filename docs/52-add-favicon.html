@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/52-add-favicon" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -263,13 +263,13 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide for an existing site. The browser-tab icon is a favicon; it is
-separate from the site’s logo or article images.</p><h2 id="upload-an-icon">Upload an icon<a href="#upload-an-icon" class="chulapa-heading-anchor" title="Permalink to Upload an icon"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload an icon</span></a></h2>
+separate from the site’s logo or article images.</p><h2 id="upload-an-icon" aria-label="Upload an icon">Upload an icon<a href="#upload-an-icon" class="chulapa-heading-anchor" title="Permalink to Upload an icon"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload an icon</span></a></h2>
 
 <p>Generate an icon package at <a href="https://realfavicongenerator.net/">RealFaviconGenerator</a>
 and download it. Upload the extracted files to <code class="language-plaintext highlighter-rouge">assets/favicon/</code> in your
 repository, preserving any files already there. The example below assumes the
 package includes <code class="language-plaintext highlighter-rouge">favicon.ico</code>; match the filename and capitalization to your
-actual file.</p><h2 id="link-the-icon-from-the-head">Link the icon from the head<a href="#link-the-icon-from-the-head" class="chulapa-heading-anchor" title="Permalink to Link the icon from the head"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Link the icon from the head</span></a></h2>
+actual file.</p><h2 id="link-the-icon-from-the-head" aria-label="Link the icon from the head">Link the icon from the head<a href="#link-the-icon-from-the-head" class="chulapa-heading-anchor" title="Permalink to Link the icon from the head"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Link the icon from the head</span></a></h2>
 
 <p>Create or edit <code class="language-plaintext highlighter-rouge">_includes/custom/custom_head.html</code>. Keep existing snippets and
 edit any existing favicon link instead of adding a competing copy. For the ICO
@@ -289,7 +289,7 @@ internal icon paths too. Do not assume adding an icon/manifest provides
 
 <p>Browsers can also discover <code class="language-plaintext highlighter-rouge">favicon.ico</code> at the domain root. A file at the root
 of a project repository is not necessarily at the domain root; use the explicit
-link above for a site under <code class="language-plaintext highlighter-rouge">/repository</code>.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+link above for a site under <code class="language-plaintext highlighter-rouge">/repository</code>.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 published site. Inspect its HTML source and open the icon URL: a project site

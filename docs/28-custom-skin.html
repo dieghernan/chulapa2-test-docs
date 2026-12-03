@@ -85,6 +85,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -225,8 +226,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -264,7 +264,7 @@
             <div class="e-content">
               <p>Use this guide when you already work with Sass/SCSS and have an existing Jekyll
 site. Work in a branch or save a backup. For a built-in design, use
-<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p><h2 id="preview-the-assignments">Preview the assignments<a href="#preview-the-assignments" class="chulapa-heading-anchor" title="Permalink to Preview the assignments"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the assignments</span></a></h2>
+<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p><h2 id="preview-the-assignments" aria-label="Preview the assignments">Preview the assignments<a href="#preview-the-assignments" class="chulapa-heading-anchor" title="Permalink to Preview the assignments"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the assignments</span></a></h2>
 
 <p>Use the optional Codeply sandbox to preview assignments before applying them
 to your site. It requires working with Sass/SCSS; you can also apply the example
@@ -275,7 +275,7 @@ directly and use your existing local Jekyll preview.</p>
 </div>
 
 <p>The sandbox example includes <strong>INDEX</strong> and <strong>CLASSICNAVBARDEMO</strong> sections in
-the <strong>HTML</strong> panel for comparing navbar styles.</p><h3 id="step-by-step-example">Step-by-step example<a href="#step-by-step-example" class="chulapa-heading-anchor" title="Permalink to Step-by-step example"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Step-by-step example</span></a></h3>
+the <strong>HTML</strong> panel for comparing navbar styles.</p><h3 id="step-by-step-example" aria-label="Step-by-step example">Step-by-step example<a href="#step-by-step-example" class="chulapa-heading-anchor" title="Permalink to Step-by-step example"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Step-by-step example</span></a></h3>
 
 <p>For example, the <a href="https://themesguide.github.io/top-hat/dist/sunset/">Sunset theme</a>
 by TopHat uses the following font import and palette assignments in <code class="language-plaintext highlighter-rouge">theme.scss</code>:</p>
@@ -297,14 +297,14 @@ by TopHat uses the following font import and palette assignments in <code class=
 
 <span class="c1">// Add custom Sass rules here.</span>
 
-</code></pre></div></div><h4 id="1-in-the-sandbox">1. In the sandbox<a href="#1-in-the-sandbox" class="chulapa-heading-anchor" title="Permalink to 1. In the sandbox"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. In the sandbox</span></a></h4>
+</code></pre></div></div><h4 id="1-in-the-sandbox" aria-label="1. In the sandbox">1. In the sandbox<a href="#1-in-the-sandbox" class="chulapa-heading-anchor" title="Permalink to 1. In the sandbox"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. In the sandbox</span></a></h4>
 
 <ol>
   <li>Open the sandbox and paste the font import and variable assignments above
 its existing imports in the <strong>CSS</strong> panel.</li>
   <li>Run the sandbox to preview Markdown and Bootstrap components.</li>
   <li>Modify until you are happy with your configuration.</li>
-</ol><h4 id="step-2">2. On your<code> _config.yml</code><a href="#step-2" class="chulapa-heading-anchor" title="Permalink to 2. On your _config.yml"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. On your _config.yml</span></a></h4>
+</ol><h4 id="step-2" aria-label="2. On your _config.yml">2. On your<code> _config.yml</code><a href="#step-2" class="chulapa-heading-anchor" title="Permalink to 2. On your _config.yml"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. On your _config.yml</span></a></h4>
 
 <p>Translate that code as follows:</p>
 
@@ -329,7 +329,7 @@ skin. The example above reproduces its palette and heading font through
 <code class="language-plaintext highlighter-rouge">vars</code>; it does not copy all of the skin’s CSS rules. Remove <code class="language-plaintext highlighter-rouge">$</code> and <code class="language-plaintext highlighter-rouge">;</code> when
 translating assignments, quote hex colors and leave a space after <code class="language-plaintext highlighter-rouge">:</code>.</p>
 
-<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p><h3 id="using-autothemer-on-codeply">Using autothemer on Codeply<a href="#using-autothemer-on-codeply" class="chulapa-heading-anchor" title="Permalink to Using autothemer on Codeply"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Using autothemer on Codeply</span></a></h3>
+<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p><h3 id="using-autothemer-on-codeply" aria-label="Using autothemer on Codeply">Using autothemer on Codeply<a href="#using-autothemer-on-codeply" class="chulapa-heading-anchor" title="Permalink to Using autothemer on Codeply"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Using autothemer on Codeply</span></a></h3>
 
 <p>Autothemer is already installed in the <strong>ply</strong>. To activate it,
 uncomment the lines between <code class="language-plaintext highlighter-rouge">/* Start autothemer */</code> and <code class="language-plaintext highlighter-rouge">/* End autothemer */</code>
@@ -337,7 +337,7 @@ in the <strong>CSS</strong> panel.</p>
 
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Keep the theme’s Bootstrap import and grid enabled.</strong> Do not add another
 <code class="language-plaintext highlighter-rouge">@import "bootstrap";</code> to your skin. Setting <code class="language-plaintext highlighter-rouge">$enable-grid-classes: false</code>
-removes grid classes used by the theme and breaks its layouts.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+removes grid classes used by the theme and breaks its layouts.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check the translated colors and heading font on your home page and an article,

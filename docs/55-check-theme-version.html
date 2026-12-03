@@ -82,6 +82,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -222,8 +223,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/55-check-theme-version" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -261,7 +261,7 @@
             <div class="e-content">
               <p>Use this guide for an existing site when an option does not match its
 documentation or you need to identify your current release. These checks do not
-upgrade the theme.</p><h2 id="check-the-selected-theme">Check the selected theme<a href="#check-the-selected-theme" class="chulapa-heading-anchor" title="Permalink to Check the selected theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the selected theme</span></a></h2>
+upgrade the theme.</p><h2 id="check-the-selected-theme" aria-label="Check the selected theme">Check the selected theme<a href="#check-the-selected-theme" class="chulapa-heading-anchor" title="Permalink to Check the selected theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the selected theme</span></a></h2>
 
 <p>For a remote-theme installation, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and find <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
 
@@ -276,7 +276,7 @@ have rather than replacing it with this example.</p>
 <p>For a gem installation, open <code class="language-plaintext highlighter-rouge">Gemfile.lock</code> and find the <code class="language-plaintext highlighter-rouge">chulapa-jekyll</code> entry
 and its resolved version. The Gemfile’s version requirement alone may allow
 more than one version. If you have no lockfile, this check cannot identify the
-resolved gem used for the build; inspect the publishing build’s dependency output.</p><h2 id="compare-with-the-published-website">Compare with the published website<a href="#compare-with-the-published-website" class="chulapa-heading-anchor" title="Permalink to Compare with the published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Compare with the published website</span></a></h2>
+resolved gem used for the build; inspect the publishing build’s dependency output.</p><h2 id="compare-with-the-published-website" aria-label="Compare with the published website">Compare with the published website<a href="#compare-with-the-published-website" class="chulapa-heading-anchor" title="Permalink to Compare with the published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Compare with the published website</span></a></h2>
 
 <p>Open the published page’s HTML source and search for this comment near the
 beginning, replacing the example text with the version displayed:</p>

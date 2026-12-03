@@ -70,6 +70,7 @@
       }
     </script>
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
+    <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -210,8 +211,7 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/48-accessibility-reference" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
@@ -252,7 +252,7 @@
 
 <p class="alert alert-info p-3 mx-2 mb-3">The improvements listed here are available in v2.2.0, not in the v2.1.0 gem or pinned remote theme. Actual results depend
 on content, colors, integrations and local overrides. No theme setting or test
-score establishes WCAG compliance for a complete site.</p><h2 id="keyboard-navigation">Keyboard navigation<a href="#keyboard-navigation" class="chulapa-heading-anchor" title="Permalink to Keyboard navigation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Keyboard navigation</span></a></h2>
+score establishes WCAG compliance for a complete site.</p><h2 id="keyboard-navigation" aria-label="Keyboard navigation">Keyboard navigation<a href="#keyboard-navigation" class="chulapa-heading-anchor" title="Permalink to Keyboard navigation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Keyboard navigation</span></a></h2>
 
 <p><strong>Version:</strong> the keyboard/focus improvements below and PhotoSwipe require v2.2.0; they are not included in the v2.1.0 gem or pin.</p>
 
@@ -313,7 +313,7 @@ with a white outline and black outer ring on classic, floating and dual
 navigation. This fix is not included in v2.2.0.</p>
 
 <p><strong>Development version:</strong> the selector keeps its space in the navbar while it
-initializes and becomes available to keyboard navigation when ready.</p><h2 id="colors-content-and-motion">Colors, content and motion<a href="#colors-content-and-motion" class="chulapa-heading-anchor" title="Permalink to Colors, content and motion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Colors, content and motion</span></a></h2>
+initializes and becomes available to keyboard navigation when ready.</p><h2 id="colors-content-and-motion" aria-label="Colors, content and motion">Colors, content and motion<a href="#colors-content-and-motion" class="chulapa-heading-anchor" title="Permalink to Colors, content and motion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Colors, content and motion</span></a></h2>
 
 <p>The link/focus improvements here require v2.2.0, not
 the v2.1.0 gem or pin. Article links are underlined and keyboard focus is visible.
@@ -339,7 +339,7 @@ Mermaid (available in v2.2.0, not in the v2.1.0 gem or pin) uses
 <code class="language-plaintext highlighter-rouge">accTitle</code> and <code class="language-plaintext highlighter-rouge">accDescr</code> to describe a diagram; complex content still
 needs a prose equivalent. Gallery snippets use generic image descriptions;
 individual informative photographs need descriptive custom image markup.
-<a href="../docs#how-to-guides">Media tasks</a> cover adding that content.</p><h2 id="resource-loading">Resource loading<a href="#resource-loading" class="chulapa-heading-anchor" title="Permalink to Resource loading"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Resource loading</span></a></h2>
+<a href="../docs#how-to-guides">Media tasks</a> cover adding that content.</p><h2 id="resource-loading" aria-label="Resource loading">Resource loading<a href="#resource-loading" class="chulapa-heading-anchor" title="Permalink to Resource loading"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Resource loading</span></a></h2>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -377,7 +377,7 @@ individual informative photographs need descriptive custom image markup.
 </table></div>
 
 <p>Large images, additional fonts/icons and external services affect requests and
-loading time. Demo measurements do not predict another site’s performance.</p><h2 id="pwa-and-offline-behavior">PWA and offline behavior<a href="#pwa-and-offline-behavior" class="chulapa-heading-anchor" title="Permalink to PWA and offline behavior"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PWA and offline behavior</span></a></h2>
+loading time. Demo measurements do not predict another site’s performance.</p><h2 id="pwa-and-offline-behavior" aria-label="PWA and offline behavior">PWA and offline behavior<a href="#pwa-and-offline-behavior" class="chulapa-heading-anchor" title="Permalink to PWA and offline behavior"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PWA and offline behavior</span></a></h2>
 
 <p>The theme supplies no service worker, offline cache or YAML switch enabling
 offline support. A favicon/web app manifest alone establishes neither offline
@@ -385,7 +385,7 @@ operation nor guaranteed app installability. Site-specific capabilities depend
 on the site’s hosting and any separate implementation.</p>
 
 <p>Comments, embedded videos and the documentation chatbot need network access.
-A published site must be tested before offline behavior is promised.</p><h2 id="review-coverage">Review coverage<a href="#review-coverage" class="chulapa-heading-anchor" title="Permalink to Review coverage"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Review coverage</span></a></h2>
+A published site must be tested before offline behavior is promised.</p><h2 id="review-coverage" aria-label="Review coverage">Review coverage<a href="#review-coverage" class="chulapa-heading-anchor" title="Permalink to Review coverage"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Review coverage</span></a></h2>
 
 <p>Check your own content, colors and custom widgets using
 <a href="./06-accessibility-performance">the site checklist</a>. For test results by layout
