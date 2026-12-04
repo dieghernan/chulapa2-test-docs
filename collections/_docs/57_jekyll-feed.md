@@ -29,7 +29,7 @@ existing subscription address unless you have a separate plan for subscribers.
 **Avoid duplicate output paths.** Pointing `jekyll-feed` at `/atom.xml` or
 `/rss.xml` while the theme generates the same file creates a collision. Do not
 use that path as a quick replacement or assume the last generated file is stable.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 If your existing plugin already uses one of those addresses, resolve the
 collision before publishing. This guide covers coexistence at separate URLs;

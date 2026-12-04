@@ -79,7 +79,7 @@ adding them to `chulapa-skin.vars` has no effect. Use the options in the table
 or [custom CSS](./45-custom-hooks)
 instead. The [complete <span class="chulapa">Chulapa</span> variable reference](https://github.com/dieghernan/chulapa/blob/main/_sass/chulapa/_variables.scss)
 includes these calculated values.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 These inputs belong to site configuration, not article settings.
 Page options: [Layouts and snippets](./04-layouts).

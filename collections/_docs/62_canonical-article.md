@@ -34,7 +34,7 @@ it resolves using your site's `url` and `baseurl`.
 **This is not a redirect.** Visitors still open the copy at its existing address.
 The canonical URL identifies the original in generated metadata and feed links;
 it does not move or delete the copied page.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Exclude the copy from a generated sitemap when applicable
 

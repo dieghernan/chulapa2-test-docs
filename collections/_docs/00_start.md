@@ -21,7 +21,7 @@ shows the blog you will personalize.
 
 Your copy will be public. Do not add passwords, private photographs or other
 information you do not want to share.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ### 1. Create your site
 

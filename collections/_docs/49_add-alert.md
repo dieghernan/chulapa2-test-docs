@@ -22,7 +22,7 @@ between them:
 
 ```markdown
 Useful information for readers.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 ```
 
 Replace the message with your text. Use ordinary paragraphs for routine prose;
@@ -98,4 +98,4 @@ line directly attached. For an old public page, use [publishing checks](./42-unp
 Example output:
 
 Useful information for readers.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }

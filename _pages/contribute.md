@@ -25,4 +25,4 @@ or submit a pull request. Contributions are welcome in these areas:
 **Reporting a bug?** Include the theme version, installation method, relevant
 configuration and steps to reproduce it. Remove credentials and personal data
 from examples before sharing them.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }

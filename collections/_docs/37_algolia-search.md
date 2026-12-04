@@ -15,7 +15,7 @@ an account or index-upload workflow, use [local search](./12-fusejs-search) with
 **Compatibility:** the theme's `jekyll-algolia` indexing plugin is deprecated
 and no longer maintained by Algolia. Check its compatibility with your build
 before adopting it; keep an existing working setup while testing changes.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 To choose a different provider, see [search options in the documentation index](../docs#search).
 
@@ -95,7 +95,7 @@ in a subfolder, set the step's `working-directory` to the folder containing its
 **Keep the indexing key private.** Only the public search-only key belongs in
 `_config.yml`. Never put the indexing key in a file or browser script. The
 index-upload step sends site content to Algolia: review exclusions first.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 Use `algolia.files_to_exclude` for content that must stay out of this index;
 `include_on_search: false` is not an Algolia exclusion. The sample's

@@ -14,7 +14,7 @@ and have its host URL and application ID.
 archived; its original hosted service is unavailable. This guide connects an
 existing deployment, not a new hosted account. For another supported provider,
 see [giscus](./13-giscus-comments) or [the comments reference](./02-config#comments).
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Connect the host
 

@@ -44,7 +44,7 @@ People posting comments through giscus sign in with GitHub.
 If you already have giscus discussions, keep their repository, category and page
 mapping choices unless you intend to change thread matching. Switching providers
 does not migrate comments between services.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Verify the comments area
 

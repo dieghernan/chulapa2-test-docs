@@ -17,7 +17,7 @@ URL-encodes page paths and encodes underscores as `%5F`, meeting the
 `/` and `_`. This fix is absent from v2.1.0; use the local correction below on
 that release. Before upgrading an existing integration, record its current IDs
 and verify thread matching; the new mapping does not move old conversations.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Select Cactus
 
@@ -59,7 +59,7 @@ the IDs used by your existing integration and check their matching before
 publishing this override. If they differ, arrange migration with the provider
 or retain the existing valid mapping in your local adapter. Changing the theme's
 identifier does not move Matrix conversations automatically.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Enable one post
 
@@ -90,7 +90,7 @@ Security Policy or browser blocker before changing the setup.
 In v2.2.0, Cactus scripts and styles load only on
 pages with `show_comments: true`. That loading improvement is not in v2.1.0;
 the identifier correction above is still required for this guide on that release.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 For more posts, set `show_comments: true` individually or merge it into an
 appropriate existing [front matter default](./04-layouts#a-note-on-defaults).

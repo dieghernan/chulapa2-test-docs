@@ -14,7 +14,7 @@ with Jekyll and has a `_config.yml` and `Gemfile`.
 
 **Before switching themes:** save a backup or create a migration branch. Theme-specific
 settings and layouts are not converted automatically; check the preview before publishing.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 Follow steps 1–5, then use the [migration checklist](#migration-checklist).
 For field-by-field lookup, use the [migration mappings](#layouts-and-page-front-matter) below.
@@ -30,7 +30,7 @@ unless you intend to change your public addresses.
 with the same paths as theme files take precedence. Old copies can hide the new
 design or keep loading old scripts. Review them individually; move obsolete
 theme copies outside the site source, preserving your own content and customizations.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 Keep useful custom layouts and includes, then adapt their parent layouts, include
 paths and CSS to the new theme. For site-wide additions, prefer the supported
@@ -68,7 +68,7 @@ Run `bundle install`.
 
 Use the published version above for the features described here. An unpinned
 theme follows `main`. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## 3. Adapt layouts and front matter
 

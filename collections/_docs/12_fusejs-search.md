@@ -55,7 +55,7 @@ Search link whenever a provider is configured. In v2.3.0, those navbar modes
 also require `navbar.nav` or an enabled theme selector. Use the search page's
 direct address when the link is absent.
 The `search` layout supplies its own interface; extra page-body text is not displayed.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Check a result
 

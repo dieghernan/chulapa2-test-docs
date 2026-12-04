@@ -16,7 +16,7 @@ index of heading links where you place it in the article's text.
 **The two TOCs have different settings.** This task uses Markdown's `{:toc}`
 marker; the layout's automatic TOC uses `show_toc`, `h_min` and `h_max`. Both
 exclude headings marked `.no_toc`. See the [layout options](./04-layouts#options).
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Insert the marker
 

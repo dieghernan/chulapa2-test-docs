@@ -16,7 +16,7 @@ sites and only fixes errors. For a new search, we recommend MiniSearch
 (development version) or Fuse.js, which require every word to match and ignore
 accents. To switch, change `provider: lunr` to `minisearch` or `fusejs` and
 keep your search page.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Configure the provider and page
 

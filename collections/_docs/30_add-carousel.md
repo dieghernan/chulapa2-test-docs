@@ -20,7 +20,7 @@ buttons and indicators require v2.2.0 or later. In v2.1.0, the sort field is
 not applied correctly,
 indicators cannot receive keyboard focus and previous/next links do not activate
 with Space.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Insert a carousel
 

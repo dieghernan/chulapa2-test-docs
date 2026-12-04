@@ -17,7 +17,7 @@ Have the YouTube video's address and title ready.
 the YouTube link shown when JavaScript is disabled require v2.2.0 or later.
 In v2.1.0, `name` supplies video metadata but not those accessible names, and
 the no-JavaScript link is absent. The basic embed works in both versions.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Add the player
 

@@ -71,7 +71,7 @@ post or page. Restart the preview after changing `_config.yml`.
 Local layouts, includes and matching assets override the theme. Review old
 copies if the design or behavior has not changed; downloading a new theme
 version does not replace them. See [local override guidance](./04-layouts#javascript-assets-and-local-overrides).
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Publish and check
 

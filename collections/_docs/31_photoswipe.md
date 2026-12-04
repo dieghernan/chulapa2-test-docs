@@ -15,7 +15,7 @@ Use this guide for an existing [gallery](./29-add-gallery) or
 
 **Version requirement:** PhotoSwipe is available in v2.2.0 and later. It is
 absent from the v2.1.0 gem or a remote theme pinned to that release.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Enable the viewer
 

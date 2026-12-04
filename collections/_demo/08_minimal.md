@@ -14,7 +14,7 @@ project_links:
 
 **This example inserts its header manually.** Keep `show_header` disabled
 or remove the manual include before enabling the automatic minimal header.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 {% include components/headers.html headertype= page.header_type imghero=page.header_img projects=page.project_links %}
 

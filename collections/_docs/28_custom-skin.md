@@ -96,7 +96,7 @@ in the **CSS** panel.
 **Keep the theme's Bootstrap import and grid enabled.** Do not add another
 `@import "bootstrap";` to your skin. Setting `$enable-grid-classes: false`
 removes grid classes used by the theme and breaks its layouts.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Publish and check
 

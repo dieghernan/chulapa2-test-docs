@@ -16,7 +16,7 @@ content.
 
 **Version requirement:** Mermaid is available in v2.2.0 and later. It is
 absent from the v2.1.0 gem or a remote theme pinned to that release.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Enable and insert the diagram
 

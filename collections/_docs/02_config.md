@@ -283,7 +283,7 @@ attribution retains a white background for legibility in either mode.
 
 The `jekyll-algolia` plugin is deprecated and no longer maintained by Algolia.
 Its archived documentation remains available in the upstream repository.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 The theme uses `jekyll-algolia` for index uploads. Browser search and index
 upload are separate operations; the latter requires an indexing credential.
@@ -297,7 +297,7 @@ The browser search requires these settings:
 Index uploads require a separate indexing key supplied through the
 `ALGOLIA_API_KEY` environment variable. Keep that key in your build environment
 or GitHub Actions secrets; do not put it in the public configuration.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 Additional Algolia indexing options in the sample configuration are
 `algolia.files_to_exclude` (omit files) and `algolia.extensions_to_index`
@@ -359,7 +359,7 @@ by [giscus setup](https://giscus.app/), including repository and category identi
 In v2.2.0, the Cactus script and stylesheet load only on
 pages with `show_comments: true`. Selecting the provider alone no longer loads
 these resources on every page.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 In v2.2.0, the Cusdis adapter accepts resize messages only from its own
 iframe and requires a finite, nonnegative numeric height. Existing provider
@@ -371,7 +371,7 @@ the local correction in the setup guide. Local `_includes/welcomments/` files ov
 the theme templates. Provider-generated templates can replace the customized
 ones supplied by <span class="chulapa">Chulapa</span>. The
 [setup guide](./40-welcomments-comments) covers reviewing those integration files.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## D. Jekyll defaults and collections
 

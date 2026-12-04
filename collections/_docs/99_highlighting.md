@@ -16,7 +16,7 @@ previews a style on this page and displays its configuration mapping. For the
 editing and publishing procedure, use [Change code highlighting](./25-code-highlighting).
 
 Changing this preview does not save the style on your own website.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 <p id="count" class="lead mb-2"></p>
 

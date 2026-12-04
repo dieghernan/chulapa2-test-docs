@@ -13,7 +13,7 @@ Lookup for the theme's behavior and limits. Practical verification steps are in
 The improvements listed here are available in v2.2.0, not in the v2.1.0 gem or pinned remote theme. Actual results depend
 on content, colors, integrations and local overrides. No theme setting or test
 score establishes WCAG compliance for a complete site.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Keyboard navigation
 

@@ -52,7 +52,7 @@ check whether a local layout or head include replaced it. If the page is old,
 **The marker is not an exact commit identifier.** It cannot identify a specific
 unpinned remote-theme revision or describe local overrides. A version selected
 in source also does not prove that the latest build has been published.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 Keep the configured tag or resolved gem version with your troubleshooting
 notes. Before relying on a documented feature, check its release caveat. When

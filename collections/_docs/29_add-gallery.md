@@ -17,7 +17,7 @@ already display an image. To upload a single photograph first, see
 **Version requirement:** this filename-order recipe requires v2.2.0 or later.
 The v2.1.0 gem and pinned remote theme do not correctly apply `index_sort`
 field, so numbered filenames alone do not guarantee this order.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 ## Group the photographs
 

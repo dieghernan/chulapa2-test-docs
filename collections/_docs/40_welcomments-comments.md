@@ -19,7 +19,7 @@ customized `_includes/welcomments/` templates supplied by
 <span class="chulapa">Chulapa</span>, rather than replacing them with generic
 provider templates. Review any local copies left by another theme: local files
 override the installed theme's files.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 Keep the provider's comment data and repository integration. The theme reads
 comment data from `_data/welcomments/`; the website ID alone does not deliver
@@ -43,7 +43,7 @@ article URL, including `baseurl`. The v2.1.0 form omits that path: for a site
 such as `https://ana.github.io/my-blog`, its submitted URL can point outside
 `/my-blog`. Use the local correction below on v2.1.0 and review existing overrides
 when upgrading; local forms override the fixed theme.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 For a v2.1.0 site with `baseurl`, copy the theme's
 [customized form](https://github.com/dieghernan/chulapa/blob/main/_includes/welcomments/comment_form.html)

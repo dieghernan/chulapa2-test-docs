@@ -59,7 +59,7 @@ post or page. Restart the preview after changing `_config.yml`.
 Local layouts, includes and matching assets override the installed theme.
 Review copied files when changing or updating themes; installing a gem does
 not replace those copies. See [local override guidance](./04-layouts#javascript-assets-and-local-overrides).
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ## Publish and check
 

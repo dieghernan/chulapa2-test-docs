@@ -27,7 +27,7 @@ This page shows a `hero` header with project buttons, MathJax and a modified
 date.
 
 Comments require the configured provider as well as `show_comments: true`.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 Example of MathJax:
 

@@ -86,7 +86,7 @@ see [Optional header](#optional-header).
 accessible image URL and check the resulting preview. You can use a
 high-resolution image for `header_img` and a smaller sharing image for
 `og_image`.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 - `project_links`: Add header navigation links styled as buttons, for example
   links to a project's source code or documentation. Each entry accepts `url`,
@@ -234,7 +234,7 @@ breadcrumb_list:
 See an example [here](https://dieghernan.github.io/chulapa/demo/archive).
 
 Even if you don't want to show the breadcrumb, you can still specify the paths. The theme generates breadcrumb JSON-LD independently of `show_breadcrumb`. Without a list, non-home pages use a home/current-page breadcrumb. Structured data does not guarantee rich results. More information [here](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb) and test tool [here](https://search.google.com/test/rich-results).
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 #### Make a post citable
 
@@ -541,7 +541,7 @@ follow the linked reference.
 **Use unquoted booleans in snippets.** Write `controls=true` or `random=false`.
 Quoted `"false"` can enable a feature; PhotoSwipe specifically requires
 `photoswipe=true`. These are include parameters, not new configuration options.
-{: .alert .alert-warning .p-3 .mx-2 .mb-3}
+{: callout-warning }
 
 ### Series navigation
 
@@ -627,7 +627,7 @@ Setup: [Add a photo gallery](./29-add-gallery).
 **Version constraint:** applying the selected `index_sort` field to internal
 galleries and carousels is fixed in v2.2.0. It does not work
 correctly in v2.1.0; the filename-order guides require the fix.
-{: .alert .alert-info .p-3 .mx-2 .mb-3}
+{: .callout-note }
 
 External-source specimen:
 
