@@ -208,9 +208,8 @@ footer:
 # Full reference: docs/03-theming.
 # C.2. Skin, syntax highlighting and colors
 chulapa-skin:
-  highlight: "vs"
-  skin: navi
-  autothemer: true
+  skin: minco
+  autothemer: false
   use-dual-mode: true
 
 # D. Jekyll defaults and collections
