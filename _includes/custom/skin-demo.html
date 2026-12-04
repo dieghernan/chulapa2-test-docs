@@ -1,6 +1,56 @@
 <h2 id="series-example">Compare skins</h2>
 {% include snippets/series-chapters.html %}
 
+
+{%- assign: current_skin = page.skin %}
+
+{% assign alldocs = site.documents | where_exp: "item", "item.collection == 'skins'" | sort: "skin" %}
+
+{% assign valid_skin = '' | split: ',' %}
+{% for post in alldocs %}
+   {% if post.skin %}
+    {% assign doc = alldocs | where_exp: "item", "item.id == post.id" %}
+    {% assign valid_skin = valid_skin | concat: doc %}
+   {% endif %}
+{% endfor %}
+
+<h2 id="skin-selector">Select a skin</h2>
+<p>This form is sticky, use it to quickly switch between skins.</p>
+
+<div class="sticky-top my-7" style="top:70px;">
+  <div class="row">
+    <form class="theme-info theme-subtle px-4 py-2 rounded-5 sm:col-8 sm:offset-2">
+      <div class="row align-items-center">
+        <div class="col-auto">
+          <label for="skin-preview" class="col-form-label-sm">Skin preview</label>
+        </div>
+        <div class="col-auto flex-fill">
+          <select class="form-control form-control-sm" id="skin-preview">
+        {% for post in valid_skin %}
+          {% if current_skin == post.skin %}
+          <option selected>{{- post.skin -}}</option>
+          {% else %}
+          <option value="{{- post.url | absolute_url | append: '#skin-selector' -}}">{{- post.skin -}}</option>
+          {% endif %}
+        {% endfor %}
+          </select>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<script>
+  document.getElementById('skin-preview').addEventListener('change', function() {
+    if (this.value) {
+      window.location.href = this.value;
+    }
+  });
+</script>
+
+
+
 {% include custom/bootstrap-demo.html %}
 
 <h2 id="chulapa2">chulapa2 components</h2>

@@ -7,7 +7,7 @@ date: 2025-03-18
 last_modified_at: 2026-10-20
 tags: [skin, bootstrap, dieghernan, header-splash]
 categories: [skins]
-skin: navi_current
+skin: navi
 og_image: ./assets/img/skinspreview/navi.png
 skin_author: dieghernan
 series:
