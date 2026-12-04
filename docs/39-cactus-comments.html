@@ -251,7 +251,7 @@
 Have its registered site name ready. This adapter uses the Cactus-hosted Matrix
 service; there is no theme setting for selecting an arbitrary Matrix homeserver.</p>
 
-<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Version and migration:</strong> in v2.2.0, the adapter
+<p><strong>Version and migration:</strong> in v2.2.0, the adapter
 URL-encodes page paths and encodes underscores as <code class="language-plaintext highlighter-rouge">%5F</code>, meeting the
 <a href="https://cactus.chat/docs/client/introduction/">client requirements</a> that exclude
 <code class="language-plaintext highlighter-rouge">/</code> and <code class="language-plaintext highlighter-rouge">_</code>. This fix is absent from v2.1.0; use the local correction below on
@@ -285,7 +285,7 @@ encoded-looking path is not decoded into a different path. The mapping uses
 Keep local files under review when upgrading: they override the corrected theme.
 A local adapter already using this exact mapping needs no second encoding step.</p>
 
-<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Existing conversations:</strong> changing an ID can disconnect an old thread. Record
+<p><strong>Existing conversations:</strong> changing an ID can disconnect an old thread. Record
 the IDs used by your existing integration and check their matching before
 publishing this override. If they differ, arrange migration with the provider
 or retain the existing valid mapping in your local adapter. Changing the theme’s
@@ -312,7 +312,7 @@ Changing providers does not migrate comments.</p>
 and publishing run. Check external script/network failures and any Content
 Security Policy or browser blocker before changing the setup.</p>
 
-<p class="alert alert-info p-3 mx-2 mb-3">In v2.2.0, Cactus scripts and styles load only on
+<p class="callout-note">In v2.2.0, Cactus scripts and styles load only on
 pages with <code class="language-plaintext highlighter-rouge">show_comments: true</code>. That loading improvement is not in v2.1.0;
 the identifier correction above is still required for this guide on that release.</p>
 

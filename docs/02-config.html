@@ -609,7 +609,7 @@ attribution retains a white background for legibility in either mode.</p>
 Your search engine &gt; Settings</em>.</li>
 </ul>
 
-<p class="alert alert-warning p-3 mx-2 mb-3">The <code class="language-plaintext highlighter-rouge">jekyll-algolia</code> plugin is deprecated and no longer maintained by Algolia.
+<p>The <code class="language-plaintext highlighter-rouge">jekyll-algolia</code> plugin is deprecated and no longer maintained by Algolia.
 Its archived documentation remains available in the upstream repository.</p>
 
 <p>The theme uses <code class="language-plaintext highlighter-rouge">jekyll-algolia</code> for index uploads. Browser search and index
@@ -626,7 +626,7 @@ The browser search requires these settings:</p>
   </li>
 </ul>
 
-<p class="alert alert-warning p-3 mx-2 mb-3">Index uploads require a separate indexing key supplied through the
+<p>Index uploads require a separate indexing key supplied through the
 <code class="language-plaintext highlighter-rouge">ALGOLIA_API_KEY</code> environment variable. Keep that key in your build environment
 or GitHub Actions secrets; do not put it in the public configuration.</p>
 
@@ -690,7 +690,7 @@ and thread matching depends on the provider and page identifiers/addresses.</p>
 <p>For <strong>giscus</strong>, <code class="language-plaintext highlighter-rouge">_includes/custom/giscus.html</code> contains the embed script generated
 by <a href="https://giscus.app/">giscus setup</a>, including repository and category identifiers.</p>
 
-<p class="alert alert-info p-3 mx-2 mb-3">In v2.2.0, the Cactus script and stylesheet load only on
+<p class="callout-note">In v2.2.0, the Cactus script and stylesheet load only on
 pages with <code class="language-plaintext highlighter-rouge">show_comments: true</code>. Selecting the provider alone no longer loads
 these resources on every page.</p>
 
@@ -698,7 +698,7 @@ these resources on every page.</p>
 iframe and requires a finite, nonnegative numeric height. Existing provider
 settings are unchanged.</p>
 
-<p class="alert alert-warning p-3 mx-2 mb-3"><strong>Welcomments compatibility:</strong> in v2.2.0, form permalinks
+<p><strong>Welcomments compatibility:</strong> in v2.2.0, form permalinks
 include <code class="language-plaintext highlighter-rouge">baseurl</code>. The v2.1.0 form omits it; project sites on that release need
 the local correction in the setup guide. Local <code class="language-plaintext highlighter-rouge">_includes/welcomments/</code> files override
 the theme templates. Provider-generated templates can replace the customized
