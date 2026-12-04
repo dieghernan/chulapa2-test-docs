@@ -1,5 +1,5 @@
 @import url("https://giscus.app/themes/light.css");
-@import url("https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Crete+Round&display=swap");
 
 /*!
   * Bootstrap  v6.0.0-alpha.2 (https://getbootstrap.com/)
@@ -95,179 +95,9 @@ main :is(code, pre) {
 
 /* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
 main {
-  /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
---bs-bg-body: light-dark(
-  color-mix(in oklab, var(--bs-white) 96%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-975) 94%, var(--bs-primary-base))
-);
-
-
-
-  
---bs-bg-1: light-dark(
-  color-mix(in oklab, var(--bs-gray-025) 94%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-950) 92%, var(--bs-primary-base))
-);
-
-  
---bs-bg-2: light-dark(
-  color-mix(in oklab, var(--bs-gray-050) 94%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-900) 92%, var(--bs-primary-base))
-);
-
-  
---bs-bg-3: light-dark(
-  color-mix(in oklab, var(--bs-gray-100) 94%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-800) 92%, var(--bs-primary-base))
-);
-
-  
---bs-bg-4: light-dark(
-  color-mix(in oklab, var(--bs-gray-200) 94%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-700) 92%, var(--bs-primary-base))
-);
-
---bs-fg-body: light-dark(
-  color-mix(in oklab, var(--bs-gray-900) 95%, var(--bs-primary-base)),
-  color-mix(in oklab, var(--bs-gray-050) 95%, var(--bs-primary-base))
-);
-
-          --auto-themer-primary: var(--bs-primary-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-primary-strong: light-dark(
-  oklch(from var(--auto-themer-primary) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-primary) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-primary-edge: light-dark(
-  oklch(from var(--auto-themer-primary) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-primary) 0.71 min(c, 0.13) h)
-);
---bs-primary-bg: var(--auto-themer-primary-strong);
---bs-primary-bg-subtle: color-mix(in oklab, var(--auto-themer-primary) 16%, var(--bs-bg-body));
---bs-primary-bg-muted: color-mix(in oklab, var(--auto-themer-primary) 24%, var(--bs-bg-body));
---bs-primary-fg: var(--auto-themer-primary-strong);
---bs-primary-fg-emphasis: var(--bs-primary-fg);
---bs-primary-contrast: light-dark(white, black);
---bs-primary-border: var(--auto-themer-primary-edge);
---bs-primary-focus-ring: var(--auto-themer-primary-edge);
---bs-control-checked-bg: var(--bs-primary-bg);
---bs-link-color: var(--bs-primary-fg);
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
-
-        
-          --bs-secondary-base: color-mix(in oklab, var(--bs-gray-200) 86%, var(--bs-primary-base));
-        
-          --auto-themer-secondary: var(--bs-secondary-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-secondary-strong: light-dark(
-  oklch(from var(--auto-themer-secondary) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-secondary) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-secondary-edge: light-dark(
-  oklch(from var(--auto-themer-secondary) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-secondary) 0.71 min(c, 0.13) h)
-);
---bs-secondary-bg: var(--auto-themer-secondary-strong);
---bs-secondary-bg-subtle: color-mix(in oklab, var(--auto-themer-secondary) 16%, var(--bs-bg-body));
---bs-secondary-bg-muted: color-mix(in oklab, var(--auto-themer-secondary) 24%, var(--bs-bg-body));
---bs-secondary-fg: var(--auto-themer-secondary-strong);
---bs-secondary-fg-emphasis: var(--bs-secondary-fg);
---bs-secondary-contrast: light-dark(white, black);
---bs-secondary-border: var(--auto-themer-secondary-edge);
---bs-secondary-focus-ring: var(--auto-themer-secondary-edge);
-
-        
-          --bs-success-base: color-mix(in oklab, var(--bs-green-500) 86%, var(--bs-primary-base));
-        
-          --auto-themer-success: var(--bs-success-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-success-strong: light-dark(
-  oklch(from var(--auto-themer-success) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-success) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-success-edge: light-dark(
-  oklch(from var(--auto-themer-success) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-success) 0.71 min(c, 0.13) h)
-);
---bs-success-bg: var(--auto-themer-success-strong);
---bs-success-bg-subtle: color-mix(in oklab, var(--auto-themer-success) 16%, var(--bs-bg-body));
---bs-success-bg-muted: color-mix(in oklab, var(--auto-themer-success) 24%, var(--bs-bg-body));
---bs-success-fg: var(--auto-themer-success-strong);
---bs-success-fg-emphasis: var(--bs-success-fg);
---bs-success-contrast: light-dark(white, black);
---bs-success-border: var(--auto-themer-success-edge);
---bs-success-focus-ring: var(--auto-themer-success-edge);
-
-        
-          --bs-warning-base: color-mix(in oklab, var(--bs-yellow-500) 86%, var(--bs-primary-base));
-        
-          --auto-themer-warning: var(--bs-warning-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-warning-strong: light-dark(
-  oklch(from var(--auto-themer-warning) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-warning) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-warning-edge: light-dark(
-  oklch(from var(--auto-themer-warning) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-warning) 0.71 min(c, 0.13) h)
-);
---bs-warning-bg: var(--auto-themer-warning-strong);
---bs-warning-bg-subtle: color-mix(in oklab, var(--auto-themer-warning) 16%, var(--bs-bg-body));
---bs-warning-bg-muted: color-mix(in oklab, var(--auto-themer-warning) 24%, var(--bs-bg-body));
---bs-warning-fg: var(--auto-themer-warning-strong);
---bs-warning-fg-emphasis: var(--bs-warning-fg);
---bs-warning-contrast: light-dark(white, black);
---bs-warning-border: var(--auto-themer-warning-edge);
---bs-warning-focus-ring: var(--auto-themer-warning-edge);
-
-        
-          --bs-danger-base: color-mix(in oklab, var(--bs-red-500) 86%, var(--bs-primary-base));
-        
-          --auto-themer-danger: var(--bs-danger-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-danger-strong: light-dark(
-  oklch(from var(--auto-themer-danger) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-danger) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-danger-edge: light-dark(
-  oklch(from var(--auto-themer-danger) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-danger) 0.71 min(c, 0.13) h)
-);
---bs-danger-bg: var(--auto-themer-danger-strong);
---bs-danger-bg-subtle: color-mix(in oklab, var(--auto-themer-danger) 16%, var(--bs-bg-body));
---bs-danger-bg-muted: color-mix(in oklab, var(--auto-themer-danger) 24%, var(--bs-bg-body));
---bs-danger-fg: var(--auto-themer-danger-strong);
---bs-danger-fg-emphasis: var(--bs-danger-fg);
---bs-danger-contrast: light-dark(white, black);
---bs-danger-border: var(--auto-themer-danger-edge);
---bs-danger-focus-ring: var(--auto-themer-danger-edge);
-
-        
-          --bs-info-base: color-mix(in oklab, var(--bs-cyan-500) 86%, var(--bs-primary-base));
-        
-          --auto-themer-info: var(--bs-info-base);
-          /* Leave room for Bootstrap's own hover and active color adjustments. */
---auto-themer-info-strong: light-dark(
-  oklch(from var(--auto-themer-info) min(l, 0.42) min(c, 0.14) h),
-  oklch(from var(--auto-themer-info) max(l, 0.78) min(c, 0.14) h)
-);
---auto-themer-info-edge: light-dark(
-  oklch(from var(--auto-themer-info) 0.50 min(c, 0.13) h),
-  oklch(from var(--auto-themer-info) 0.71 min(c, 0.13) h)
-);
---bs-info-bg: var(--auto-themer-info-strong);
---bs-info-bg-subtle: color-mix(in oklab, var(--auto-themer-info) 16%, var(--bs-bg-body));
---bs-info-bg-muted: color-mix(in oklab, var(--auto-themer-info) 24%, var(--bs-bg-body));
---bs-info-fg: var(--auto-themer-info-strong);
---bs-info-fg-emphasis: var(--bs-info-fg);
---bs-info-contrast: light-dark(white, black);
---bs-info-border: var(--auto-themer-info-edge);
---bs-info-focus-ring: var(--auto-themer-info-edge);
-}
-    
-    
-main {
-  --bs-control-checked-bg: var(--bs-primary-bg);
+  & :where(.chulapa-series-progress) {
+    --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
+  }--bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -297,17 +127,54 @@ main {
 }
 
       color-scheme: light;
---bs-fg-body: #23263b;
---bs-body-font-family: "Sora", "Roboto", sans-serif;
---bs-heading-font-family: "Sora", "Roboto", sans-serif;
---bs-link-color: #285bdb;
---bs-primary-base: #457aff;
---bs-secondary-base: #000033;
---bs-success-base: #00a648;
---bs-warning-base: #f7df1e;
---bs-danger-base: #b52e31;
---bs-info-base: #6d3fa1;
---bs-link-hover-color: color-mix(in srgb, var(--bs-link-color) 85%, var(--bs-fg-body));
+--bs-body-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+--bs-heading-font-family: 'Crete Round';
+--tophat-light: #F2F2F0;
+--tophat-dark: #072247;
+--bs-primary-base: #083358;
+--bs-secondary-base: #F67280;
+--bs-success-base: #0074E4;
+--bs-danger-base: #ff475d;
+--bs-info-base: #74DBEF;
+--bs-warning-base: #fc4c4c;
+
+/*!
+MIT License
+
+Copyright (c) 2018 Tophat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+--bs-inverse-base: light-dark(var(--tophat-dark), var(--tophat-light));
+/* The inverse surface flips with the mode, so its fallback label does too. */
+--tophat-inverse-label: light-dark(white, black);
+--bs-link-color: var(--bs-primary-fg);
+--bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--chulapa-skin-nav-bg: var(--bs-primary-base);
+--chulapa-skin-nav-fg: var(--bs-primary-contrast);
+--chulapa-skin-nav-brand: var(--bs-primary-contrast);
+--chulapa-skin-nav-active: var(--bs-primary-contrast);
+--chulapa-skin-nav-disabled: color-mix(in srgb, var(--chulapa-skin-nav-active) 20%, var(--chulapa-skin-nav-bg));
+
+--chulapa-skin-nav-hover: color-mix(in srgb, var(--bs-primary-contrast) 75%, var(--chulapa-skin-nav-bg));
+
 
 
 --bs-primary-bg: var(--bs-primary-base);
@@ -317,7 +184,7 @@ main {
 --bs-primary-fg-emphasis: color-mix(in srgb, var(--bs-primary-base) 15%, var(--bs-fg-body));
 --bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-primary-fg-emphasis);
---bs-primary-contrast: black;
+--bs-primary-contrast: white;
 
 --bs-secondary-bg: var(--bs-secondary-base);
 --bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 12%, var(--bs-bg-body));
@@ -326,7 +193,7 @@ main {
 --bs-secondary-fg-emphasis: color-mix(in srgb, var(--bs-secondary-base) 15%, var(--bs-fg-body));
 --bs-secondary-border: var(--bs-secondary-fg);
 --bs-secondary-focus-ring: var(--bs-secondary-fg-emphasis);
---bs-secondary-contrast: white;
+--bs-secondary-contrast: black;
 
 --bs-success-bg: var(--bs-success-base);
 --bs-success-bg-subtle: color-mix(in srgb, var(--bs-success-base) 12%, var(--bs-bg-body));
@@ -337,6 +204,24 @@ main {
 --bs-success-focus-ring: var(--bs-success-fg-emphasis);
 --bs-success-contrast: black;
 
+--bs-danger-bg: var(--bs-danger-base);
+--bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 12%, var(--bs-bg-body));
+--bs-danger-bg-muted: color-mix(in srgb, var(--bs-danger-base) 20%, var(--bs-bg-body));
+--bs-danger-fg: color-mix(in srgb, var(--bs-danger-base) 30%, var(--bs-fg-body));
+--bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
+--bs-danger-border: var(--bs-danger-fg);
+--bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
+--bs-danger-contrast: black;
+
+--bs-info-bg: var(--bs-info-base);
+--bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
+--bs-info-bg-muted: color-mix(in srgb, var(--bs-info-base) 20%, var(--bs-bg-body));
+--bs-info-fg: color-mix(in srgb, var(--bs-info-base) 30%, var(--bs-fg-body));
+--bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-fg-body));
+--bs-info-border: var(--bs-info-fg);
+--bs-info-focus-ring: var(--bs-info-fg-emphasis);
+--bs-info-contrast: black;
+
 --bs-warning-bg: var(--bs-warning-base);
 --bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 12%, var(--bs-bg-body));
 --bs-warning-bg-muted: color-mix(in srgb, var(--bs-warning-base) 20%, var(--bs-bg-body));
@@ -346,23 +231,14 @@ main {
 --bs-warning-focus-ring: var(--bs-warning-fg-emphasis);
 --bs-warning-contrast: black;
 
---bs-danger-bg: var(--bs-danger-base);
---bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 12%, var(--bs-bg-body));
---bs-danger-bg-muted: color-mix(in srgb, var(--bs-danger-base) 20%, var(--bs-bg-body));
---bs-danger-fg: color-mix(in srgb, var(--bs-danger-base) 30%, var(--bs-fg-body));
---bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
---bs-danger-border: var(--bs-danger-fg);
---bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: white;
-
---bs-info-bg: var(--bs-info-base);
---bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
---bs-info-bg-muted: color-mix(in srgb, var(--bs-info-base) 20%, var(--bs-bg-body));
---bs-info-fg: color-mix(in srgb, var(--bs-info-base) 30%, var(--bs-fg-body));
---bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-fg-body));
---bs-info-border: var(--bs-info-fg);
---bs-info-focus-ring: var(--bs-info-fg-emphasis);
---bs-info-contrast: white;
+--bs-inverse-bg: var(--bs-inverse-base);
+--bs-inverse-bg-subtle: color-mix(in srgb, var(--bs-inverse-base) 12%, var(--bs-bg-body));
+--bs-inverse-bg-muted: color-mix(in srgb, var(--bs-inverse-base) 20%, var(--bs-bg-body));
+--bs-inverse-fg: color-mix(in srgb, var(--bs-inverse-base) 30%, var(--bs-fg-body));
+--bs-inverse-fg-emphasis: color-mix(in srgb, var(--bs-inverse-base) 15%, var(--bs-fg-body));
+--bs-inverse-border: var(--bs-inverse-fg);
+--bs-inverse-focus-ring: var(--bs-inverse-fg-emphasis);
+--bs-inverse-contrast: var(--tophat-inverse-label);
 
 
 @supports (color: contrast-color(white)) {
@@ -373,23 +249,16 @@ main {
   
   --bs-success-contrast: contrast-color(var(--bs-success-bg));
   
-  --bs-warning-contrast: contrast-color(var(--bs-warning-bg));
-  
   --bs-danger-contrast: contrast-color(var(--bs-danger-bg));
   
   --bs-info-contrast: contrast-color(var(--bs-info-bg));
   
+  --bs-warning-contrast: contrast-color(var(--bs-warning-bg));
+  
+  --bs-inverse-contrast: contrast-color(var(--bs-inverse-bg));
+  
 }
 
---bs-primary-bg: #3e6ee7;
---bs-success-bg: #00883b;
-
---chulapa-skin-nav-bg: var(--bs-secondary-base);
---chulapa-skin-nav-fg: #808099;
---chulapa-skin-nav-hover: #bfbfcc;
---chulapa-skin-nav-active: #ffffff;
---chulapa-skin-nav-brand: #ffffff;
---chulapa-skin-nav-disabled: #33335c;
 & :where(.chulapa-navbar) {
   --bs-bg-1: var(--chulapa-skin-nav-bg);
   --bs-navbar-color: var(--chulapa-skin-nav-fg);
@@ -415,9 +284,95 @@ main {
 
 
 
-& :where(.table thead) {
-  --bs-table-bg: #000033;
-  --bs-table-color: white;
+
+
+
+
+  
+  
+  
+  
+  
+& :where(.theme-warning .btn-solid, .theme-warning.btn-solid) {
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-disabled-color: #ffffff;
+}
+  
+
+  
+  
+  
+  
+  
+& :where(.theme-danger .btn-solid, .theme-danger.btn-solid) {
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-disabled-color: #ffffff;
+}
+  
+
+
+
+
+
+
+  
+  
+  
+  
+  
+& :where(.theme-secondary .btn-outline, .theme-secondary.btn-outline) {
+  --bs-btn-color: #b85660;
+  --bs-btn-border-color: #b85660;
+}
+  
+
+  
+  
+  
+  
+  
+& :where(.theme-info .btn-outline, .theme-info.btn-outline) {
+  --bs-btn-color: #407883;
+  --bs-btn-border-color: #407883;
+}
+  
+
+  
+  
+  
+  
+  
+& :where(.theme-warning .btn-outline, .theme-warning.btn-outline) {
+  --bs-btn-color: #ca3d3d;
+  --bs-btn-border-color: #ca3d3d;
+}
+  
+
+  
+  
+  
+  
+  
+& :where(.theme-danger .btn-outline, .theme-danger.btn-outline) {
+  --bs-btn-color: #cc394a;
+  --bs-btn-border-color: #cc394a;
+}
+  
+
+
+
+
+
+& :where(.card.bg-primary) {
+  --bs-card-color: #ffffff;
+}
+
+& :where(a:not([class])) {
+  text-decoration-thickness: 2px;
 }
 }
     
