@@ -1811,6 +1811,7 @@ body {
 :is(.callout-note, .callout-tip, .callout-important, .callout-warning, .callout-caution) {
   --bs-link-color: var(--chulapa-callout-title-color);
   --bs-link-hover-color: color-mix(in oklch, var(--chulapa-callout-title-color), var(--bs-fg-body) 40%);
+  display: block;
   position: relative;
   padding: var(--bs-spacer-5);
   padding-inline-start: var(--bs-spacer-8);
@@ -2122,5 +2123,17 @@ article .table > thead {
 
 article .table > thead > tr > th {
   border-block-end: 2px solid var(--bs-primary-bg);
+}
+#chulapa-comments iframe.giscus-frame {
+  color-scheme: inherit;
+}
+
+/* Disqus reads these colors before creating its iframe. */
+#disqus_thread[data-disqus-colors] {
+  background-color: var(--chulapa-disqus-background);
+}
+
+#disqus_thread[data-disqus-colors] a {
+  color: var(--chulapa-disqus-link);
 }
 

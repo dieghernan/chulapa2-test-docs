@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-03 -->
+    <!-- Page build 2026-12-04 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -320,14 +320,11 @@ Plaza de España, Madrid.
 <p><a href="./29-add-gallery">Set up the <code class="language-plaintext highlighter-rouge">gallery</code> image group</a>. This example shows its first three images.</p><h2 id="slideshow" aria-label="Slideshow">Slideshow<a href="#slideshow" class="chulapa-heading-anchor" title="Permalink to Slideshow"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Slideshow</span></a></h2>
 
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="0">
-  <div class="carousel-inner">
-    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
+  <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
       <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3">
       <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3">
       <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
     </div>
   </div>
@@ -366,7 +363,12 @@ Plaza de España, Madrid.
 
 <p><a href="./33-add-diagram">Add a Mermaid diagram</a>.</p><h2 id="video" aria-label="Video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
 
-<iframe class="d-block w-100 ratio-16x9 rounded-5 border-0 my-5" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+<div class="my-5" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
+  <meta itemprop="name" content="Menorca - Isla Bonita" />
+  <link itemprop="thumbnailUrl" href="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg" />
+  <meta itemprop="uploadDate" content="2019-07-27T21:44:00+02:00" />
+  <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+</div>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -437,5 +439,6 @@ Plaza de España, Madrid.
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_mermaid.js"></script>
   </body>
 </html>
