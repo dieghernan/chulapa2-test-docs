@@ -41,7 +41,10 @@
   {%- assign show_color_mode_selector = true -%}
 {%- endif -%}
 
+{%- assign main_skin_fonts = main_skin_fonts | strip -%}
+{% if main_skin_fonts != empty -%}
 @import url('{{ main_skin_fonts }}');
+{%- endif %}
 
 /* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
 {%- assign stages = 'generated,skin,base,explicit' | split: ',' -%}
