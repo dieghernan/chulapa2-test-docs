@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-appearance" }
+            ],
             "inLanguage": "en-US",
             "name": "Adapt a Sass skin",
             "description": "Use this guide when you already work with Sass/SCSS and have an existing Jekyll site. Work in a branch or save a backup. For a built-in design, use Choose a skin; for one value, use Change a color.",
@@ -214,7 +217,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -223,9 +226,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -234,11 +237,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -268,7 +271,9 @@
             <div class="e-content">
               <p>Use this guide when you already work with Sass/SCSS and have an existing Jekyll
 site. Work in a branch or save a backup. For a built-in design, use
-<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p><h2 id="preview-the-assignments" aria-label="Preview the assignments">Preview the assignments<a href="#preview-the-assignments" class="chulapa-heading-anchor" title="Permalink to Preview the assignments"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the assignments</span></a></h2>
+<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p>
+
+<h2 id="preview-the-assignments" aria-label="Preview the assignments">Preview the assignments<a href="#preview-the-assignments" class="chulapa-heading-anchor" title="Permalink to Preview the assignments"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the assignments</span></a></h2>
 
 <p>Use the optional Codeply sandbox to preview assignments before applying them
 to your site. It requires working with Sass/SCSS; you can also apply the example
@@ -279,7 +284,9 @@ directly and use your existing local Jekyll preview.</p>
 </div>
 
 <p>The sandbox example includes <strong>INDEX</strong> and <strong>CLASSICNAVBARDEMO</strong> sections in
-the <strong>HTML</strong> panel for comparing navbar styles.</p><h3 id="step-by-step-example" aria-label="Step-by-step example">Step-by-step example<a href="#step-by-step-example" class="chulapa-heading-anchor" title="Permalink to Step-by-step example"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Step-by-step example</span></a></h3>
+the <strong>HTML</strong> panel for comparing navbar styles.</p>
+
+<h3 id="step-by-step-example" aria-label="Step-by-step example">Step-by-step example<a href="#step-by-step-example" class="chulapa-heading-anchor" title="Permalink to Step-by-step example"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Step-by-step example</span></a></h3>
 
 <p>For example, the <a href="https://themesguide.github.io/top-hat/dist/sunset/">Sunset theme</a>
 by TopHat uses the following font import and palette assignments in <code class="language-plaintext highlighter-rouge">theme.scss</code>:</p>
@@ -301,14 +308,18 @@ by TopHat uses the following font import and palette assignments in <code class=
 
 <span class="c1">// Add custom Sass rules here.</span>
 
-</code></pre></div></div><h4 id="1-in-the-sandbox" aria-label="1. In the sandbox">1. In the sandbox<a href="#1-in-the-sandbox" class="chulapa-heading-anchor" title="Permalink to 1. In the sandbox"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. In the sandbox</span></a></h4>
+</code></pre></div></div>
+
+<h4 id="1-in-the-sandbox" aria-label="1. In the sandbox">1. In the sandbox<a href="#1-in-the-sandbox" class="chulapa-heading-anchor" title="Permalink to 1. In the sandbox"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. In the sandbox</span></a></h4>
 
 <ol>
   <li>Open the sandbox and paste the font import and variable assignments above
 its existing imports in the <strong>CSS</strong> panel.</li>
   <li>Run the sandbox to preview Markdown and Bootstrap components.</li>
   <li>Modify until you are happy with your configuration.</li>
-</ol><h4 id="step-2" aria-label="2. On your _config.yml">2. On your<code> _config.yml</code><a href="#step-2" class="chulapa-heading-anchor" title="Permalink to 2. On your _config.yml"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. On your _config.yml</span></a></h4>
+</ol>
+
+<h4 id="step-2" aria-label="2. On your _config.yml">2. On your<code> _config.yml</code><a href="#step-2" class="chulapa-heading-anchor" title="Permalink to 2. On your _config.yml"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. On your _config.yml</span></a></h4>
 
 <p>Translate that code as follows:</p>
 
@@ -333,7 +344,9 @@ skin. The example above reproduces its palette and heading font through
 <code class="language-plaintext highlighter-rouge">vars</code>; it does not copy all of the skin’s CSS rules. Remove <code class="language-plaintext highlighter-rouge">$</code> and <code class="language-plaintext highlighter-rouge">;</code> when
 translating assignments, quote hex colors and leave a space after <code class="language-plaintext highlighter-rouge">:</code>.</p>
 
-<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p><h3 id="using-autothemer-on-codeply" aria-label="Using autothemer on Codeply">Using autothemer on Codeply<a href="#using-autothemer-on-codeply" class="chulapa-heading-anchor" title="Permalink to Using autothemer on Codeply"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Using autothemer on Codeply</span></a></h3>
+<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p>
+
+<h3 id="using-autothemer-on-codeply" aria-label="Using autothemer on Codeply">Using autothemer on Codeply<a href="#using-autothemer-on-codeply" class="chulapa-heading-anchor" title="Permalink to Using autothemer on Codeply"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Using autothemer on Codeply</span></a></h3>
 
 <p>Autothemer is already installed in the <strong>ply</strong>. To activate it,
 uncomment the lines between <code class="language-plaintext highlighter-rouge">/* Start autothemer */</code> and <code class="language-plaintext highlighter-rouge">/* End autothemer */</code>
@@ -341,7 +354,9 @@ in the <strong>CSS</strong> panel.</p>
 
 <p><strong>Keep the theme’s Bootstrap import and grid enabled.</strong> Do not add another
 <code class="language-plaintext highlighter-rouge">@import "bootstrap";</code> to your skin. Setting <code class="language-plaintext highlighter-rouge">$enable-grid-classes: false</code>
-removes grid classes used by the theme and breaks its layouts.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+removes grid classes used by the theme and breaks its layouts.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check the translated colors and heading font on your home page and an article,
@@ -399,8 +414,7 @@ are compiled into CSS during the build. If changes are missing, use
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming">Theming <span class="chulapa">Chulapa</span></a></p>
                     <p class="card-text small mb-0">Appearance settings reference</p>
@@ -408,8 +422,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/variable-dictionary">Variables dictionary</a></p>
                     <p class="card-text small mb-0">Selected variable names, value types and constraints</p>
@@ -417,8 +430,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/syntax-highlighting">Syntax highlighting reference</a></p>
                     <p class="card-text small mb-0">Available styles and rendered code specimens</p>
@@ -426,8 +438,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
                     <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
@@ -435,8 +446,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/26-appearance-precedence">How skins and overrides interact</a></p>
                     <p class="card-text small mb-0">Understand which appearance settings take effect</p>
@@ -444,8 +454,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/25-code-highlighting">Change code highlighting</a></p>
                     <p class="card-text small mb-0">Apply a highlighting stylesheet to code blocks</p>

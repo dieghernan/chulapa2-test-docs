@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/12-fusejs-search" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -255,7 +255,9 @@
 or extra Jekyll plugin. We recommend MiniSearch or Fuse.js. MiniSearch is
 available in the development version; v2.3.0 offers Fuse.js. The
 personal-blog template already uses Fuse.js. Reuse its search page if you
-switch providers.</p><h2 id="configure-the-search-page" aria-label="Configure the search page">Configure the search page<a href="#configure-the-search-page" class="chulapa-heading-anchor" title="Permalink to Configure the search page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure the search page</span></a></h2>
+switch providers.</p>
+
+<h2 id="configure-the-search-page" aria-label="Configure the search page">Configure the search page<a href="#configure-the-search-page" class="chulapa-heading-anchor" title="Permalink to Configure the search page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure the search page</span></a></h2>
 
 <ol>
   <li>
@@ -300,7 +302,9 @@ development version, the classic navbar and desktop <code class="language-plaint
 Search link whenever a provider is configured. In v2.3.0, those navbar modes
 also require <code class="language-plaintext highlighter-rouge">navbar.nav</code> or an enabled theme selector. Use the search page’s
 direct address when the link is absent.
-The <code class="language-plaintext highlighter-rouge">search</code> layout supplies its own interface; extra page-body text is not displayed.</p><h2 id="check-a-result" aria-label="Check a result">Check a result<a href="#check-a-result" class="chulapa-heading-anchor" title="Permalink to Check a result"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a result</span></a></h2>
+The <code class="language-plaintext highlighter-rouge">search</code> layout supplies its own interface; extra page-body text is not displayed.</p>
+
+<h2 id="check-a-result" aria-label="Check a result">Check a result<a href="#check-a-result" class="chulapa-heading-anchor" title="Permalink to Check a result"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a result</span></a></h2>
 
 <p>Search for a distinctive word from a published article’s title. Follow the result
 and check that it opens the correct article, including on a repository-based site.
@@ -315,7 +319,9 @@ changes enter the search index during the next site build; republish after edits
 Try the demos for <a href="../demo/search_minisearch">MiniSearch</a>, <a href="../demo/search_fusejs">Fuse.js</a>,
 <a href="../demo/search_lunr">Lunr.js</a> or <a href="../demo/search_simple">Simple-Jekyll-Search</a>.
 For hosted providers, see <a href="./36-google-search">Google Custom Search</a> or
-<a href="./37-algolia-search">Algolia</a>.</p><h2 id="how-results-match" aria-label="How results match">How results match<a href="#how-results-match" class="chulapa-heading-anchor" title="Permalink to How results match"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to How results match</span></a></h2>
+<a href="./37-algolia-search">Algolia</a>.</p>
+
+<h2 id="how-results-match" aria-label="How results match">How results match<a href="#how-results-match" class="chulapa-heading-anchor" title="Permalink to How results match"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to How results match</span></a></h2>
 
 <p>In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
 <code class="language-plaintext highlighter-rouge">/assets/search.json</code>, and the same results page:</p>
@@ -342,7 +348,9 @@ with <code class="language-plaintext highlighter-rouge">include_on_search: false
 search box, so search needs a network connection. Browsers check the
 library’s integrity, and a later search tries again if the library failed
 to load. Search works in current browsers, including Safari 16.4 or later.</li>
-</ul><h2 id="copied-search-pages" aria-label="Copied search pages">Copied search pages<a href="#copied-search-pages" class="chulapa-heading-anchor" title="Permalink to Copied search pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Copied search pages</span></a></h2>
+</ul>
+
+<h2 id="copied-search-pages" aria-label="Copied search pages">Copied search pages<a href="#copied-search-pages" class="chulapa-heading-anchor" title="Permalink to Copied search pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Copied search pages</span></a></h2>
 
 <p>If you copied a search layout or page into your site, compare it with the
 current demo source, for example
@@ -412,8 +420,7 @@ module loading.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/65-search-visibility">Keep an auxiliary page out of search results</a></p>
                     <p class="card-text small mb-0">Configure external indexing, sitemap entries and local search separately</p>
@@ -421,8 +428,7 @@ module loading.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/35-simplesearch-search">Enable Simple-Jekyll-Search search</a></p>
                     <p class="card-text small mb-0">Configure local search on an existing site</p>
@@ -430,8 +436,7 @@ module loading.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/34-lunr-search">Enable Lunr.js search</a></p>
                     <p class="card-text small mb-0">Configure local search on an existing site</p>
@@ -439,8 +444,7 @@ module loading.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/37-algolia-search">Connect Algolia search and upload its index</a></p>
                     <p class="card-text small mb-0">Configure browser search and a separate indexing step</p>
@@ -448,8 +452,7 @@ module loading.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/36-google-search">Enable Google Custom Search</a></p>
                     <p class="card-text small mb-0">Connect an existing Google search engine to your site</p>

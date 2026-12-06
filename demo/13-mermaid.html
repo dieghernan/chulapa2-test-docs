@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-component-demos" }
+            ],
             "inLanguage": "en-US",
             "name": "Mermaid diagrams",
             "description": "See how Mermaid renders flowcharts and sequence diagrams from Markdown.",
@@ -201,7 +204,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -210,9 +213,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -220,7 +223,7 @@
     <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
-<data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
+      <data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
       <header class="chulapa-header text-start">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -279,12 +282,11 @@
               <!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5">
   <div class="chulapa-series">
-    
     <p class="fw-bold mb-0">Component demos</p>
     <p class="mb-0">Part 2 of 2</p>
     <div class="chulapa-series-controls">
       <progress class="chulapa-series-progress" value="2" max="2" aria-label="Component demos progress, Part 2 of 2">2 of 2</progress>
-      <nav class="chulapa-series-nav" aria-label="Component demos previous and next">
+      <nav class="chulapa-series-nav d-grid grid-cols-2 gap-1" aria-label="Component demos previous and next">
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/demo/15-kitchen-sink" title="Kitchen Sink"><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous<span class="visually-hidden">: Kitchen Sink</span></a>
         <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled="">Next<i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </nav>
@@ -306,7 +308,9 @@
 Follow <a href="../docs/33-add-diagram">Add a Mermaid diagram</a> to enable diagrams on your
 page. See the <a href="../docs/04-layouts#mermaid-diagrams">Mermaid reference</a> for browser
 requirements, security restrictions and fallback behavior. The diagrams below
-show a publishing workflow and how rendering works in the browser.</p><h2 id="publishing-the-documentation" aria-label="Publishing the documentation">Publishing the documentation<a href="#publishing-the-documentation" class="chulapa-heading-anchor" title="Permalink to Publishing the documentation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publishing the documentation</span></a></h2>
+show a publishing workflow and how rendering works in the browser.</p>
+
+<h2 id="publishing-the-documentation" aria-label="Publishing the documentation">Publishing the documentation<a href="#publishing-the-documentation" class="chulapa-heading-anchor" title="Permalink to Publishing the documentation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publishing the documentation</span></a></h2>
 
 <p>A push to <code class="language-plaintext highlighter-rouge">main</code> starts this repository’s GitHub Pages workflow. It installs
 Ruby dependencies from <code class="language-plaintext highlighter-rouge">docs/Gemfile</code>, builds the documentation with Jekyll,
@@ -327,7 +331,9 @@ on its schedule or be started manually.</p>
   end
   Artifact --&gt; Deploy[Deploy job: publish to GitHub Pages]
   Deploy --&gt; Site[Chulapa documentation website]
-</code></pre><h2 id="rendering-mermaid-in-a-chulapa-page" aria-label="Rendering Mermaid in a Chulapa page">Rendering Mermaid in a <span class="chulapa">Chulapa</span> page<a href="#rendering-mermaid-in-a-chulapa-page" class="chulapa-heading-anchor" title="Permalink to Rendering Mermaid in a Chulapa page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rendering Mermaid in a Chulapa page</span></a></h2>
+</code></pre>
+
+<h2 id="rendering-mermaid-in-a-chulapa-page" aria-label="Rendering Mermaid in a Chulapa page">Rendering Mermaid in a <span class="chulapa">Chulapa</span> page<a href="#rendering-mermaid-in-a-chulapa-page" class="chulapa-heading-anchor" title="Permalink to Rendering Mermaid in a Chulapa page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rendering Mermaid in a Chulapa page</span></a></h2>
 
 <p>The browser loads Mermaid from jsDelivr and replaces valid diagram blocks with
 diagrams. If loading or rendering fails, the source stays visible.</p>

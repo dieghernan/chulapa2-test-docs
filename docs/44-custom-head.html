@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/44-custom-head" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -254,7 +254,9 @@
               <p>Use this guide for an existing site using the theme’s layouts. Have the HTML
 snippet you want in <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code> ready. For Google Analytics or GoatCounter, use
 the <a href="./18-goatcounter">analytics guides</a> and <a href="./19-google-analytics">GA4 guide</a>
-instead of installing the same script twice. Check their version requirements.</p><h2 id="edit-the-head-hook" aria-label="Edit the head hook">Edit the head hook<a href="#edit-the-head-hook" class="chulapa-heading-anchor" title="Permalink to Edit the head hook"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the head hook</span></a></h2>
+instead of installing the same script twice. Check their version requirements.</p>
+
+<h2 id="edit-the-head-hook" aria-label="Edit the head hook">Edit the head hook<a href="#edit-the-head-hook" class="chulapa-heading-anchor" title="Permalink to Edit the head hook"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the head hook</span></a></h2>
 
 <p>In your repository, create or edit <code class="language-plaintext highlighter-rouge">_includes/custom/custom_head.html</code>. Keep
 existing snippets in the file. Append the HTML required by your provider; no
@@ -271,7 +273,9 @@ provider. The hook inserts HTML after the theme’s stylesheets, near the end of
 
 <p>If the provider specifically requires insertion before CSS or at the end of
 <code class="language-plaintext highlighter-rouge">&lt;body&gt;</code>, choose the corresponding file in <a href="./45-custom-hooks">the hook reference</a>
-and follow that provider’s dependency/loading instructions instead.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+and follow that provider’s dependency/loading instructions instead.</p>
+
+<h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit on the publishing branch and wait for <strong>Actions</strong> to finish successfully.
 Open an article on the website and inspect its HTML source: the sample <code class="language-plaintext highlighter-rouge">meta</code>
@@ -332,8 +336,7 @@ retained, rather than as raw CSS text in this HTML include. See
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/45-custom-hooks">Custom hooks reference</a></p>
                     <p class="card-text small mb-0">File paths, insertion points and override constraints</p>

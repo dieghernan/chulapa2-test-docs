@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/11-edit-footer",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/11-edit-footer",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-navigation" }
+            ],
             "inLanguage": "en-US",
             "name": "Edit footer links",
             "description": "Change footer labels and destinations, then verify the links on your published site.",
@@ -209,7 +212,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -218,9 +221,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -229,11 +232,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/11-edit-footer" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -262,7 +265,9 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide for an existing site with a contact address, social profile or feed
-you want visitors to open from the footer.</p><h2 id="edit-the-links" aria-label="Edit the links">Edit the links<a href="#edit-the-links" class="chulapa-heading-anchor" title="Permalink to Edit the links"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the links</span></a></h2>
+you want visitors to open from the footer.</p>
+
+<h2 id="edit-the-links" aria-label="Edit the links">Edit the links<a href="#edit-the-links" class="chulapa-heading-anchor" title="Permalink to Edit the links"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Edit the links</span></a></h2>
 
 <ol>
   <li>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
@@ -293,7 +298,9 @@ when the website lives under a repository path; the theme adds the site’s <cod
 
 <p>The example shows only the links. Merge your changes into the existing list and
 preserve the other settings. To use a different feed, keep its actual published
-path; see <a href="./57-jekyll-feed">feed compatibility</a>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+path; see <a href="./57-jekyll-feed">feed compatibility</a>.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Save with <strong>Commit changes</strong> on your publishing branch and wait for <strong>Actions</strong>
 to finish. Open the published website and scroll to the footer.
@@ -348,8 +355,7 @@ For the full option list and copyright behavior, use the <a href="./02-config#fo
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/63-tag-category-clouds">Add tag and category indexes for your posts</a></p>
                     <p class="card-text small mb-0">Connect article badges to grouped lists</p>
@@ -357,8 +363,7 @@ For the full option list and copyright behavior, use the <a href="./02-config#fo
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/14-site-details">Change your site’s name and author</a></p>
                     <p class="card-text small mb-0">Update the identity of an already published site</p>
@@ -366,8 +371,7 @@ For the full option list and copyright behavior, use the <a href="./02-config#fo
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/10-edit-menu">Add or change a menu link</a></p>
                     <p class="card-text small mb-0">Make an existing page reachable from your navbar</p>
@@ -375,8 +379,7 @@ For the full option list and copyright behavior, use the <a href="./02-config#fo
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/02-config">Global settings</a></p>
                     <p class="card-text small mb-0">Site-wide options, defaults and integration settings</p>

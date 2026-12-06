@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/35-simplesearch-search" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -252,10 +252,14 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use <code class="language-plaintext highlighter-rouge">search.provider: simplesearch</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> to enable
-Simple-Jekyll-Search. See the <a href="../demo/search_simple">live demo</a>.</p><h2 id="configure-the-provider-and-page" aria-label="Configure the provider and page">Configure the provider and page<a href="#configure-the-provider-and-page" class="chulapa-heading-anchor" title="Permalink to Configure the provider and page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure the provider and page</span></a></h2>
+Simple-Jekyll-Search. See the <a href="../demo/search_simple">live demo</a>.</p>
+
+<h2 id="configure-the-provider-and-page" aria-label="Configure the provider and page">Configure the provider and page<a href="#configure-the-provider-and-page" class="chulapa-heading-anchor" title="Permalink to Configure the provider and page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure the provider and page</span></a></h2>
 
 <p>Follow <a href="./12-fusejs-search#configure-the-search-page">Enable local search</a>.
-Use <code class="language-plaintext highlighter-rouge">provider: simplesearch</code> in that example and keep your existing search URL.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+Use <code class="language-plaintext highlighter-rouge">provider: simplesearch</code> in that example and keep your existing search URL.</p>
+
+<h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Follow <a href="./12-fusejs-search#check-a-result">Check a result</a> to test the
 published index. See the <a href="./02-config#search-engines">search reference</a>
@@ -306,8 +310,7 @@ for word limits and attribution.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/65-search-visibility">Keep an auxiliary page out of search results</a></p>
                     <p class="card-text small mb-0">Configure external indexing, sitemap entries and local search separately</p>
@@ -315,8 +318,7 @@ for word limits and attribution.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/34-lunr-search">Enable Lunr.js search</a></p>
                     <p class="card-text small mb-0">Configure local search on an existing site</p>
@@ -324,8 +326,7 @@ for word limits and attribution.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/12-fusejs-search">Enable local search</a></p>
                     <p class="card-text small mb-0">Add a search page to an existing site</p>
@@ -333,8 +334,7 @@ for word limits and attribution.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/37-algolia-search">Connect Algolia search and upload its index</a></p>
                     <p class="card-text small mb-0">Configure browser search and a separate indexing step</p>
@@ -342,8 +342,7 @@ for word limits and attribution.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/36-google-search">Enable Google Custom Search</a></p>
                     <p class="card-text small mb-0">Connect an existing Google search engine to your site</p>

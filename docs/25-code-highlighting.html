@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/25-code-highlighting",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/25-code-highlighting",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-appearance" }
+            ],
             "inLanguage": "en-US",
             "name": "Change code highlighting",
             "description": "Use this guide for an already published site. In your repository’s Code tab, open _config.yml and click the pencil. Edit existing entries and preserve unrelated settings; do not add a second chulapa-skin section.",
@@ -214,7 +217,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -223,9 +226,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -234,11 +237,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/25-code-highlighting" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -268,7 +271,9 @@
             <div class="e-content">
               <p>Use this guide for an already published site. In your repository’s <strong>Code</strong> tab,
 open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil. Edit existing entries and preserve
-unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p><h2 id="select-the-style" aria-label="Select the style">Select the style<a href="#select-the-style" class="chulapa-heading-anchor" title="Permalink to Select the style"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select the style</span></a></h2>
+unrelated settings; do not add a second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section.</p>
+
+<h2 id="select-the-style" aria-label="Select the style">Select the style<a href="#select-the-style" class="chulapa-heading-anchor" title="Permalink to Select the style"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select the style</span></a></h2>
 
 <p>Choose a style from the <a href="./syntax-highlighting">highlighting previews</a>. Change
 <code class="language-plaintext highlighter-rouge">highlight</code> under your existing <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section:</p>
@@ -278,7 +283,9 @@ unrelated settings; do not add a second <code class="language-plaintext highligh
 </code></pre></div></div>
 
 <p>Keep your skin and other settings. <code class="language-plaintext highlighter-rouge">default</code> is the default highlighting style.
-The preview selector changes only the demo, not your site’s configuration.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+The preview selector changes only the demo, not your site’s configuration.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Open a page containing a fenced code block with a language name, such as
@@ -336,8 +343,7 @@ are compiled into CSS during the build. If changes are missing, use
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/syntax-highlighting">Syntax highlighting reference</a></p>
                     <p class="card-text small mb-0">Available styles and rendered code specimens</p>
@@ -345,8 +351,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin">Adapt a Sass skin</a></p>
                     <p class="card-text small mb-0">Preview existing Sass assignments and apply them to your site</p>
@@ -354,8 +359,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming">Theming <span class="chulapa">Chulapa</span></a></p>
                     <p class="card-text small mb-0">Appearance settings reference</p>
@@ -363,8 +367,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/variable-dictionary">Variables dictionary</a></p>
                     <p class="card-text small mb-0">Selected variable names, value types and constraints</p>
@@ -372,8 +375,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
                     <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
@@ -381,8 +383,7 @@ are compiled into CSS during the build. If changes are missing, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/27-autothemer">Enable Autothemer</a></p>
                     <p class="card-text small mb-0">Generate colors that your skin has not already assigned</p>

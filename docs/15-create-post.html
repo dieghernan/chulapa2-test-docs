@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-site-content" }
+            ],
             "inLanguage": "en-US",
             "name": "Create and publish a post",
             "description": "Create a dated Markdown post, publish it and check that readers can find it.",
@@ -217,7 +220,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -226,9 +229,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -237,11 +240,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -270,7 +273,9 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide when your site is already published. For a first website, follow
-<a href="./00-start">the browser tutorial</a> instead.</p><h2 id="create-the-file" aria-label="Create the file">Create the file<a href="#create-the-file" class="chulapa-heading-anchor" title="Permalink to Create the file"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create the file</span></a></h2>
+<a href="./00-start">the browser tutorial</a> instead.</p>
+
+<h2 id="create-the-file" aria-label="Create the file">Create the file<a href="#create-the-file" class="chulapa-heading-anchor" title="Permalink to Create the file"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Create the file</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, choose <strong>Add file &gt; Create new file</strong>.
 Name it <code class="language-plaintext highlighter-rouge">_posts/YYYY-MM-DD-my-first-post.md</code>, replacing <code class="language-plaintext highlighter-rouge">YYYY-MM-DD</code> with today’s
@@ -300,7 +305,9 @@ the layout already displays the main title.</p>
 
 <p>To edit a sample post instead, open its existing file and click the pencil.
 Preserve settings you are not changing. The <a href="./markdown-cheatsheet">Markdown cheatsheet</a>
-covers lists, tables and code; <a href="./17-add-image">Add an image</a> covers photographs.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+covers lists, tables and code; <a href="./17-add-image">Add an image</a> covers photographs.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 In the <span class="chulapa">Chulapa</span> 101 blog or personal-blog starter,
@@ -362,8 +369,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>
@@ -371,8 +377,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/markdown-cheatsheet">Markdown cheatsheet</a></p>
                     <p class="card-text small mb-0">Syntax specimens and rendered output</p>
@@ -380,8 +385,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></p>
                     <p class="card-text small mb-0">Translate month and weekday names in your content</p>
@@ -389,8 +393,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc">Add a table of contents inside an article</a></p>
                     <p class="card-text small mb-0">Insert heading links into the Markdown content</p>
@@ -398,8 +401,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></p>
                     <p class="card-text small mb-0">Link a source note from a sentence in your text</p>
@@ -407,8 +409,7 @@ For optional page settings, use <a href="./04-layouts">the layout reference</a>.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/49-add-alert">Add an information or warning box</a></p>
                     <p class="card-text small mb-0">Highlight a short message in an existing article</p>

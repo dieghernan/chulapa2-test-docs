@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/59-photo-page-tutorial",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/59-photo-page-tutorial",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-first-site" }
+            ],
             "inLanguage": "en-US",
             "name": "Publish an illustrated page and add it to the menu",
             "description": "Create a photo page with the starter’s image, add its menu link and check the published result.",
@@ -208,7 +211,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -217,9 +220,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -228,11 +231,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/59-photo-page-tutorial" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -268,7 +271,9 @@ and text so you can check each result; personalize them after finishing.</p>
 You need its repository open on GitHub and the existing
 <code class="language-plaintext highlighter-rouge">assets/img/madrid-at-night.jpg</code> photograph from the
 <span class="chulapa">Chulapa</span> 101 template. No local software is needed.
-If that file is missing, restore the starter photograph before starting.</p><h2 id="1-create-the-photo-page" aria-label="1. Create the photo page">1. Create the photo page<a href="#1-create-the-photo-page" class="chulapa-heading-anchor" title="Permalink to 1. Create the photo page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Create the photo page</span></a></h2>
+If that file is missing, restore the starter photograph before starting.</p>
+
+<h2 id="1-create-the-photo-page" aria-label="1. Create the photo page">1. Create the photo page<a href="#1-create-the-photo-page" class="chulapa-heading-anchor" title="Permalink to 1. Create the photo page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Create the photo page</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, choose <strong>Add file &gt; Create new file</strong>.
 Name the file <code class="language-plaintext highlighter-rouge">_pages/photo-walk.md</code> and paste this complete example:</p>
@@ -296,7 +301,9 @@ tutorial. Do not overwrite an existing file or page at <code class="language-pla
 exercise assumes that address is unused.</p>
 
 <p><strong>Check:</strong> <code class="language-plaintext highlighter-rouge">_pages/photo-walk.md</code> appears in your repository with the title,
-heading, photograph expression and sentence above.</p><h2 id="2-add-the-menu-link" aria-label="2. Add the menu link">2. Add the menu link<a href="#2-add-the-menu-link" class="chulapa-heading-anchor" title="Permalink to 2. Add the menu link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Add the menu link</span></a></h2>
+heading, photograph expression and sentence above.</p>
+
+<h2 id="2-add-the-menu-link" aria-label="2. Add the menu link">2. Add the menu link<a href="#2-add-the-menu-link" class="chulapa-heading-anchor" title="Permalink to 2. Add the menu link"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Add the menu link</span></a></h2>
 
 <p>Open <code class="language-plaintext highlighter-rouge">_config.yml</code> in <strong>Code</strong> and click the pencil button. Find the existing
 <code class="language-plaintext highlighter-rouge">navbar</code> section, its <code class="language-plaintext highlighter-rouge">nav</code> list, and the <strong>Categories</strong> entry. Immediately
@@ -313,7 +320,9 @@ repository name. Click <strong>Commit changes</strong> on the same branch.</p>
 
 <p><strong>Check:</strong> the existing menu entries remain, followed by Photo walk with
 <code class="language-plaintext highlighter-rouge">url: /photo-walk/</code>. The menu label and page title can differ; here we use
-Photo walk for the menu and My photo walk for the page.</p><h2 id="3-open-your-published-page" aria-label="3. Open your published page">3. Open your published page<a href="#3-open-your-published-page" class="chulapa-heading-anchor" title="Permalink to 3. Open your published page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Open your published page</span></a></h2>
+Photo walk for the menu and My photo walk for the page.</p>
+
+<h2 id="3-open-your-published-page" aria-label="3. Open your published page">3. Open your published page<a href="#3-open-your-published-page" class="chulapa-heading-anchor" title="Permalink to 3. Open your published page"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Open your published page</span></a></h2>
 
 <p>In <strong>Actions</strong>, wait for the publishing run for your latest saved change to
 finish successfully. Open the website address from <strong>Settings &gt; Pages</strong>.
@@ -329,7 +338,9 @@ You can now replace its text and photograph while keeping its public address.</p
 <p>If the result is missing, use <a href="./42-unpublished-changes">the publishing checks</a>
 and return to the checks above. If the image is missing, compare its exact
 filename and expression with step 1. Creating the file and adding a menu link
-are separate edits; check that both were saved.</p><h2 id="after-this-exercise" aria-label="After this exercise">After this exercise<a href="#after-this-exercise" class="chulapa-heading-anchor" title="Permalink to After this exercise"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to After this exercise</span></a></h2>
+are separate edits; check that both were saved.</p>
+
+<h2 id="after-this-exercise" aria-label="After this exercise">After this exercise<a href="#after-this-exercise" class="chulapa-heading-anchor" title="Permalink to After this exercise"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to After this exercise</span></a></h2>
 
 <p>For your own variations, use <a href="./16-create-page">Create a page</a>,
 <a href="./17-add-image">Add an image</a> and <a href="./10-edit-menu">Edit a menu link</a>.

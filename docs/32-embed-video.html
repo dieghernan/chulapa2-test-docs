@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/32-embed-video",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/32-embed-video",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-media" }
+            ],
             "inLanguage": "en-US",
             "name": "Embed a video",
             "description": "Use this guide for an existing Markdown post or page that uses a theme layout. Have the YouTube video’s address and title ready.",
@@ -212,7 +215,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -221,9 +224,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -232,11 +235,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/32-embed-video" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -270,7 +273,9 @@ Have the YouTube video’s address and title ready.</p>
 <p class="callout-note"><strong>Version:</strong> accessible player and play-button names derived from <code class="language-plaintext highlighter-rouge">name</code> and
 the YouTube link shown when JavaScript is disabled require v2.2.0 or later.
 In v2.1.0, <code class="language-plaintext highlighter-rouge">name</code> supplies video metadata but not those accessible names, and
-the no-JavaScript link is absent. The basic embed works in both versions.</p><h2 id="add-the-player" aria-label="Add the player">Add the player<a href="#add-the-player" class="chulapa-heading-anchor" title="Permalink to Add the player"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the player</span></a></h2>
+the no-JavaScript link is absent. The basic embed works in both versions.</p>
+
+<h2 id="add-the-player" aria-label="Add the player">Add the player<a href="#add-the-player" class="chulapa-heading-anchor" title="Permalink to Add the player"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add the player</span></a></h2>
 
 <p>In the body of your post or page, insert the following line. Replace the <code class="language-plaintext highlighter-rouge">id</code>
 with the video identifier and <code class="language-plaintext highlighter-rouge">name</code> with its title. The identifier is the same
@@ -308,7 +313,9 @@ the final path segment. Leave out query parameters such as <code class="language
 
 <p>Do not paste the entire watch URL into <code class="language-plaintext highlighter-rouge">id</code>. The player initially shows a
 preview; a visitor activates it to load YouTube. If your Content Security Policy
-restricts frames, allow <code class="language-plaintext highlighter-rouge">https://www.youtube-nocookie.com</code>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+restricts frames, allow <code class="language-plaintext highlighter-rouge">https://www.youtube-nocookie.com</code>.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open
 the updated site.</p>
@@ -377,8 +384,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/50-add-caption">Add a caption below an image</a></p>
                     <p class="card-text small mb-0">Keep the visible caption separate from alternative text</p>
@@ -386,8 +392,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/31-photoswipe">Enable PhotoSwipe on a gallery</a></p>
                     <p class="card-text small mb-0">Open gallery images in a zoomable viewer</p>
@@ -395,8 +400,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/30-add-carousel">Add a manual slideshow</a></p>
                     <p class="card-text small mb-0">Display an image group with previous and next controls</p>
@@ -404,8 +408,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/29-add-gallery">Add a photo gallery</a></p>
                     <p class="card-text small mb-0">Group uploaded photographs in a masonry gallery</p>
@@ -413,8 +416,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/17-add-image">Add an image to a post or page</a></p>
                     <p class="card-text small mb-0">Upload a photograph and display it in your content</p>
@@ -422,8 +424,7 @@ when the player loads; see <a href="./04-layouts#video-structured-data-limitatio
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/markdown-cheatsheet">Markdown cheatsheet</a></p>
                     <p class="card-text small mb-0">Syntax specimens and rendered output</p>

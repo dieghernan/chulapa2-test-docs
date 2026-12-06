@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/07-migration" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -261,7 +261,9 @@ with Jekyll and has a <code class="language-plaintext highlighter-rouge">_config
 settings and layouts are not converted automatically; check the preview before publishing.</p>
 
 <p>Follow steps 1–5, then use the <a href="#migration-checklist">migration checklist</a>.
-For field-by-field lookup, use the <a href="#layouts-and-page-front-matter">migration mappings</a> below.</p><h2 id="1-prepare-your-site" aria-label="1. Prepare your site">1. Prepare your site<a href="#1-prepare-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Prepare your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Prepare your site</span></a></h2>
+For field-by-field lookup, use the <a href="#layouts-and-page-front-matter">migration mappings</a> below.</p>
+
+<h2 id="1-prepare-your-site" aria-label="1. Prepare your site">1. Prepare your site<a href="#1-prepare-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Prepare your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Prepare your site</span></a></h2>
 
 <p>Create a migration branch or backup. Record your home page, a post, a page,
 search and feed URLs so you can check them after switching themes.
@@ -276,7 +278,9 @@ theme copies outside the site source, preserving your own content and customizat
 <p>Keep useful custom layouts and includes, then adapt their parent layouts, include
 paths and CSS to the new theme. For site-wide additions, prefer the supported
 <a href="./45-custom-hooks">custom hooks reference</a>
-over copying a complete theme layout.</p><h2 id="2-switch-to-a-pinned-remote-theme" aria-label="2. Switch to a pinned remote theme">2. Switch to a pinned remote theme<a href="#2-switch-to-a-pinned-remote-theme" class="chulapa-heading-anchor" title="Permalink to 2. Switch to a pinned remote theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Switch to a pinned remote theme</span></a></h2>
+over copying a complete theme layout.</p>
+
+<h2 id="2-switch-to-a-pinned-remote-theme" aria-label="2. Switch to a pinned remote theme">2. Switch to a pinned remote theme<a href="#2-switch-to-a-pinned-remote-theme" class="chulapa-heading-anchor" title="Permalink to 2. Switch to a pinned remote theme"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Switch to a pinned remote theme</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, remove the old <code class="language-plaintext highlighter-rouge">theme</code> and replace any existing <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
 
@@ -303,11 +307,15 @@ provides a dependency reference; merge it with your file rather than replacing i
 Run <code class="language-plaintext highlighter-rouge">bundle install</code>.</p>
 
 <p class="callout-note">Use the published version above for the features described here. An unpinned
-theme follows <code class="language-plaintext highlighter-rouge">main</code>. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.</p><h2 id="3-adapt-layouts-and-front-matter" aria-label="3. Adapt layouts and front matter">3. Adapt layouts and front matter<a href="#3-adapt-layouts-and-front-matter" class="chulapa-heading-anchor" title="Permalink to 3. Adapt layouts and front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Adapt layouts and front matter</span></a></h2>
+theme follows <code class="language-plaintext highlighter-rouge">main</code>. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.</p>
+
+<h2 id="3-adapt-layouts-and-front-matter" aria-label="3. Adapt layouts and front matter">3. Adapt layouts and front matter<a href="#3-adapt-layouts-and-front-matter" class="chulapa-heading-anchor" title="Permalink to 3. Adapt layouts and front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Adapt layouts and front matter</span></a></h2>
 
 <p>Review <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults as well as the settings between <code class="language-plaintext highlighter-rouge">---</code> lines in
 posts and pages. Explicit page values override defaults: an old <code class="language-plaintext highlighter-rouge">layout: post</code>
-will still need changing even if you set a new post default.</p><h3 id="layouts-and-page-front-matter" aria-label="Layouts and page front matter">Layouts and page front matter<a href="#layouts-and-page-front-matter" class="chulapa-heading-anchor" title="Permalink to Layouts and page front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Layouts and page front matter</span></a></h3>
+will still need changing even if you set a new post default.</p>
+
+<h3 id="layouts-and-page-front-matter" aria-label="Layouts and page front matter">Layouts and page front matter<a href="#layouts-and-page-front-matter" class="chulapa-heading-anchor" title="Permalink to Layouts and page front matter"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Layouts and page front matter</span></a></h3>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -358,11 +366,15 @@ will still need changing even if you set a new post default.</p><h3 id="layouts-
 
 <p>Keep <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">categories</code>, <code class="language-plaintext highlighter-rouge">tags</code> and existing public permalinks.
 Replace obsolete includes and classes using the
-<a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p><h2 id="4-reconnect-navigation-and-integrations" aria-label="4. Reconnect navigation and integrations">4. Reconnect navigation and integrations<a href="#4-reconnect-navigation-and-integrations" class="chulapa-heading-anchor" title="Permalink to 4. Reconnect navigation and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Reconnect navigation and integrations</span></a></h2>
+<a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p>
+
+<h2 id="4-reconnect-navigation-and-integrations" aria-label="4. Reconnect navigation and integrations">4. Reconnect navigation and integrations<a href="#4-reconnect-navigation-and-integrations" class="chulapa-heading-anchor" title="Permalink to 4. Reconnect navigation and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Reconnect navigation and integrations</span></a></h2>
 
 <p>Translate old settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving unrelated settings,
 existing addresses and provider identifiers. In the preview, follow the
-edited menu and footer links, test search and open an old comment thread.</p><h3 id="site-configuration-and-integrations" aria-label="Site configuration and integrations">Site configuration and integrations<a href="#site-configuration-and-integrations" class="chulapa-heading-anchor" title="Permalink to Site configuration and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration and integrations</span></a></h3>
+edited menu and footer links, test search and open an old comment thread.</p>
+
+<h3 id="site-configuration-and-integrations" aria-label="Site configuration and integrations">Site configuration and integrations<a href="#site-configuration-and-integrations" class="chulapa-heading-anchor" title="Permalink to Site configuration and integrations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration and integrations</span></a></h3>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -423,12 +435,16 @@ edited menu and footer links, test search and open an old comment thread.</p><h3
 
 <p>For setup steps, see <a href="./12-fusejs-search">local search</a>,
 <a href="./02-config#comments">comment providers</a> and
-<a href="./57-jekyll-feed">preserving a feed URL</a>.</p><h3 id="local-overrides-and-release-boundary" aria-label="Local overrides and release boundary">Local overrides and release boundary<a href="#local-overrides-and-release-boundary" class="chulapa-heading-anchor" title="Permalink to Local overrides and release boundary"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local overrides and release boundary</span></a></h3>
+<a href="./57-jekyll-feed">preserving a feed URL</a>.</p>
+
+<h3 id="local-overrides-and-release-boundary" aria-label="Local overrides and release boundary">Local overrides and release boundary<a href="#local-overrides-and-release-boundary" class="chulapa-heading-anchor" title="Permalink to Local overrides and release boundary"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local overrides and release boundary</span></a></h3>
 
 <p>Local layouts, includes and assets can override either installation method.
 Keep useful overrides and adapt them using <a href="./45-custom-hooks">Custom hooks</a>.
 A version pin limits available features. Mermaid, PhotoSwipe and GoatCounter
-require v2.2.0 or later.</p><h2 id="5-preview-then-publish" aria-label="5. Preview, then publish">5. Preview, then publish<a href="#5-preview-then-publish" class="chulapa-heading-anchor" title="Permalink to 5. Preview, then publish"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Preview, then publish</span></a></h2>
+require v2.2.0 or later.</p>
+
+<h2 id="5-preview-then-publish" aria-label="5. Preview, then publish">5. Preview, then publish<a href="#5-preview-then-publish" class="chulapa-heading-anchor" title="Permalink to 5. Preview, then publish"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Preview, then publish</span></a></h2>
 
 <p>Run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve</code>. Restart it after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.
 Check representative pages against the URLs you recorded, including images
@@ -447,7 +463,9 @@ as a starting point. Adapt its branch and build settings to your repository.</li
 is ready, then check the publishing run in <strong>Actions</strong>.</li>
   <li>Open the address in <strong>Settings &gt; Pages</strong> and repeat the checklist’s live checks.
 Analytics may load only in production; verify it there.</li>
-</ol><h2 id="upgrade-to-v230" aria-label="Upgrade to v2.3.0">Upgrade to v2.3.0<a href="#upgrade-to-v230" class="chulapa-heading-anchor" title="Permalink to Upgrade to v2.3.0"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upgrade to v2.3.0</span></a></h2>
+</ol>
+
+<h2 id="upgrade-to-v230" aria-label="Upgrade to v2.3.0">Upgrade to v2.3.0<a href="#upgrade-to-v230" class="chulapa-heading-anchor" title="Permalink to Upgrade to v2.3.0"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upgrade to v2.3.0</span></a></h2>
 
 <p>When upgrading from v2.2.0, check these changes in v2.3.0:</p>
 
@@ -467,7 +485,9 @@ adapters with a shared search; see <a href="./12-fusejs-search#copied-search-pag
 If your site already serves a custom <code class="language-plaintext highlighter-rouge">/feed.json</code> or <code class="language-plaintext highlighter-rouge">/subscribe/</code>, check
 which content the build publishes at those URLs. See <a href="./56-publish-feeds">Publish posts in the
 built-in feeds</a>.</li>
-</ul><h2 id="common-migration-problems" aria-label="Common migration problems">Common migration problems<a href="#common-migration-problems" class="chulapa-heading-anchor" title="Permalink to Common migration problems"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Common migration problems</span></a></h2>
+</ul>
+
+<h2 id="common-migration-problems" aria-label="Common migration problems">Common migration problems<a href="#common-migration-problems" class="chulapa-heading-anchor" title="Permalink to Common migration problems"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Common migration problems</span></a></h2>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -502,7 +522,9 @@ built-in feeds</a>.</li>
       <td>Preserve the existing feed URL. Keep <code class="language-plaintext highlighter-rouge">jekyll-feed</code> for <code class="language-plaintext highlighter-rouge">/feed.xml</code> if needed; built-in feeds require dates and <code class="language-plaintext highlighter-rouge">include_on_feed: true</code>. Avoid duplicate output paths.</td>
     </tr>
   </tbody>
-</table></div><h2 id="migration-checklist" aria-label="Migration checklist">Migration checklist<a href="#migration-checklist" class="chulapa-heading-anchor" title="Permalink to Migration checklist"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Migration checklist</span></a></h2>
+</table></div>
+
+<h2 id="migration-checklist" aria-label="Migration checklist">Migration checklist<a href="#migration-checklist" class="chulapa-heading-anchor" title="Permalink to Migration checklist"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Migration checklist</span></a></h2>
 
 <ul class="task-list">
   <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />Save a backup or migration branch and record important URLs.</li>
@@ -564,8 +586,7 @@ built-in feeds</a>.</li>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/55-check-theme-version">Check which theme version your site uses</a></p>
                     <p class="card-text small mb-0">Identify the selected release before troubleshooting or upgrading</p>
@@ -573,8 +594,7 @@ built-in feeds</a>.</li>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/46-migration-fields">Migration field mappings</a></p>
                     <p class="card-text small mb-0">Legacy patterns, supported fields and integration constraints</p>
@@ -582,8 +602,7 @@ built-in feeds</a>.</li>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/21-gem-theme">Install using the theme gem</a></p>
                     <p class="card-text small mb-0">Add the released theme to an existing Jekyll site</p>
@@ -591,8 +610,7 @@ built-in feeds</a>.</li>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/20-remote-theme">Install using a remote theme</a></p>
                     <p class="card-text small mb-0">Add the theme to an existing Jekyll site</p>
@@ -600,8 +618,7 @@ built-in feeds</a>.</li>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/09-run-starter">Run and publish a starter example</a></p>
                     <p class="card-text small mb-0">Set up one of the minimal Jekyll sites</p>
@@ -609,8 +626,7 @@ built-in feeds</a>.</li>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/08-starter-examples">Starter examples reference</a></p>
                     <p class="card-text small mb-0">Small site sources and annotated demonstrations</p>

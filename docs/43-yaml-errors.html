@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-maintenance" }
+            ],
             "inLanguage": "en-US",
             "name": "Fix a YAML configuration error",
             "description": "Use this guide when your publishing run or local preview reports a YAML error, especially after editing _config.yml or a post’s settings block.",
@@ -211,7 +214,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -220,9 +223,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -231,11 +234,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -264,14 +267,18 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide when your publishing run or local preview reports a YAML error,
-especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p><h2 id="locate-the-failed-edit" aria-label="Locate the failed edit">Locate the failed edit<a href="#locate-the-failed-edit" class="chulapa-heading-anchor" title="Permalink to Locate the failed edit"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Locate the failed edit</span></a></h2>
+especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p>
+
+<h2 id="locate-the-failed-edit" aria-label="Locate the failed edit">Locate the failed edit<a href="#locate-the-failed-edit" class="chulapa-heading-anchor" title="Permalink to Locate the failed edit"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Locate the failed edit</span></a></h2>
 
 <p>Open the failed run in <strong>Actions</strong>, then its failed build step. Note the filename
 and line mentioned in the error. Compare that area and the preceding lines with
 your last commit; a missing quote can make the parser report a later line.</p>
 
 <p>For a local setup, run <code class="language-plaintext highlighter-rouge">bundle exec jekyll build</code> in your site directory to see
-the error. You do not need a local installation just to read the Actions log.</p><h2 id="correct-the-formatting" aria-label="Correct the formatting">Correct the formatting<a href="#correct-the-formatting" class="chulapa-heading-anchor" title="Permalink to Correct the formatting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the formatting</span></a></h2>
+the error. You do not need a local installation just to read the Actions log.</p>
+
+<h2 id="correct-the-formatting" aria-label="Correct the formatting">Correct the formatting<a href="#correct-the-formatting" class="chulapa-heading-anchor" title="Permalink to Correct the formatting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the formatting</span></a></h2>
 
 <p>Edit the existing file rather than replacing it with a full sample configuration.
 Use spaces for indentation, keeping sibling settings aligned. Complete any
@@ -295,7 +302,9 @@ second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> ma
 <p>A <a href="https://www.yamllint.com/">YAML checker</a> can help locate formatting mistakes.
 A syntax pass alone does not prove the configuration is correct: check duplicate
 keys and compare skin names, provider identifiers and field locations with
-<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p><h2 id="rebuild-and-verify" aria-label="Rebuild and verify">Rebuild and verify<a href="#rebuild-and-verify" class="chulapa-heading-anchor" title="Permalink to Rebuild and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rebuild and verify</span></a></h2>
+<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p>
+
+<h2 id="rebuild-and-verify" aria-label="Rebuild and verify">Rebuild and verify<a href="#rebuild-and-verify" class="chulapa-heading-anchor" title="Permalink to Rebuild and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Rebuild and verify</span></a></h2>
 
 <p>Commit the correction to the publishing branch and check the next <strong>Actions</strong>
 run. For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. Once the
@@ -348,8 +357,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained">How publishing fits together</a></p>
                     <p class="card-text small mb-0">The relationship between your files, the theme and the live website</p>
@@ -357,8 +365,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes">Find changes missing from your website</a></p>
                     <p class="card-text small mb-0">Check the saved edit, publishing run and public address</p>
@@ -366,8 +373,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/64-post-sharing">Set a post’s sharing text and images</a></p>
                     <p class="card-text small mb-0">Prepare metadata without changing the visible article</p>
@@ -375,8 +381,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/62-canonical-article">Point a republished article to its original URL</a></p>
                     <p class="card-text small mb-0">Set a canonical URL without changing the copied page’s address</p>
@@ -384,8 +389,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>
@@ -393,8 +397,7 @@ location and defaults rather than repeatedly changing the YAML formatting.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></p>
                     <p class="card-text small mb-0">Add an article to an existing site</p>

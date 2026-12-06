@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/26-appearance-precedence" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -253,7 +253,9 @@
             <div class="e-content">
               <p>A skin provides a coordinated starting design. Individual variables customize
 that design; Autothemer supplies a generated palette for values that are still
-undefined. These choices affect appearance rather than the content layout.</p><h2 id="why-a-color-change-can-leave-other-colors-unchanged" aria-label="Why a color change can leave other colors unchanged">Why a color change can leave other colors unchanged<a href="#why-a-color-change-can-leave-other-colors-unchanged" class="chulapa-heading-anchor" title="Permalink to Why a color change can leave other colors unchanged"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why a color change can leave other colors unchanged</span></a></h2>
+undefined. These choices affect appearance rather than the content layout.</p>
+
+<h2 id="why-a-color-change-can-leave-other-colors-unchanged" aria-label="Why a color change can leave other colors unchanged">Why a color change can leave other colors unchanged<a href="#why-a-color-change-can-leave-other-colors-unchanged" class="chulapa-heading-anchor" title="Permalink to Why a color change can leave other colors unchanged"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why a color change can leave other colors unchanged</span></a></h2>
 
 <p>The selected skin supplies variable assignments first. Values in
 <code class="language-plaintext highlighter-rouge">chulapa-skin.vars</code> override those assignments. Autothemer follows, using defaults
@@ -269,7 +271,9 @@ configuration overrides while cooperating with the default palette.</p>
 <p>Without an explicit skin/variable value, the navbar background uses <code class="language-plaintext highlighter-rouge">primary</code>;
 the footer and hero inherit the navbar background, and the landing page inherits
 the hero background. Many text colors are derived from backgrounds. Explicit
-component values take precedence over these defaults.</p><h2 id="variables-and-custom-css-serve-different-needs" aria-label="Variables and custom CSS serve different needs">Variables and custom CSS serve different needs<a href="#variables-and-custom-css-serve-different-needs" class="chulapa-heading-anchor" title="Permalink to Variables and custom CSS serve different needs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables and custom CSS serve different needs</span></a></h2>
+component values take precedence over these defaults.</p>
+
+<h2 id="variables-and-custom-css-serve-different-needs" aria-label="Variables and custom CSS serve different needs">Variables and custom CSS serve different needs<a href="#variables-and-custom-css-serve-different-needs" class="chulapa-heading-anchor" title="Permalink to Variables and custom CSS serve different needs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables and custom CSS serve different needs</span></a></h2>
 
 <p>A supported variable controls a design value used by the theme. Some helper
 values are calculated, including <code class="language-plaintext highlighter-rouge">landingpage-card-bg</code> and <code class="language-plaintext highlighter-rouge">cactus-btn-text</code>;
@@ -280,7 +284,9 @@ CSS specificity and individual rules still determine which declaration wins.</p>
 <p>A local copy of a matching theme layout, include or asset takes precedence over
 the installed theme file. That can preserve a customization through an upgrade,
 but also keep an old implementation. A theme update does not automatically merge
-those copies. The same maintenance trade-off applies to a custom skin.</p><h2 id="choosing-the-right-scope-of-change" aria-label="Choosing the right scope of change">Choosing the right scope of change<a href="#choosing-the-right-scope-of-change" class="chulapa-heading-anchor" title="Permalink to Choosing the right scope of change"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Choosing the right scope of change</span></a></h2>
+those copies. The same maintenance trade-off applies to a custom skin.</p>
+
+<h2 id="choosing-the-right-scope-of-change" aria-label="Choosing the right scope of change">Choosing the right scope of change<a href="#choosing-the-right-scope-of-change" class="chulapa-heading-anchor" title="Permalink to Choosing the right scope of change"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Choosing the right scope of change</span></a></h2>
 
 <p>A predefined skin suits a whole-site design choice. A variable override suits
 one color, font or component. A generated palette suits undefined colors that
@@ -338,8 +344,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming">Theming <span class="chulapa">Chulapa</span></a></p>
                     <p class="card-text small mb-0">Appearance settings reference</p>
@@ -347,8 +352,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/variable-dictionary">Variables dictionary</a></p>
                     <p class="card-text small mb-0">Selected variable names, value types and constraints</p>
@@ -356,8 +360,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin">Adapt a Sass skin</a></p>
                     <p class="card-text small mb-0">Preview existing Sass assignments and apply them to your site</p>
@@ -365,8 +368,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/27-autothemer">Enable Autothemer</a></p>
                     <p class="card-text small mb-0">Generate colors that your skin has not already assigned</p>
@@ -374,8 +376,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/23-change-color">Change a color</a></p>
                     <p class="card-text small mb-0">Override one design value without replacing the skin</p>
@@ -383,8 +384,7 @@ and <a href="./variable-dictionary">variable dictionary</a> describe the inputs.
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/22-choose-skin">Choose a skin</a></p>
                     <p class="card-text small mb-0">Apply a predefined design to your site</p>

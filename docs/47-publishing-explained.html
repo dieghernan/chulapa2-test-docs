@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-publishing" }
+            ],
             "inLanguage": "en-US",
             "name": "How publishing fits together",
             "description": "A saved file and a published web page are different things. The repository holds the source; a build turns it into a website; a hosting service makes the result available to visitors. This distinction explains why an edit can be visible on GitHub before it appears on your site.",
@@ -209,7 +212,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -218,9 +221,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -229,11 +232,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -264,7 +267,9 @@
               <p>A saved file and a published web page are different things. The repository holds
 the source; a build turns it into a website; a hosting service makes the result
 available to visitors. This distinction explains why an edit can be visible on
-GitHub before it appears on your site.</p><h2 id="the-parts-and-their-roles" aria-label="The parts and their roles">The parts and their roles<a href="#the-parts-and-their-roles" class="chulapa-heading-anchor" title="Permalink to The parts and their roles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to The parts and their roles</span></a></h2>
+GitHub before it appears on your site.</p>
+
+<h2 id="the-parts-and-their-roles" aria-label="The parts and their roles">The parts and their roles<a href="#the-parts-and-their-roles" class="chulapa-heading-anchor" title="Permalink to The parts and their roles"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to The parts and their roles</span></a></h2>
 
 <p>GitHub stores the files in a repository. Jekyll turns the content and settings
 into web pages. <span class="chulapa">Chulapa</span> supplies their design and
@@ -273,7 +278,9 @@ supported features. GitHub Pages hosts the finished website.</p>
 <p>With the starter template, GitHub Actions runs the publishing workflow when
 changes reach its publishing branch. Actions runs the build and deployment;
 it is not the theme or the place where readers visit the finished pages.
-Other Jekyll sites can use different build and hosting services.</p><h2 id="why-saving-does-not-always-change-the-website" aria-label="Why saving does not always change the website">Why saving does not always change the website<a href="#why-saving-does-not-always-change-the-website" class="chulapa-heading-anchor" title="Permalink to Why saving does not always change the website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why saving does not always change the website</span></a></h2>
+Other Jekyll sites can use different build and hosting services.</p>
+
+<h2 id="why-saving-does-not-always-change-the-website" aria-label="Why saving does not always change the website">Why saving does not always change the website<a href="#why-saving-does-not-always-change-the-website" class="chulapa-heading-anchor" title="Permalink to Why saving does not always change the website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Why saving does not always change the website</span></a></h2>
 
 <p>A commit records an edit in a branch. The public site reflects a successfully
 published build, which can take time and can fail. An edit on a separate branch
@@ -281,7 +288,9 @@ or a pull-request preview does not by itself replace the public website.</p>
 
 <p>The Markdown filename is also not necessarily the public page address. Jekyll’s
 permalink settings and a site’s repository path can affect that address.
-Preserving those settings matters when migrating an established site.</p><h2 id="local-preview-and-browser-editing" aria-label="Local preview and browser editing">Local preview and browser editing<a href="#local-preview-and-browser-editing" class="chulapa-heading-anchor" title="Permalink to Local preview and browser editing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local preview and browser editing</span></a></h2>
+Preserving those settings matters when migrating an established site.</p>
+
+<h2 id="local-preview-and-browser-editing" aria-label="Local preview and browser editing">Local preview and browser editing<a href="#local-preview-and-browser-editing" class="chulapa-heading-anchor" title="Permalink to Local preview and browser editing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Local preview and browser editing</span></a></h2>
 
 <p>A local preview runs on your own computer. It can help you check a change, but
 it does not publish that change for visitors. The starter’s browser-based path
@@ -336,8 +345,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors">Fix a YAML configuration error</a></p>
                     <p class="card-text small mb-0">Correct the edit that stopped the site build</p>
@@ -345,8 +353,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes">Find changes missing from your website</a></p>
                     <p class="card-text small mb-0">Check the saved edit, publishing run and public address</p>
@@ -354,8 +361,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/64-post-sharing">Set a post’s sharing text and images</a></p>
                     <p class="card-text small mb-0">Prepare metadata without changing the visible article</p>
@@ -363,8 +369,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/62-canonical-article">Point a republished article to its original URL</a></p>
                     <p class="card-text small mb-0">Set a canonical URL without changing the copied page’s address</p>
@@ -372,8 +377,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>
@@ -381,8 +385,7 @@ existing edit that has not appeared, use <a href="./42-unpublished-changes">Find
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></p>
                     <p class="card-text small mb-0">Add an article to an existing site</p>

@@ -192,7 +192,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -201,9 +201,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -212,11 +212,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/starter-personal-blog" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -253,7 +253,9 @@ it is not the standalone example’s home page. The full folder includes its own
 <code class="language-plaintext highlighter-rouge">Gemfile</code> and <code class="language-plaintext highlighter-rouge">_config.yml</code>, with no publishing workflow.</p>
 
 <p>For preparation, preview and publication, follow
-<a href="../docs/09-run-starter">Run and publish a starter example</a>.</p><h2 id="home-page-header" aria-label="Home-page header">Home-page header<a href="#home-page-header" class="chulapa-heading-anchor" title="Permalink to Home-page header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page header</span></a></h2>
+<a href="../docs/09-run-starter">Run and publish a starter example</a>.</p>
+
+<h2 id="home-page-header" aria-label="Home-page header">Home-page header<a href="#home-page-header" class="chulapa-heading-anchor" title="Permalink to Home-page header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page header</span></a></h2>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
 <span class="na">layout</span><span class="pi">:</span> <span class="s">indexcategory</span>
@@ -264,9 +266,13 @@ it is not the standalone example’s home page. The full folder includes its own
 <span class="na">index_sort</span><span class="pi">:</span> <span class="s">date</span>
 <span class="na">index_items</span><span class="pi">:</span> <span class="m">12</span>
 <span class="nn">---</span>
-</code></pre></div></div><h2 id="home-page-content" aria-label="Home-page content">Home-page content<a href="#home-page-content" class="chulapa-heading-anchor" title="Permalink to Home-page content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page content</span></a></h2>
+</code></pre></div></div>
 
-<p>A personal journal with recent stories.</p><h2 id="sample-story" aria-label="Sample story">Sample story<a href="#sample-story" class="chulapa-heading-anchor" title="Permalink to Sample story"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Sample story</span></a></h2>
+<h2 id="home-page-content" aria-label="Home-page content">Home-page content<a href="#home-page-content" class="chulapa-heading-anchor" title="Permalink to Home-page content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page content</span></a></h2>
+
+<p>A personal journal with recent stories.</p>
+
+<h2 id="sample-story" aria-label="Sample story">Sample story<a href="#sample-story" class="chulapa-heading-anchor" title="Permalink to Sample story"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Sample story</span></a></h2>
 
 <p>Source: <a href="https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/_posts/2026-01-01-first-post.md"><code class="language-plaintext highlighter-rouge">2026-01-01-first-post.md</code></a>.
 Its settings enable the features illustrated below:</p>
@@ -282,9 +288,13 @@ Its settings enable the features illustrated below:</p>
 </code></pre></div></div>
 
 <p>Write a short introduction to your story here. This first paragraph becomes
-its excerpt unless you provide an explicit <code class="language-plaintext highlighter-rouge">excerpt</code> in front matter.</p><h2 id="a-place-to-begin" aria-label="A place to begin">A place to begin<a href="#a-place-to-begin" class="chulapa-heading-anchor" title="Permalink to A place to begin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to A place to begin</span></a></h2>
+its excerpt unless you provide an explicit <code class="language-plaintext highlighter-rouge">excerpt</code> in front matter.</p>
 
-<p>Replace this sample with your own text and photographs.</p><h2 id="site-configuration" aria-label="Site configuration">Site configuration<a href="#site-configuration" class="chulapa-heading-anchor" title="Permalink to Site configuration"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration</span></a></h2>
+<h2 id="a-place-to-begin" aria-label="A place to begin">A place to begin<a href="#a-place-to-begin" class="chulapa-heading-anchor" title="Permalink to A place to begin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to A place to begin</span></a></h2>
+
+<p>Replace this sample with your own text and photographs.</p>
+
+<h2 id="site-configuration" aria-label="Site configuration">Site configuration<a href="#site-configuration" class="chulapa-heading-anchor" title="Permalink to Site configuration"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration</span></a></h2>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Edit title, description, repository, url and baseurl before publishing.</span>
 <span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa</span>

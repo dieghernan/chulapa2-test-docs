@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/41-cusdis-comments" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -257,7 +257,9 @@ and have its host URL and application ID.</p>
 <p><strong>Compatibility:</strong> <a href="https://github.com/djyde/cusdis">Cusdis</a> is deprecated and
 archived; its original hosted service is unavailable. This guide connects an
 existing deployment, not a new hosted account. For another supported provider,
-see <a href="./13-giscus-comments">giscus</a> or <a href="./02-config#comments">the comments reference</a>.</p><h2 id="connect-the-host" aria-label="Connect the host">Connect the host<a href="#connect-the-host" class="chulapa-heading-anchor" title="Permalink to Connect the host"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect the host</span></a></h2>
+see <a href="./13-giscus-comments">giscus</a> or <a href="./02-config#comments">the comments reference</a>.</p>
+
+<h2 id="connect-the-host" aria-label="Connect the host">Connect the host<a href="#connect-the-host" class="chulapa-heading-anchor" title="Permalink to Connect the host"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect the host</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example URL and ID with values from your service’s embed code:</p>
@@ -270,7 +272,9 @@ Replace the example URL and ID with values from your service’s embed code:</p>
 
 <p>Use the host’s HTTPS base URL, not a script URL. Preserve unrelated settings.
 Keep your existing application ID and page addresses when reconnecting old
-threads. Do not add a second Cusdis embed script; the theme supplies its adapter.</p><h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
+threads. Do not add a second Cusdis embed script; the theme supplies its adapter.</p>
+
+<h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
 
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
@@ -280,7 +284,9 @@ its existing <code class="language-plaintext highlighter-rouge">---</code> lines
 
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p><h2 id="verify-the-connection" aria-label="Verify the connection">Verify the connection<a href="#verify-the-connection" class="chulapa-heading-anchor" title="Permalink to Verify the connection"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the connection</span></a></h2>
+on your public website.</p>
+
+<h2 id="verify-the-connection" aria-label="Verify the connection">Verify the connection<a href="#verify-the-connection" class="chulapa-heading-anchor" title="Permalink to Verify the connection"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the connection</span></a></h2>
 
 <p>Check that the comment interface loads from your host below the article. If
 appropriate, submit a test comment and verify it in your service. Check existing
@@ -346,8 +352,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/40-welcomments-comments">Connect Welcomments</a></p>
                     <p class="card-text small mb-0">Keep theme templates while connecting an existing website</p>
@@ -355,8 +360,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/39-cactus-comments">Connect Cactus comments</a></p>
                     <p class="card-text small mb-0">Enable an already registered Cactus site on one post</p>
@@ -364,8 +368,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/38-disqus-comments">Connect Disqus comments</a></p>
                     <p class="card-text small mb-0">Enable an existing Disqus site on one post</p>
@@ -373,8 +376,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/13-giscus-comments">Enable giscus comments on a post</a></p>
                     <p class="card-text small mb-0">Connect GitHub Discussions and verify one published article</p>

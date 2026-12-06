@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/lymcha",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/skins/lymcha",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-skin-previews" }
+            ],
             "inLanguage": "en-US",
             "name": "Lymcha",
             "description": "Lymcha, like a sunny summer day in Northern Italy developed by Tophat Themes.",
@@ -80,6 +83,7 @@
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/gitdev-dark" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/graymor" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/hootstrap" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/journal" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/listen" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/lymcha" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/media" },
@@ -95,6 +99,8 @@
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/twitter" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/twitter-dim" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/twitter-lights-out" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/united" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/universal" },
               { "@id": "https://dieghernan.github.io/chulapa2-test-docs/skins/wandoo" }
             ]
           }
@@ -228,7 +234,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -237,9 +243,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -247,8 +253,8 @@
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/skins/lymcha" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/lymcha.png" alt="" hidden>
-<data class="dt-published" value="2020-03-07T00:00:00+01:00" hidden></data>
-<data class="dt-updated" value="2026-10-20T00:00:00+02:00" hidden></data>
+      <data class="dt-published" value="2020-03-07T00:00:00+01:00" hidden></data>
+      <data class="dt-updated" value="2026-10-20T00:00:00+02:00" hidden></data>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -305,7 +311,9 @@
               <ul class="nav flex-column"><li class="nav-item d-block"><a href="#use-this-skin" class="nav-link justify-content-start px-0 py-1">Use this skin</a></li><li class="nav-item d-block"><a href="#customize-and-check" class="nav-link justify-content-start px-0 py-1">Customize and check</a></li><li class="nav-item d-block"><a href="#skin-selector" class="nav-link justify-content-start px-0 py-1">Select a skin</a></li><li class="nav-item d-block"><a href="#series-example" class="nav-link justify-content-start px-0 py-1">Compare skins</a></li><li class="nav-item d-block"><a href="#bsd-navbars" class="nav-link justify-content-start px-0 py-1">Navbars</a></li><li class="nav-item d-block"><a href="#bsd-buttons" class="nav-link justify-content-start px-0 py-1">Buttons</a></li><li class="nav-item d-block"><a href="#bsd-typography" class="nav-link justify-content-start px-0 py-1">Typography</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#bsd-prose-title" class="nav-link justify-content-start px-0 py-1">Prose wrapper</a></li></ul></li><li class="nav-item d-block"><a href="#bsd-tables" class="nav-link justify-content-start px-0 py-1">Tables</a></li><li class="nav-item d-block"><a href="#bsd-forms" class="nav-link justify-content-start px-0 py-1">Forms</a></li><li class="nav-item d-block"><a href="#bsd-navs" class="nav-link justify-content-start px-0 py-1">Navs</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#tabs" class="nav-link justify-content-start px-0 py-1">Tabs</a></li><li class="nav-item d-block"><a href="#pills" class="nav-link justify-content-start px-0 py-1">Pills and underline</a></li><li class="nav-item d-block"><a href="#breadcrumbs" class="nav-link justify-content-start px-0 py-1">Breadcrumbs</a></li><li class="nav-item d-block"><a href="#pagination" class="nav-link justify-content-start px-0 py-1">Pagination</a></li><li class="nav-item d-block"><a href="#stepper" class="nav-link justify-content-start px-0 py-1">Stepper</a></li></ul></li><li class="nav-item d-block"><a href="#bsd-indicators" class="nav-link justify-content-start px-0 py-1">Indicators</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#alerts" class="nav-link justify-content-start px-0 py-1">Alerts</a></li><li class="nav-item d-block"><a href="#badges" class="nav-link justify-content-start px-0 py-1">Badges</a></li><li class="nav-item d-block"><a href="#chips" class="nav-link justify-content-start px-0 py-1">Chips</a></li><li class="nav-item d-block"><a href="#avatars" class="nav-link justify-content-start px-0 py-1">Avatars</a></li><li class="nav-item d-block"><a href="#spinners" class="nav-link justify-content-start px-0 py-1">Spinners</a></li><li class="nav-item d-block"><a href="#placeholders" class="nav-link justify-content-start px-0 py-1">Placeholders</a></li></ul></li><li class="nav-item d-block"><a href="#bsd-progress" class="nav-link justify-content-start px-0 py-1">Progress</a></li><li class="nav-item d-block"><a href="#bsd-containers" class="nav-link justify-content-start px-0 py-1">Containers</a></li><li class="nav-item d-block"><a href="#bsd-overlays" class="nav-link justify-content-start px-0 py-1">Dialogs and overlays</a></li><li class="nav-item d-block"><a href="#bsd-helpers" class="nav-link justify-content-start px-0 py-1">Helpers and utilities</a></li><li class="nav-item d-block"><a href="#chulapa2" class="nav-link justify-content-start px-0 py-1">chulapa2 components</a><ul class="nav flex-column ms-5"><li class="nav-item d-block"><a href="#image-gallery" class="nav-link justify-content-start px-0 py-1">Image gallery</a></li><li class="nav-item d-block"><a href="#image-carousel" class="nav-link justify-content-start px-0 py-1">Image carousel</a></li><li class="nav-item d-block"><a href="#video-preview" class="nav-link justify-content-start px-0 py-1">Video</a></li><li class="nav-item d-block"><a href="#spotify-embeds" class="nav-link justify-content-start px-0 py-1">Spotify embeds</a></li><li class="nav-item d-block"><a href="#leaflet-map" class="nav-link justify-content-start px-0 py-1">Leaflet map</a></li><li class="nav-item d-block"><a href="#mermaid-examples" class="nav-link justify-content-start px-0 py-1">Mermaid examples</a></li><li class="nav-item d-block"><a href="#footnotes" class="nav-link justify-content-start px-0 py-1">Footnotes</a></li></ul></li></ul>
             </nav>
             <div class="e-content">
-              <p>Developed by <a href="https://themesguide.github.io/top-hat/dist/">Tophat Themes</a>.</p><h2 id="use-this-skin" aria-label="Use this skin">Use this skin<a href="#use-this-skin" class="chulapa-heading-anchor" title="Permalink to Use this skin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use this skin</span></a></h2>
+              <p>Developed by <a href="https://themesguide.github.io/top-hat/dist/">Tophat Themes</a>.</p>
+
+<h2 id="use-this-skin" aria-label="Use this skin">Use this skin<a href="#use-this-skin" class="chulapa-heading-anchor" title="Permalink to Use this skin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use this skin</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, set <code class="language-plaintext highlighter-rouge">skin</code> inside your existing <code class="language-plaintext highlighter-rouge">chulapa-skin</code> section. Keep
 any other settings, including your <code class="language-plaintext highlighter-rouge">vars</code> overrides:</p>
@@ -314,14 +322,18 @@ any other settings, including your <code class="language-plaintext highlighter-r
   <span class="na">skin</span><span class="pi">:</span> <span class="s">lymcha</span>
 </code></pre></div></div>
 
-<p>Restart your local preview after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p><h2 id="customize-and-check" aria-label="Customize and check">Customize and check<a href="#customize-and-check" class="chulapa-heading-anchor" title="Permalink to Customize and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Customize and check</span></a></h2>
+<p>Restart your local preview after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
+
+<h2 id="customize-and-check" aria-label="Customize and check">Customize and check<a href="#customize-and-check" class="chulapa-heading-anchor" title="Permalink to Customize and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Customize and check</span></a></h2>
 
 <p>Your existing <code class="language-plaintext highlighter-rouge">vars</code> overrides still apply. Autothemer fills undefined colors 
 only. See the color guide for more appearance settings.</p>
 
 <p>Check text, links, buttons and keyboard focus against the actual backgrounds on
 your site, including hover, active and disabled states. A skin preview does not
-guarantee accessible contrast for every component or your custom colors.</p><h2 id="skin-selector" aria-label="Select a skin">Select a skin<a href="#skin-selector" class="chulapa-heading-anchor" title="Permalink to Select a skin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select a skin</span></a></h2>
+guarantee accessible contrast for every component or your custom colors.</p>
+
+<h2 id="skin-selector" aria-label="Select a skin">Select a skin<a href="#skin-selector" class="chulapa-heading-anchor" title="Permalink to Select a skin"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select a skin</span></a></h2>
 <p>This form is sticky, use it to quickly switch between skins.</p>
 
 <div class="sticky-top my-7" style="top:70px;">
@@ -380,6 +392,10 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         
           
           <option value="https://dieghernan.github.io/chulapa2-test-docs/skins/hootstrap#use-this-skin">hootstrap</option>
+          
+        
+          
+          <option value="https://dieghernan.github.io/chulapa2-test-docs/skins/journal#use-this-skin">journal</option>
           
         
           
@@ -443,6 +459,14 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           
         
           
+          <option value="https://dieghernan.github.io/chulapa2-test-docs/skins/united#use-this-skin">united</option>
+          
+        
+          
+          <option value="https://dieghernan.github.io/chulapa2-test-docs/skins/universal#use-this-skin">universal</option>
+          
+        
+          
           <option value="https://dieghernan.github.io/chulapa2-test-docs/skins/wandoo#use-this-skin">wandoo</option>
           
         
@@ -459,17 +483,18 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       window.location.href = this.value;
     }
   });
-</script><h2 id="series-example" aria-label="Compare skins">Compare skins<a href="#series-example" class="chulapa-heading-anchor" title="Permalink to Compare skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Compare skins</span></a></h2>
+</script>
+
+<h2 id="series-example" aria-label="Compare skins">Compare skins<a href="#series-example" class="chulapa-heading-anchor" title="Permalink to Compare skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Compare skins</span></a></h2>
 
 <!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5">
   <div class="chulapa-series">
-    
     <p class="fw-bold mb-0">Skin previews</p>
-    <p class="mb-0">Preview 14 of 28</p>
+    <p class="mb-0">Preview 15 of 31</p>
     <div class="chulapa-series-controls">
-      <progress class="chulapa-series-progress" value="14" max="28" aria-label="Skin previews progress, Preview 14 of 28">14 of 28</progress>
-      <nav class="chulapa-series-nav" aria-label="Skin previews previous and next">
+      <progress class="chulapa-series-progress" value="15" max="31" aria-label="Skin previews progress, Preview 15 of 31">15 of 31</progress>
+      <nav class="chulapa-series-nav d-grid grid-cols-2 gap-1" aria-label="Skin previews previous and next">
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/skins/listen" title="Listen"><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous<span class="visually-hidden">: Listen</span></a>
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/skins/media" title="Media">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: Media</span></a>
       </nav>
@@ -490,6 +515,7 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/gitdev-dark">GitDev Dark</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/graymor">Graymor</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/hootstrap">Hootstrap</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/journal">Journal</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/listen">Listen</a></li>
         <li><span class="chulapa-series-item fw-bold" aria-current="page">Lymcha <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/media">Media</a></li>
@@ -505,6 +531,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/twitter">Twitter</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/twitter-dim">Twitter Dim</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/twitter-lights-out">Twitter Lights Out</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/united">United</a></li>
+        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/universal">Universal</a></li>
         <li><a class="chulapa-series-item" href="/chulapa2-test-docs/skins/wandoo">Wandoo</a></li>
         </ol>
       </nav>
@@ -516,7 +544,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
 <div id="bootstrap-demo" class="vstack gap-12">
 
   <!-- Navbars -->
-  <section class="vstack gap-5" aria-labelledby="bsd-navbars"><h2 id="bsd-navbars" aria-label="Navbars">Navbars<a href="#bsd-navbars" class="chulapa-heading-anchor" title="Permalink to Navbars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navbars</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-navbars">
+    <h2 id="bsd-navbars" aria-label="Navbars">Navbars<a href="#bsd-navbars" class="chulapa-heading-anchor" title="Permalink to Navbars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navbars</span></a></h2>
     <nav class="navbar md:navbar-expand bg-primary rounded-5" data-bs-theme="dark" aria-label="Primary navbar example">
       <div class="container-fluid">
         <a class="navbar-brand" href="#bsd-navbars">Primary</a>
@@ -537,7 +566,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -572,7 +602,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -607,7 +638,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -642,7 +674,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -660,8 +693,10 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Buttons -->
-  <section class="vstack gap-5" aria-labelledby="bsd-buttons"><h2 id="bsd-buttons" aria-label="Buttons">Buttons<a href="#bsd-buttons" class="chulapa-heading-anchor" title="Permalink to Buttons"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Buttons</span></a></h2>
-    <div><h3 class="h6 fg-2">.btn-solid</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-buttons">
+    <h2 id="bsd-buttons" aria-label="Buttons">Buttons<a href="#bsd-buttons" class="chulapa-heading-anchor" title="Permalink to Buttons"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Buttons</span></a></h2>
+    <div>
+      <h3 class="h6 fg-2">.btn-solid</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid theme-primary">Primary</button>
         <button type="button" class="btn-solid theme-secondary">Secondary</button>
@@ -674,7 +709,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-link">Link</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-outline</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-outline</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-outline theme-primary">Primary</button>
         <button type="button" class="btn-outline theme-secondary">Secondary</button>
@@ -686,7 +722,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-outline theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-subtle</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-subtle</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-subtle theme-primary">Primary</button>
         <button type="button" class="btn-subtle theme-secondary">Secondary</button>
@@ -698,7 +735,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-subtle theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-text</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-text</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-text theme-primary">Primary</button>
         <button type="button" class="btn-text theme-secondary">Secondary</button>
@@ -710,7 +748,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-text theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-styled</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-styled</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid btn-styled theme-primary">Primary</button>
         <button type="button" class="btn-solid btn-styled theme-secondary">Secondary</button>
@@ -722,7 +761,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-solid btn-styled theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Disabled</h3>
+    <div>
+      <h3 class="h6 fg-2">Disabled</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid theme-primary" disabled="">Primary</button>
         <button type="button" class="btn-solid theme-secondary" disabled="">Secondary</button>
@@ -888,7 +928,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Typography -->
-  <section class="vstack gap-5" aria-labelledby="bsd-typography"><h2 id="bsd-typography" aria-label="Typography">Typography<a href="#bsd-typography" class="chulapa-heading-anchor" title="Permalink to Typography"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Typography</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-typography">
+    <h2 id="bsd-typography" aria-label="Typography">Typography<a href="#bsd-typography" class="chulapa-heading-anchor" title="Permalink to Typography"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Typography</span></a></h2>
     <div class="row g-5">
       <div class="col-12 md:col-6">
         <p class="h1">Heading 1</p>
@@ -930,7 +971,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         </p>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Font size scale</h3>
+    <div>
+      <h3 class="h6 fg-2">Font size scale</h3>
       <p class="fs-xs lh-sm mb-1 text-truncate">.fs-xs Sphinx of black quartz</p>
       <p class="fs-sm lh-sm mb-1 text-truncate">.fs-sm Sphinx of black quartz</p>
       <p class="fs-md lh-sm mb-1 text-truncate">.fs-md Sphinx of black quartz</p>
@@ -970,7 +1012,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       </div>
     </div>
     <div class="row g-5">
-      <div class="col-12 md:col-4"><h3 class="h6 fg-2">Unstyled and inline lists</h3>
+      <div class="col-12 md:col-4">
+        <h3 class="h6 fg-2">Unstyled and inline lists</h3>
         <ul class="list-unstyled">
           <li>This list has no bullets</li>
           <li>Nested lists keep theirs
@@ -983,7 +1026,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <li class="list-inline-item">items</li>
         </ul>
       </div>
-      <div class="col-12 md:col-8"><h3 class="h6 fg-2">Description list</h3>
+      <div class="col-12 md:col-8">
+        <h3 class="h6 fg-2">Description list</h3>
         <dl class="row">
           <dt class="col-12 sm:col-3">Description lists</dt>
           <dd class="col-12 sm:col-9">A description list is perfect for defining terms.</dd>
@@ -992,10 +1036,12 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         </dl>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Code block</h3>
+    <div>
+      <h3 class="h6 fg-2">Code block</h3>
 <pre><code>&lt;button class="btn-solid theme-primary"&gt;Save&lt;/button&gt;</code></pre>
     </div>
-    <article class="prose border rounded-5 p-5" aria-labelledby="bsd-prose-title"><h3 id="bsd-prose-title" aria-label="Prose wrapper">Prose wrapper<a href="#bsd-prose-title" class="chulapa-heading-anchor" title="Permalink to Prose wrapper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prose wrapper</span></a></h3>
+    <article class="prose border rounded-5 p-5" aria-labelledby="bsd-prose-title">
+      <h3 id="bsd-prose-title" aria-label="Prose wrapper">Prose wrapper<a href="#bsd-prose-title" class="chulapa-heading-anchor" title="Permalink to Prose wrapper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prose wrapper</span></a></h3>
       <p>The <code>.prose</code> class styles long-form content without component classes. It suits <a href="#bsd-typography">Markdown output</a> and adds rhythm to lists, quotes and tables.</p>
       <ul>
         <li>Lists get consistent spacing.</li>
@@ -1009,7 +1055,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Tables -->
-  <section class="vstack gap-5" aria-labelledby="bsd-tables"><h2 id="bsd-tables" aria-label="Tables">Tables<a href="#bsd-tables" class="chulapa-heading-anchor" title="Permalink to Tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-tables">
+    <h2 id="bsd-tables" aria-label="Tables">Tables<a href="#bsd-tables" class="chulapa-heading-anchor" title="Permalink to Tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables</span></a></h2>
     <div class="table-responsive">
       <div class="table-responsive"><table class="table table-hover">
         <caption>Theme rows with <code>.table-hover</code></caption>
@@ -1130,7 +1177,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Forms -->
-  <section class="vstack gap-5" aria-labelledby="bsd-forms"><h2 id="bsd-forms" aria-label="Forms">Forms<a href="#bsd-forms" class="chulapa-heading-anchor" title="Permalink to Forms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Forms</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-forms">
+    <h2 id="bsd-forms" aria-label="Forms">Forms<a href="#bsd-forms" class="chulapa-heading-anchor" title="Permalink to Forms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Forms</span></a></h2>
     <form class="row g-5" data-bs-validate="" novalidate="">
       <fieldset class="col-12 lg:col-6 vstack gap-4">
         <legend>Legend</legend>
@@ -1358,7 +1406,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </form>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Input groups</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Input groups</h3>
         <div class="input-group">
           <span class="input-group-text" id="bsd-at">@</span>
           <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="bsd-at" />
@@ -1393,7 +1442,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <input type="text" class="form-control" aria-label="Sm input group" />
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Floating labels</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Floating labels</h3>
         <div class="form-floating">
           <label for="bsd-floating-email">Email address</label>
           <input type="email" class="form-control" id="bsd-floating-email" placeholder="name@example.com" />
@@ -1417,7 +1467,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Form adornments</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Form adornments</h3>
         <div class="form-field">
           <label for="bsd-adorn-search" class="form-label">Search</label>
           <label class="form-control form-adorn">
@@ -1441,7 +1492,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">One-time codes</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">One-time codes</h3>
         <div class="form-field">
           <label for="bsd-otp" class="form-label">Verification code</label>
           <div class="otp" data-bs-otp="">
@@ -1458,7 +1510,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Combobox</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Combobox</h3>
         <div class="form-field">
           <label for="bsd-combobox" class="form-label">Country</label>
           <div class="combobox" data-bs-toggle="combobox" data-bs-name="country">
@@ -1500,7 +1553,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Datepicker</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Datepicker</h3>
         <div class="form-field">
           <label for="bsd-datepicker" class="form-label">Appointment date</label>
           <input type="text" class="form-control" id="bsd-datepicker" data-bs-toggle="datepicker" autocomplete="off" data-bs-locale="en-US" data-bs-date-format="{&quot;month&quot;:&quot;2-digit&quot;,&quot;day&quot;:&quot;2-digit&quot;,&quot;year&quot;:&quot;numeric&quot;}" placeholder="MM/DD/YYYY" aria-describedby="bsd-datepicker-help" />
@@ -1530,9 +1584,11 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Navs -->
-  <section class="vstack gap-5" aria-labelledby="bsd-navs"><h2 id="bsd-navs" aria-label="Navs">Navs<a href="#bsd-navs" class="chulapa-heading-anchor" title="Permalink to Navs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navs</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-navs">
+    <h2 id="bsd-navs" aria-label="Navs">Navs<a href="#bsd-navs" class="chulapa-heading-anchor" title="Permalink to Navs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navs</span></a></h2>
     <div class="row g-5">
-      <div class="col-12 lg:col-6"><h3 class="h5" id="tabs" aria-label="Tabs">Tabs<a href="#tabs" class="chulapa-heading-anchor" title="Permalink to Tabs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tabs</span></a></h3>
+      <div class="col-12 lg:col-6">
+        <h3 class="h5" id="tabs" aria-label="Tabs">Tabs<a href="#tabs" class="chulapa-heading-anchor" title="Permalink to Tabs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tabs</span></a></h3>
         <ul class="nav nav-tabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="bsd-home-tab" data-bs-toggle="tab" data-bs-target="#bsd-home" type="button" role="tab" aria-controls="bsd-home" aria-selected="true">Home</button>
@@ -1547,7 +1603,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
             <div class="menu">
               <a class="menu-item" href="#bsd-navs">Action</a>
-              <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+              <a class="menu-item" href="#bsd-navs">Another action</a>
+              <hr class="menu-divider" />
               <a class="menu-item" href="#bsd-navs">Separated link</a>
             </div>
           </li>
@@ -1561,7 +1618,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5" id="pills" aria-label="Pills and underline">Pills and underline<a href="#pills" class="chulapa-heading-anchor" title="Permalink to Pills and underline"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pills and underline</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5" id="pills" aria-label="Pills and underline">Pills and underline<a href="#pills" class="chulapa-heading-anchor" title="Permalink to Pills and underline"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pills and underline</span></a></h3>
         <ul class="nav nav-pills">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="#bsd-navs">Active</a></li>
           <li class="nav-item">
@@ -1636,7 +1694,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-3"><h3 class="h5" id="breadcrumbs" aria-label="Breadcrumbs">Breadcrumbs<a href="#breadcrumbs" class="chulapa-heading-anchor" title="Permalink to Breadcrumbs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Breadcrumbs</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-3">
+        <h3 class="h5" id="breadcrumbs" aria-label="Breadcrumbs">Breadcrumbs<a href="#breadcrumbs" class="chulapa-heading-anchor" title="Permalink to Breadcrumbs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Breadcrumbs</span></a></h3>
         <nav aria-label="Breadcrumb with chevron dividers">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><a class="breadcrumb-link" href="#bootstrap-demo">Home</a></li>
@@ -1656,7 +1715,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           </ol>
         </nav>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-3"><h3 class="h5" id="pagination" aria-label="Pagination">Pagination<a href="#pagination" class="chulapa-heading-anchor" title="Permalink to Pagination"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pagination</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-3">
+        <h3 class="h5" id="pagination" aria-label="Pagination">Pagination<a href="#pagination" class="chulapa-heading-anchor" title="Permalink to Pagination"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pagination</span></a></h3>
         <nav aria-label="Lg pagination">
           <ul class="pagination pagination-lg flex-wrap">
             <li class="page-item disabled"><span class="page-link" aria-label="Previous"><span aria-hidden="true">&laquo;</span></span></li>
@@ -1693,7 +1753,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       </div>
     </div>
 
-    <div class="row g-5"><h3 class="h5" id="stepper" aria-label="Stepper">Stepper<a href="#stepper" class="chulapa-heading-anchor" title="Permalink to Stepper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stepper</span></a></h3>
+    <div class="row g-5">
+      <h3 class="h5" id="stepper" aria-label="Stepper">Stepper<a href="#stepper" class="chulapa-heading-anchor" title="Permalink to Stepper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stepper</span></a></h3>
       <div class="col-12 lg:col-2 vstack gap-3">
         <ol class="stepper" aria-label="Vertical publication steps">
           <li class="stepper-item active">Draft</li>
@@ -1742,10 +1803,13 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Indicators -->
-  <section class="vstack gap-5" aria-labelledby="bsd-indicators"><h2 id="bsd-indicators" aria-label="Indicators">Indicators<a href="#bsd-indicators" class="chulapa-heading-anchor" title="Permalink to Indicators"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Indicators</span></a></h2><h3 class="h5" id="alerts" aria-label="Alerts">Alerts<a href="#alerts" class="chulapa-heading-anchor" title="Permalink to Alerts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alerts</span></a></h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-indicators">
+    <h2 id="bsd-indicators" aria-label="Indicators">Indicators<a href="#bsd-indicators" class="chulapa-heading-anchor" title="Permalink to Indicators"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Indicators</span></a></h2>
+    <h3 class="h5" id="alerts" aria-label="Alerts">Alerts<a href="#alerts" class="chulapa-heading-anchor" title="Permalink to Alerts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alerts</span></a></h3>
     <div class="alert theme-warning flex-column align-items-stretch" role="alert">
       <p class="alert-heading h4 mb-2">Warning!</p>
-      <p>Best check yourself, you're not looking too good. Nulla vitae elit libero, a pharetra augue. <a href="#bsd-indicators" class="alert-link">Read the alert link</a>.</p><hr class="my-3" />
+      <p>Best check yourself, you're not looking too good. Nulla vitae elit libero, a pharetra augue. <a href="#bsd-indicators" class="alert-link">Read the alert link</a>.</p>
+      <hr class="my-3" />
       <p>Use margin utilities to keep additional content tidy.</p>
     </div>
     <div class="row g-4">
@@ -1805,7 +1869,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
         </div>
       </div>
-    </div><h3 class="h5" id="badges" aria-label="Badges">Badges<a href="#badges" class="chulapa-heading-anchor" title="Permalink to Badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Badges</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="badges" aria-label="Badges">Badges<a href="#badges" class="chulapa-heading-anchor" title="Permalink to Badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Badges</span></a></h3>
     <div class="d-flex flex-wrap gap-2">
       <span class="badge  theme-primary">Primary</span>
       <span class="badge  theme-secondary">Secondary</span>
@@ -1852,7 +1918,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       <span class="badge theme-contrast">Contrast badge</span>
       <span class="badge theme-subtle">Subtle badge</span>
       <span class="badge theme-muted">Muted badge</span>
-    </div><h3 class="h5" id="chips" aria-label="Chips">Chips<a href="#chips" class="chulapa-heading-anchor" title="Permalink to Chips"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chips</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="chips" aria-label="Chips">Chips<a href="#chips" class="chulapa-heading-anchor" title="Permalink to Chips"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chips</span></a></h3>
     <div class="d-flex flex-wrap gap-2">
       <span class="chip">Default chip</span>
       <span class="chip theme-primary">Primary</span>
@@ -1863,7 +1931,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       <span class="chip"><i class="chip-icon bi bi-geo-alt" aria-hidden="true"></i> With icon</span>
       <span class="chip"><img class="chip-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/kitchen-sink/forest.webp" alt="" /> With image</span>
       <span class="chip">Dismissible <button type="button" class="chip-dismiss" aria-label="Remove chip"><i class="bi bi-x-lg" aria-hidden="true"></i></button></span>
-    </div><h3 class="h5" id="avatars" aria-label="Avatars">Avatars<a href="#avatars" class="chulapa-heading-anchor" title="Permalink to Avatars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Avatars</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="avatars" aria-label="Avatars">Avatars<a href="#avatars" class="chulapa-heading-anchor" title="Permalink to Avatars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Avatars</span></a></h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       <span class="avatar avatar-xs theme-primary" role="img" aria-label="Avatar xs">CH</span>
       <span class="avatar avatar-sm theme-primary" role="img" aria-label="Avatar sm">CH</span>
@@ -1893,7 +1963,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <span class="avatar"><img class="avatar-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/kitchen-sink/forest.webp" alt="Member 3" /></span>
         <span class="avatar theme-secondary" role="img" aria-label="5 more members">+5</span>
       </div>
-    </div><h3 class="h5" id="spinners" aria-label="Spinners">Spinners<a href="#spinners" class="chulapa-heading-anchor" title="Permalink to Spinners"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spinners</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="spinners" aria-label="Spinners">Spinners<a href="#spinners" class="chulapa-heading-anchor" title="Permalink to Spinners"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spinners</span></a></h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       <span class="spinner-border fg-primary" role="status"><span class="visually-hidden">Loading...</span></span>
       <span class="spinner-border fg-secondary" role="status"><span class="visually-hidden">Loading...</span></span>
@@ -1919,7 +1991,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <span class="spinner-border spinner-sm" aria-hidden="true"></span>
         <span role="status">Loading...</span>
       </button>
-    </div><h3 class="h5" id="placeholders" aria-label="Placeholders">Placeholders<a href="#placeholders" class="chulapa-heading-anchor" title="Permalink to Placeholders"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Placeholders</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="placeholders" aria-label="Placeholders">Placeholders<a href="#placeholders" class="chulapa-heading-anchor" title="Permalink to Placeholders"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Placeholders</span></a></h3>
     <div class="row g-4">
       <div class="col-12 md:col-6">
         <div class="card" aria-hidden="true">
@@ -1955,7 +2029,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Progress -->
-  <section class="vstack gap-4" aria-labelledby="bsd-progress"><h2 id="bsd-progress" aria-label="Progress">Progress<a href="#bsd-progress" class="chulapa-heading-anchor" title="Permalink to Progress"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Progress</span></a></h2>
+  <section class="vstack gap-4" aria-labelledby="bsd-progress">
+    <h2 id="bsd-progress" aria-label="Progress">Progress<a href="#bsd-progress" class="chulapa-heading-anchor" title="Permalink to Progress"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Progress</span></a></h2>
     <div class="progress" role="progressbar" aria-label="Basic progress 25" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
       <div class="progress-bar w-25">25%</div>
     </div>
@@ -1994,7 +2069,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Containers -->
-  <section class="vstack gap-5" aria-labelledby="bsd-containers"><h2 id="bsd-containers" aria-label="Containers">Containers<a href="#bsd-containers" class="chulapa-heading-anchor" title="Permalink to Containers"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Containers</span></a></h2><h3 class="h5">List groups</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-containers">
+    <h2 id="bsd-containers" aria-label="Containers">Containers<a href="#bsd-containers" class="chulapa-heading-anchor" title="Permalink to Containers"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Containers</span></a></h2>
+    <h3 class="h5">List groups</h3>
     <div class="row g-4">
       <div class="col-12 lg:col-4">
         <ul class="list-group">
@@ -2073,7 +2150,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <li class="list-group-item">from the md container width</li>
         </ul>
       </div>
-    </div><h3 class="h5">Cards</h3>
+    </div>
+
+    <h3 class="h5">Cards</h3>
     <div class="row g-4">
       <div class="col-12 md:col-6">
         <div class="card theme-primary h-100">
@@ -2313,7 +2392,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <div class="card-footer"><small class="fg-2">Last updated 3 mins ago</small></div>
         </div>
       </div>
-    </div><h3 class="h5">Accordions</h3>
+    </div>
+
+    <h3 class="h5">Accordions</h3>
     <p class="fs-sm fg-2 mb-1"><code>.accordion</code></p>
     <div class="accordion">
       <details class="accordion-item" name="bsd-accordion-1" open="">
@@ -2385,7 +2466,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         </summary>
         <div class="accordion-body"><strong>This is accordion body 3.</strong> Native <code>&lt;details&gt;</code> elements with a shared <code>name</code> keep one item open.</div>
       </details>
-    </div><h3 class="h5">Carousel</h3>
+    </div>
+
+    <h3 class="h5">Carousel</h3>
     <div id="bsd-carousel" class="carousel slide" aria-label="Illustrated landscapes">
       <div class="d-flex justify-content-between align-items-center mb-3">
         <div class="carousel-indicators">
@@ -2419,7 +2502,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Overlays -->
-  <section class="vstack gap-5" aria-labelledby="bsd-overlays"><h2 id="bsd-overlays" aria-label="Dialogs and overlays">Dialogs and overlays<a href="#bsd-overlays" class="chulapa-heading-anchor" title="Permalink to Dialogs and overlays"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Dialogs and overlays</span></a></h2><h3 class="h5">Dialogs</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-overlays">
+    <h2 id="bsd-overlays" aria-label="Dialogs and overlays">Dialogs and overlays<a href="#bsd-overlays" class="chulapa-heading-anchor" title="Permalink to Dialogs and overlays"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Dialogs and overlays</span></a></h2>
+    <h3 class="h5">Dialogs</h3>
     <div class="d-flex flex-wrap gap-2">
       <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#bsd-dialog-default">Default</button>
       <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#bsd-dialog-static">Static</button>
@@ -2544,7 +2629,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
         <button type="button" class="btn-solid theme-primary">Save changes</button>
       </div>
-    </dialog><h3 class="h5">Drawers</h3>
+    </dialog>
+
+    <h3 class="h5">Drawers</h3>
     <div class="d-flex flex-wrap gap-2">
       <button class="btn-outline theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#bsd-drawer-start" aria-controls="bsd-drawer-start">Drawer start</button>
       <button class="btn-outline theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#bsd-drawer-end" aria-controls="bsd-drawer-end">Drawer end</button>
@@ -2596,7 +2683,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       <div class="drawer-body">
         <p>Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.</p>
       </div>
-    </dialog><h3 class="h5">Menus</h3>
+    </dialog>
+
+    <h3 class="h5">Menus</h3>
     <div class="d-flex flex-wrap gap-2">
       <div>
         <button type="button" class="btn-solid theme-secondary" data-bs-toggle="menu" data-bs-placement="bottom-start" aria-expanded="false">Menu bottom-start</button>
@@ -2605,7 +2694,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2616,7 +2706,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2627,7 +2718,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2638,7 +2730,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2646,7 +2739,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         <button type="button" class="btn-solid theme-secondary" data-bs-toggle="menu" aria-expanded="false">Icons and descriptions</button>
         <div class="menu">
           <button class="menu-item" type="button"><i class="menu-item-icon bi bi-copy" aria-hidden="true"></i> Copy</button>
-          <button class="menu-item" type="button"><i class="menu-item-icon bi bi-scissors" aria-hidden="true"></i> Cut</button><hr class="menu-divider" />
+          <button class="menu-item" type="button"><i class="menu-item-icon bi bi-scissors" aria-hidden="true"></i> Cut</button>
+          <hr class="menu-divider" />
           <button class="menu-item" type="button">
             <span class="menu-item-content">Publish now <small class="menu-item-description">Make this page visible immediately</small></span>
           </button>
@@ -2672,7 +2766,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
               <a class="menu-item" href="#bsd-overlays">Edit action</a>
               <a class="menu-item" href="#bsd-overlays">Another edit action</a>
             </div>
-          </div><hr class="menu-divider" />
+          </div>
+          <hr class="menu-divider" />
           <a class="menu-item" href="#bsd-overlays">Preferences</a>
         </div>
       </div>
@@ -2695,7 +2790,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       <span class="menu-header">Static translucent menu</span>
       <a class="menu-item" href="#bsd-overlays">Action</a>
       <a class="menu-item" href="#bsd-overlays">Another action</a>
-    </div><h3 class="h5">Popovers and tooltips</h3>
+    </div>
+
+    <h3 class="h5">Popovers and tooltips</h3>
     <div class="d-flex flex-wrap gap-2">
       <button type="button" class="btn-solid theme-secondary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Popover title" data-bs-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Popover on top</button>
       <button type="button" class="btn-solid theme-secondary" data-bs-toggle="popover" data-bs-placement="right" data-bs-title="Popover title" data-bs-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Popover on right</button>
@@ -2707,7 +2804,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Tooltip on right">Tooltip on right</button>
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Tooltip on bottom">Tooltip on bottom</button>
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-title="Tooltip on left">Tooltip on left</button>
-    </div><h3 class="h5">Toasts</h3>
+    </div>
+
+    <h3 class="h5">Toasts</h3>
     <div class="toast-container position-static vstack gap-3">
       <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
         <div class="toast-header">
@@ -2766,7 +2865,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
         </div>
         <div class="toast-body">A blurred, translucent surface.</div>
       </div>
-    </div><h3 class="h5">Collapse and toggler</h3>
+    </div>
+
+    <h3 class="h5">Collapse and toggler</h3>
     <div class="d-flex flex-wrap gap-2">
       <a class="btn-solid theme-primary" data-bs-toggle="collapse" href="#bsd-collapse" role="button" aria-expanded="false" aria-controls="bsd-collapse">Link with href</a>
       <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#bsd-collapse-horizontal" aria-expanded="false" aria-controls="bsd-collapse-horizontal">Horizontal collapse</button>
@@ -2783,7 +2884,8 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
   </section>
 
   <!-- Helpers -->
-  <section class="vstack gap-5" aria-labelledby="bsd-helpers"><h2 id="bsd-helpers" aria-label="Helpers and utilities">Helpers and utilities<a href="#bsd-helpers" class="chulapa-heading-anchor" title="Permalink to Helpers and utilities"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Helpers and utilities</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-helpers">
+    <h2 id="bsd-helpers" aria-label="Helpers and utilities">Helpers and utilities<a href="#bsd-helpers" class="chulapa-heading-anchor" title="Permalink to Helpers and utilities"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Helpers and utilities</span></a></h2>
     <div class="row g-4">
       <div class="col-6 md:col-3">
         <div class="bg-1 border rounded-5 p-4">.bg-1</div>
@@ -2918,31 +3020,37 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </div>
     <p><a class="visually-hidden-focusable" href="#bootstrap-demo">Skip to the demo start</a> Focus the previous link with the keyboard to reveal it.</p>
   </section>
-</div><h2 id="chulapa2" aria-label="chulapa2 components">chulapa2 components<a href="#chulapa2" class="chulapa-heading-anchor" title="Permalink to chulapa2 components"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to chulapa2 components</span></a></h2><h3 id="image-gallery" aria-label="Image gallery">Image gallery<a href="#image-gallery" class="chulapa-heading-anchor" title="Permalink to Image gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image gallery</span></a></h3>
+</div>
+
+<h2 id="chulapa2" aria-label="chulapa2 components">chulapa2 components<a href="#chulapa2" class="chulapa-heading-anchor" title="Permalink to chulapa2 components"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to chulapa2 components</span></a></h2>
+
+<h3 id="image-gallery" aria-label="Image gallery">Image gallery<a href="#image-gallery" class="chulapa-heading-anchor" title="Permalink to Image gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image gallery</span></a></h3>
 <p>Open any image to try PhotoSwipe.</p>
 <div class="chulapa-masonry my-5" data-photoswipe-gallery="masonry">
   <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" aria-label="Open image 1">
-    <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+    <img class="chulapa-masonry-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
   </a>
   <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" aria-label="Open image 2">
-    <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+    <img class="chulapa-masonry-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
   </a>
   <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" aria-label="Open image 3">
-    <img class="d-block w-100 rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
+    <img class="chulapa-masonry-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
   </a>
-</div><h3 id="image-carousel" aria-label="Image carousel">Image carousel<a href="#image-carousel" class="chulapa-heading-anchor" title="Permalink to Image carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image carousel</span></a></h3>
+</div>
+
+<h3 id="image-carousel" aria-label="Image carousel">Image carousel<a href="#image-carousel" class="chulapa-heading-anchor" title="Permalink to Image carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Image carousel</span></a></h3>
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="false" data-photoswipe-gallery="carousel">
   <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
       <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" aria-label="Open image 1">
-        <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
+        <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
       </a>
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 3">
       <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" aria-label="Open image 2">
-        <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
+        <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
       </a>
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 3">
       <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" aria-label="Open image 3">
-        <img class="d-block object-fit-cover rounded-5" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
+        <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
       </a>
     </div>
   </div>
@@ -2955,12 +3063,16 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     </div>
     <button class="btn-icon" type="button" data-bs-target="#chulapa-carousel-173" data-bs-slide="next" aria-label="Next image"><span class="carousel-icon-next" aria-hidden="true"></span></button>
   </div>
-</div><h3 id="video-preview" aria-label="Video">Video<a href="#video-preview" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h3>
+</div>
+
+<h3 id="video-preview" aria-label="Video">Video<a href="#video-preview" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h3>
 <div class="my-5" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
   <meta itemprop="name" content="Menorca - Isla Bonita" />
   <link itemprop="thumbnailUrl" href="https://i.ytimg.com/vi/1hXYuWTWVww/hqdefault.jpg" />
   <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
-</div><h3 id="spotify-embeds" aria-label="Spotify embeds">Spotify embeds<a href="#spotify-embeds" class="chulapa-heading-anchor" title="Permalink to Spotify embeds"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify embeds</span></a></h3>
+</div>
+
+<h3 id="spotify-embeds" aria-label="Spotify embeds">Spotify embeds<a href="#spotify-embeds" class="chulapa-heading-anchor" title="Permalink to Spotify embeds"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify embeds</span></a></h3>
 <div class="bs-component">
   <iframe class="chulapa-spotify d-block w-100 rounded-5 border-0 my-5" src="https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
 <p class="visually-hidden-focusable"><a href="https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs">Open Belief by John Mayer on Spotify</a></p>
@@ -2968,7 +3080,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
 <p class="visually-hidden-focusable"><a href="https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s">Open Unknown Pleasures by Joy Division on Spotify</a></p>
   <iframe class="chulapa-spotify d-block w-100 rounded-5 border-0 my-5" src="https://open.spotify.com/embed/playlist/5tr0xVMrZnw7PLC9Kpkr3E" title="One World playlist on Spotify" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
 <p class="visually-hidden-focusable"><a href="https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E">Open One World playlist on Spotify</a></p>
-</div><h3 id="leaflet-map" aria-label="Leaflet map">Leaflet map<a href="#leaflet-map" class="chulapa-heading-anchor" title="Permalink to Leaflet map"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Leaflet map</span></a></h3>
+</div>
+
+<h3 id="leaflet-map" aria-label="Leaflet map">Leaflet map<a href="#leaflet-map" class="chulapa-heading-anchor" title="Permalink to Leaflet map"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Leaflet map</span></a></h3>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
 
 <div id="skin-leaflet-map" class="leaflet-container my-3" style="height: 22rem" role="region" aria-label="Leaflet map" hidden=""></div>
@@ -2992,7 +3106,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
     });
     tiles.addTo(map);
   });
-</script><h3 id="mermaid-examples" aria-label="Mermaid examples">Mermaid examples<a href="#mermaid-examples" class="chulapa-heading-anchor" title="Permalink to Mermaid examples"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid examples</span></a></h3>
+</script>
+
+<h3 id="mermaid-examples" aria-label="Mermaid examples">Mermaid examples<a href="#mermaid-examples" class="chulapa-heading-anchor" title="Permalink to Mermaid examples"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid examples</span></a></h3>
 
 <p>Simple example</p>
 
@@ -3042,7 +3158,9 @@ guarantee accessible contrast for every component or your custom colors.</p><h2 
       Module-&gt;&gt;Browser: Keep source code visible
     end
   end
-</code></pre><h3 id="footnotes" aria-label="Footnotes">Footnotes<a href="#footnotes" class="chulapa-heading-anchor" title="Permalink to Footnotes"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Footnotes</span></a></h3>
+</code></pre>
+
+<h3 id="footnotes" aria-label="Footnotes">Footnotes<a href="#footnotes" class="chulapa-heading-anchor" title="Permalink to Footnotes"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Footnotes</span></a></h3>
 
 <p>Follow the note number, then use the return link to get back to this sentence.<sup id="fnref:skin-preview"><a href="#fn:skin-preview" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
 
@@ -3109,74 +3227,50 @@ post features such as author profiles, citations and equations.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/skeeblu.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/skeeblu">Skeeblu</a></p>
                     <p class="card-text small mb-0">A big, blue sky and no clouds in sight</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-20T00:00:00+01:00">February 20, 2025</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/mickie.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/mickie">Mickie</a></p>
                     <p class="card-text small mb-0">Like a precocious child that doesn’t go away</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-16T00:00:00+01:00">February 16, 2025</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/electro.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/electro">Electro</a></p>
                     <p class="card-text small mb-0">The intense, saturated blue theme with rounded buttons</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-14T00:00:00+01:00">February 14, 2025</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/minco.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/minco">Minco</a></p>
                     <p class="card-text small mb-0">Unique and stylish with a readable font</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-11T00:00:00+01:00">February 11, 2025</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/monotone.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/monotone">Monotone</a></p>
                     <p class="card-text small mb-0">Resigned to the monotony of one color</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-10T00:00:00+01:00">February 10, 2025</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/wandoo.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/wandoo">Wandoo</a></p>
                     <p class="card-text small mb-0">A pleasant theme with red primary color</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-03-07T00:00:00+01:00">March 07, 2020</time>
                   </div>
                 </div>
               </li>
@@ -3194,74 +3288,50 @@ post features such as author profiles, citations and equations.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/deeply.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/deeply">Deeply</a></p>
-                    <p class="card-text small mb-0">A dark background theme with bold contrasting colors</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2015-03-04T00:00:00+01:00">March 04, 2015</time>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/universal">Universal</a></p>
+                    <p class="card-text small mb-0">Clean &amp; Stylish</p>
                   </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/graymor.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/twitter-lights-out">Twitter Lights Out</a></p>
+                    <p class="card-text small mb-0">Lights off, dream on</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/mickie">Mickie</a></p>
+                    <p class="card-text small mb-0">Like a precocious child that doesn’t go away</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/journal">Journal</a></p>
+                    <p class="card-text small mb-0">Crisp like a new sheet of paper</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/graymor">Graymor</a></p>
                     <p class="card-text small mb-0">Square corners with shades of gray and sea green</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-03-07T00:00:00+01:00">March 07, 2020</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/focal.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/focal">Focal</a></p>
-                    <p class="card-text small mb-0">Stay focus</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-20T00:00:00+01:00">February 20, 2025</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/hootstrap.png" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/hootstrap">Hootstrap</a></p>
-                    <p class="card-text small mb-0">It’s a hootin, hollarin ho-down y’all!</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2015-03-04T00:00:00+01:00">March 04, 2015</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/chulapa.png" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/chulapa"><span class="chulapa">Chulapa</span><small style="font-size:50%; color:#687864;"> skin</small></a></p>
-                    <p class="card-text small mb-0">Get lost in Madrid</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-05-15T00:00:00+02:00">May 15, 2019</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/minco.png" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/minco">Minco</a></p>
-                    <p class="card-text small mb-0">Unique and stylish with a readable font</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2025-02-11T00:00:00+01:00">February 11, 2025</time>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/skins/deeply">Deeply</a></p>
+                    <p class="card-text small mb-0">A dark background theme with bold contrasting colors</p>
                   </div>
                 </div>
               </li>

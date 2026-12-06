@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/37-algolia-search" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -260,7 +260,9 @@ an account or index-upload workflow, use <a href="./12-fusejs-search">local sear
 and no longer maintained by Algolia. Check its compatibility with your build
 before adopting it; keep an existing working setup while testing changes.</p>
 
-<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p><h2 id="configure-browser-search" aria-label="Configure browser search">Configure browser search<a href="#configure-browser-search" class="chulapa-heading-anchor" title="Permalink to Configure browser search"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure browser search</span></a></h2>
+<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p>
+
+<h2 id="configure-browser-search" aria-label="Configure browser search">Configure browser search<a href="#configure-browser-search" class="chulapa-heading-anchor" title="Permalink to Configure browser search"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Configure browser search</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing mappings, or add each once if absent.
 Replace the three example values with your account’s values:</p>
@@ -298,7 +300,9 @@ if absent, create <code class="language-plaintext highlighter-rouge">search.md</
 
 <p>Match <code class="language-plaintext highlighter-rouge">permalink</code> to <code class="language-plaintext highlighter-rouge">search.landing_page</code> without adding <code class="language-plaintext highlighter-rouge">baseurl</code>. Keep only
 one output page at that address. Selecting Algolia does not create the page or
-upload an index.</p><h2 id="upload-the-index" aria-label="Upload the index">Upload the index<a href="#upload-the-index" class="chulapa-heading-anchor" title="Permalink to Upload the index"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload the index</span></a></h2>
+upload an index.</p>
+
+<h2 id="upload-the-index" aria-label="Upload the index">Upload the index<a href="#upload-the-index" class="chulapa-heading-anchor" title="Permalink to Upload the index"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Upload the index</span></a></h2>
 
 <p>In the site’s <code class="language-plaintext highlighter-rouge">Gemfile</code>, add this gem inside the existing <code class="language-plaintext highlighter-rouge">:jekyll_plugins</code>
 group if it is missing; preserve the other gems. If the group does not exist,
@@ -356,7 +360,9 @@ adapt its branch triggers, Ruby version and <code class="language-plaintext high
 uses <code class="language-plaintext highlighter-rouge">docs</code>, while a site at the repository root uses <code class="language-plaintext highlighter-rouge">.</code>. Add the
 <code class="language-plaintext highlighter-rouge">ALGOLIA_API_KEY</code> repository secret before running it. Installing the theme
 does not copy or enable this workflow. Choose this action or the upload step
-above rather than running both upload methods.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+above rather than running both upload methods.</p>
+
+<h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch. Confirm that the publishing workflow and index
 upload both succeed. In Algolia, verify that the expected index contains records
@@ -418,8 +424,7 @@ visit the search address directly or <a href="./10-edit-menu">configure your men
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/65-search-visibility">Keep an auxiliary page out of search results</a></p>
                     <p class="card-text small mb-0">Configure external indexing, sitemap entries and local search separately</p>
@@ -427,8 +432,7 @@ visit the search address directly or <a href="./10-edit-menu">configure your men
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/36-google-search">Enable Google Custom Search</a></p>
                     <p class="card-text small mb-0">Connect an existing Google search engine to your site</p>
@@ -436,8 +440,7 @@ visit the search address directly or <a href="./10-edit-menu">configure your men
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/35-simplesearch-search">Enable Simple-Jekyll-Search search</a></p>
                     <p class="card-text small mb-0">Configure local search on an existing site</p>
@@ -445,8 +448,7 @@ visit the search address directly or <a href="./10-edit-menu">configure your men
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/34-lunr-search">Enable Lunr.js search</a></p>
                     <p class="card-text small mb-0">Configure local search on an existing site</p>
@@ -454,8 +456,7 @@ visit the search address directly or <a href="./10-edit-menu">configure your men
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/12-fusejs-search">Enable local search</a></p>
                     <p class="card-text small mb-0">Add a search page to an existing site</p>

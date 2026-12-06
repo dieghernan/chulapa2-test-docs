@@ -248,7 +248,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -257,9 +257,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -267,11 +267,11 @@
     <main class="h-feed" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/tags" hidden></a>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -358,11 +358,19 @@
   </a>
 </nav>
 <section class="chulapa-cloudtag pt-12" id="news">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>news</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>news</h2>
     <span class="badge theme-primary">5</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
       <p class="mb-1 p-summary">Reading series, copyable citations, callouts and more ways to subscribe</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time></span>
@@ -370,11 +378,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
       <p class="mb-1 p-summary">Dark mode, diagrams, galleries and new starter examples</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-22T00:00:00+02:00">October 22, 2026</time></span>
@@ -382,11 +397,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
       <p class="mb-1 p-summary">New looks, more search options and better metadata</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time></span>
@@ -394,11 +416,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot">Ask <span class="chulapa">Chulapa</span></a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot">Ask <span class="chulapa">Chulapa</span></a></h3>
       <p class="mb-1 p-summary">A new way to explore the documentation</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time></span>
@@ -406,11 +435,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/ask-chulapa.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/ask-chulapa.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
       <p class="mb-1 p-summary">Why I built a Jekyll theme for my GitHub Pages sites</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2020-05-15T00:00:00+02:00">May 15, 2020</time></span>
@@ -418,7 +454,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -426,11 +462,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="jekyll">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>jekyll</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>jekyll</h2>
     <span class="badge theme-primary">4</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
       <p class="mb-1 p-summary">Reading series, copyable citations, callouts and more ways to subscribe</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time></span>
@@ -438,11 +482,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
       <p class="mb-1 p-summary">Dark mode, diagrams, galleries and new starter examples</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-22T00:00:00+02:00">October 22, 2026</time></span>
@@ -450,11 +501,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
       <p class="mb-1 p-summary">New looks, more search options and better metadata</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time></span>
@@ -462,11 +520,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
       <p class="mb-1 p-summary">Why I built a Jekyll theme for my GitHub Pages sites</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2020-05-15T00:00:00+02:00">May 15, 2020</time></span>
@@ -474,7 +539,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -482,11 +547,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="release">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>release</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>release</h2>
     <span class="badge theme-primary">3</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h3>
       <p class="mb-1 p-summary">Reading series, copyable citations, callouts and more ways to subscribe</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time></span>
@@ -494,11 +567,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h3>
       <p class="mb-1 p-summary">Dark mode, diagrams, galleries and new starter examples</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-22T00:00:00+02:00">October 22, 2026</time></span>
@@ -506,11 +586,18 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></h3>
       <p class="mb-1 p-summary">New looks, more search options and better metadata</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time></span>
@@ -518,7 +605,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -526,11 +613,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="madrid">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>madrid</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>madrid</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h3>
       <p class="mb-1 p-summary">From Madrid’s ceramic street signs to a typeface, a Jekyll theme and a blog</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time></span>
@@ -538,7 +633,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/why-chulapa.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/why-chulapa.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -546,11 +641,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="typography">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>typography</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>typography</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h3>
       <p class="mb-1 p-summary">From Madrid’s ceramic street signs to a typeface, a Jekyll theme and a blog</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time></span>
@@ -558,7 +661,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/why-chulapa.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/why-chulapa.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -566,11 +669,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="layout-default">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>layout-default</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>layout-default</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -578,7 +688,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -586,11 +696,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="header-post">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>header-post</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>header-post</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -598,7 +715,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -606,11 +723,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="social-links">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>social-links</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>social-links</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -618,7 +742,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -626,11 +750,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="%tags">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>tags</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>tags</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -638,7 +769,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -646,11 +777,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="categories">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>categories</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>categories</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -658,7 +796,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -666,11 +804,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="mermaid">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>mermaid</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>mermaid</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -678,7 +823,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -686,11 +831,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="diagrams">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>diagrams</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>diagrams</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -698,7 +850,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -706,11 +858,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="markdown">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>markdown</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>markdown</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -718,7 +877,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -726,11 +885,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="math">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>math</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>math</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -738,7 +904,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -746,11 +912,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="galleries">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>galleries</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>galleries</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -758,7 +931,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -766,11 +939,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="photoswipe">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>photoswipe</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>photoswipe</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -778,7 +958,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -786,11 +966,18 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="video">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>video</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>video</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h3>
       <p class="mb-1 p-summary">Post features and media in <span class="chulapa">Chulapa</span></p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-11-14T00:00:00+01:00">November 14, 2026</time></span>
@@ -798,7 +985,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -806,11 +993,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="ai">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>ai</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>ai</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot">Ask <span class="chulapa">Chulapa</span></a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot">Ask <span class="chulapa">Chulapa</span></a></h3>
       <p class="mb-1 p-summary">A new way to explore the documentation</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time></span>
@@ -818,7 +1013,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_building-a-documentation-chatbot" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/ask-chulapa.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/ask-chulapa.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -826,11 +1021,19 @@
   </div>
 </section>
 <section class="chulapa-cloudtag pt-12" id="bootstrap">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>bootstrap</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-tag-fill me-2" aria-hidden="true"></i>bootstrap</h2>
     <span class="badge theme-primary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></h3>
       <p class="mb-1 p-summary">Why I built a Jekyll theme for my GitHub Pages sites</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2020-05-15T00:00:00+02:00">May 15, 2020</time></span>
@@ -838,7 +1041,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">

@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-site-content" }
+            ],
             "inLanguage": "en-US",
             "name": "Add a table of contents inside an article",
             "description": "Use this guide for an existing post or page rendered with kramdown. It adds an index of heading links where you place it in the article’s text.",
@@ -217,7 +220,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -226,9 +229,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -237,11 +240,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -274,7 +277,9 @@ index of heading links where you place it in the article’s text.</p>
 
 <p class="callout-note"><strong>The two TOCs have different settings.</strong> This task uses Markdown’s <code class="language-plaintext highlighter-rouge">{:toc}</code>
 marker; the layout’s automatic TOC uses <code class="language-plaintext highlighter-rouge">show_toc</code>, <code class="language-plaintext highlighter-rouge">h_min</code> and <code class="language-plaintext highlighter-rouge">h_max</code>. Both
-exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p><h2 id="insert-the-marker" aria-label="Insert the marker">Insert the marker<a href="#insert-the-marker" class="chulapa-heading-anchor" title="Permalink to Insert the marker"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the marker</span></a></h2>
+exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p>
+
+<h2 id="insert-the-marker" aria-label="Insert the marker">Insert the marker<a href="#insert-the-marker" class="chulapa-heading-anchor" title="Permalink to Insert the marker"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the marker</span></a></h2>
 
 <p>Edit the article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Keep its existing front matter (the settings
 between <code class="language-plaintext highlighter-rouge">---</code> lines). In the content below it, at the position where you want
@@ -300,7 +305,9 @@ attribute immediately below that heading:</p>
 
 <p>The <code class="language-plaintext highlighter-rouge">.no_toc</code> class also excludes this heading from the theme’s automatic TOC
 when <code class="language-plaintext highlighter-rouge">show_toc</code> or <code class="language-plaintext highlighter-rouge">show_sidetoc</code> is enabled. It is not an exclusion for only
-one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed" aria-label="Limit the heading levels when needed">Limit the heading levels when needed<a href="#limit-the-heading-levels-when-needed" class="chulapa-heading-anchor" title="Permalink to Limit the heading levels when needed"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Limit the heading levels when needed</span></a></h2>
+one of the two indexes.</p>
+
+<h2 id="limit-the-heading-levels-when-needed" aria-label="Limit the heading levels when needed">Limit the heading levels when needed<a href="#limit-the-heading-levels-when-needed" class="chulapa-heading-anchor" title="Permalink to Limit the heading levels when needed"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Limit the heading levels when needed</span></a></h2>
 
 <p>To list only levels 2 through 6, edit the existing <code class="language-plaintext highlighter-rouge">kramdown</code> mapping in
 <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving its parser and other settings. Add or update
@@ -312,7 +319,9 @@ one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed" aria-la
 
 <p>This setting affects kramdown content indexes across the site, not just this
 article. It does not change the theme’s automatic TOC. Skip this edit if your
-current heading range already suits your articles.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+current heading range already suits your articles.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Commit the article and any configuration edit on the publishing branch. Wait
 for <strong>Actions</strong> to succeed, then open the published article. For a local preview,
@@ -380,8 +389,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/markdown-cheatsheet">Markdown cheatsheet</a></p>
                     <p class="card-text small mb-0">Syntax specimens and rendered output</p>
@@ -389,8 +397,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></p>
                     <p class="card-text small mb-0">Translate month and weekday names in your content</p>
@@ -398,8 +405,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></p>
                     <p class="card-text small mb-0">Link a source note from a sentence in your text</p>
@@ -407,8 +413,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/49-add-alert">Add an information or warning box</a></p>
                     <p class="card-text small mb-0">Highlight a short message in an existing article</p>
@@ -416,8 +421,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/33-add-diagram">Add a Mermaid diagram</a></p>
                     <p class="card-text small mb-0">Render an accessible flowchart in a post or page</p>
@@ -425,8 +429,7 @@ for specimens and <a href="./42-unpublished-changes">publishing checks</a> for o
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>

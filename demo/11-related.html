@@ -192,7 +192,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -201,9 +201,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -211,7 +211,7 @@
     <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/11-related" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
-<data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
+      <data class="dt-published" value="2022-12-01T00:00:00+01:00" hidden></data>
       <header class="chulapa-header text-start">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -336,72 +336,48 @@ See <a href="/chulapa2-test-docs/docs/04-layouts#options">the layout options</a>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/12-related-random">Related and Random</a></p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
                   </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></p>
                     <p class="card-text small mb-0">Flowcharts and sequence diagrams from Markdown</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2022-12-01T00:00:00+01:00">December 01, 2022</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/03-postheader">Post header</a></p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-01T00:00:00+01:00">January 01, 2020</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/07-guestauthor-no-avatar">Guest author</a></p>
                     <p class="card-text small mb-0">But no location or image</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-03-01T00:00:00+01:00">March 01, 2020</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/06-guestauthor">A guest author</a></p>
                     <p class="card-text small mb-0">And with a new project</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-02-29T00:00:00+01:00">February 29, 2020</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/05-landinghero">Landing page</a></p>
                     <p class="card-text small mb-0">First impression is the last impression</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-01-04T00:00:00+01:00">January 04, 2020</time>
                   </div>
                 </div>
               </li>

@@ -192,7 +192,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -201,9 +201,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -212,11 +212,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/starter-project" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -262,7 +262,9 @@ it is not the standalone example’s home page. The full folder includes its own
 <code class="language-plaintext highlighter-rouge">Gemfile</code> and <code class="language-plaintext highlighter-rouge">_config.yml</code>, with no publishing workflow.</p>
 
 <p>For preparation, preview and publication, follow
-<a href="../docs/09-run-starter">Run and publish a starter example</a>.</p><h2 id="home-page-header" aria-label="Home-page header">Home-page header<a href="#home-page-header" class="chulapa-heading-anchor" title="Permalink to Home-page header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page header</span></a></h2>
+<a href="../docs/09-run-starter">Run and publish a starter example</a>.</p>
+
+<h2 id="home-page-header" aria-label="Home-page header">Home-page header<a href="#home-page-header" class="chulapa-heading-anchor" title="Permalink to Home-page header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page header</span></a></h2>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
 <span class="na">layout</span><span class="pi">:</span> <span class="s">landingpage</span>
@@ -282,22 +284,32 @@ it is not the standalone example’s home page. The full folder includes its own
 <p>The source above is the standalone site’s <code class="language-plaintext highlighter-rouge">index.md</code>, so its button targets the
 home-page section. This documentation demo uses
 <code class="language-plaintext highlighter-rouge">/demo/starter-project#getting-started</code> for its own button to reach the same
-sample section without leaving the demo.</p><h2 id="home-page-content" aria-label="Home-page content">Home-page content<a href="#home-page-content" class="chulapa-heading-anchor" title="Permalink to Home-page content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page content</span></a></h2>
+sample section without leaving the demo.</p>
+
+<h2 id="home-page-content" aria-label="Home-page content">Home-page content<a href="#home-page-content" class="chulapa-heading-anchor" title="Permalink to Home-page content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Home-page content</span></a></h2>
 
 <p>The sections below are sample copy for the fictional project. The <strong>Get started</strong>
 button jumps to that sample section; use the <a href="../docs/09-run-starter">starter setup guide</a>
-to prepare the website itself.</p><h2 id="what-you-can-build" aria-label="What you can build">What you can build<a href="#what-you-can-build" class="chulapa-heading-anchor" title="Permalink to What you can build"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What you can build</span></a></h2>
+to prepare the website itself.</p>
+
+<h2 id="what-you-can-build" aria-label="What you can build">What you can build<a href="#what-you-can-build" class="chulapa-heading-anchor" title="Permalink to What you can build"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What you can build</span></a></h2>
 
 <p>Describe a concrete task that your project makes easier. Include an example
-of the result and who it is for.</p><h2 id="getting-started" aria-label="Getting started">Getting started<a href="#getting-started" class="chulapa-heading-anchor" title="Permalink to Getting started"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Getting started</span></a></h2>
+of the result and who it is for.</p>
+
+<h2 id="getting-started" aria-label="Getting started">Getting started<a href="#getting-started" class="chulapa-heading-anchor" title="Permalink to Getting started"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Getting started</span></a></h2>
 
 <ol>
   <li>Download or install the project using your own installation instructions.</li>
   <li>Run the smallest useful example.</li>
   <li>Link to your project’s documentation and support channels.</li>
-</ol><h2 id="contributing" aria-label="Contributing">Contributing<a href="#contributing" class="chulapa-heading-anchor" title="Permalink to Contributing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Contributing</span></a></h2>
+</ol>
 
-<p>Replace the source-code URL above and explain how people can contribute.</p><h2 id="site-configuration" aria-label="Site configuration">Site configuration<a href="#site-configuration" class="chulapa-heading-anchor" title="Permalink to Site configuration"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration</span></a></h2>
+<h2 id="contributing" aria-label="Contributing">Contributing<a href="#contributing" class="chulapa-heading-anchor" title="Permalink to Contributing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Contributing</span></a></h2>
+
+<p>Replace the source-code URL above and explain how people can contribute.</p>
+
+<h2 id="site-configuration" aria-label="Site configuration">Site configuration<a href="#site-configuration" class="chulapa-heading-anchor" title="Permalink to Site configuration"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Site configuration</span></a></h2>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Edit title, description, repository, url and baseurl before publishing.</span>
 <span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa</span>

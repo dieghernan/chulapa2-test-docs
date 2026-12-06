@@ -193,7 +193,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -202,9 +202,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -213,13 +213,13 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero chulapa-splash d-flex align-items-center position-relative z-0 chulapa-hero-photo">
-        <img class="position-absolute top-0 start-0 z-n1 d-block w-100 h-100 object-fit-cover" src="https://images.unsplash.com/photo-1545290614-5ceedf604139?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=60"
+        <img class="chulapa-hero-img" src="https://images.unsplash.com/photo-1545290614-5ceedf604139?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=60"
              alt="">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -252,7 +252,8 @@
   <p class="mt-3">Already have a Jekyll site? <a href="/chulapa2-test-docs/docs/07-migration">Follow the migration guide</a>.</p>
   <p><a href="/chulapa2-test-docs/docs#how-to-guides">Complete a task</a> or <a href="/chulapa2-test-docs/docs#reference">look up a setting</a>.</p>
 </div>
-<section class="text-left my-5" aria-labelledby="starter-heading"><h2 id="starter-heading" class="text-center mb-4" aria-label="What would you like to build?">What would you like to build?<a href="#starter-heading" class="chulapa-heading-anchor" title="Permalink to What would you like to build?"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What would you like to build?</span></a></h2>
+<section class="text-left my-5" aria-labelledby="starter-heading">
+  <h2 id="starter-heading" class="text-center mb-4" aria-label="What would you like to build?">What would you like to build?<a href="#starter-heading" class="chulapa-heading-anchor" title="Permalink to What would you like to build?"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What would you like to build?</span></a></h2>
   <div class="row row-cols-1 row-cols-md-2">
     
     
@@ -260,7 +261,8 @@
     
     <div class="col mb-4">
       <article class="card h-100">
-        <div class="card-body d-flex flex-column"><h3 class="card-title h4">Personal blog</h3>
+        <div class="card-body d-flex flex-column">
+          <h3 class="card-title h4">Personal blog</h3>
           <p class="card-text">A journal with recent stories.</p>
           
           <a class="btn btn-outline-primary mt-auto align-self-start" href="/chulapa2-test-docs/demo/starter-personal-blog" aria-label="Explore example: personal blog">Explore example</a>
@@ -270,7 +272,8 @@
     
     <div class="col mb-4">
       <article class="card h-100">
-        <div class="card-body d-flex flex-column"><h3 class="card-title h4">Technical blog</h3>
+        <div class="card-body d-flex flex-column">
+          <h3 class="card-title h4">Technical blog</h3>
           <p class="card-text">Code examples, diagrams and equations.</p>
           
           <a class="btn btn-outline-primary mt-auto align-self-start" href="/chulapa2-test-docs/demo/starter-technical-blog" aria-label="Explore example: technical blog">Explore example</a>
@@ -280,7 +283,8 @@
     
     <div class="col mb-4">
       <article class="card h-100">
-        <div class="card-body d-flex flex-column"><h3 class="card-title h4">Portfolio</h3>
+        <div class="card-body d-flex flex-column">
+          <h3 class="card-title h4">Portfolio</h3>
           <p class="card-text">A collection of projects and the work behind them.</p>
           
           <a class="btn btn-outline-primary mt-auto align-self-start" href="/chulapa2-test-docs/demo/starter-portfolio" aria-label="Explore example: portfolio">Explore example</a>
@@ -290,7 +294,8 @@
     
     <div class="col mb-4">
       <article class="card h-100">
-        <div class="card-body d-flex flex-column"><h3 class="card-title h4">Project</h3>
+        <div class="card-body d-flex flex-column">
+          <h3 class="card-title h4">Project</h3>
           <p class="card-text">A landing page with source and setup links.</p>
           
           <a class="btn btn-outline-primary mt-auto align-self-start" href="/chulapa2-test-docs/demo/starter-project" aria-label="Explore example: project">Explore example</a>
@@ -306,26 +311,31 @@
 </section>
 <div class="text-center my-4 py-5 px-3 bg-secondary border border-primary rounded-lg chulapa-overlay-img"  style="
 background-image: url(https://dieghernan.github.io/chulapa/assets/img/iconbanner/github.svg)">
- <p><i class="fas fa-rocket fa-3x" aria-hidden="true"></i></p><h2 class="font-weight-light py-3">Easy to install</h2>
+ <p><i class="fas fa-rocket fa-3x" aria-hidden="true"></i></p>
+ <h2 class="font-weight-light py-3">Easy to install</h2>
  <p class="lead font-weight-light py-2">Publish from the GitHub template without installing anything locally. For an existing site, <a href="/chulapa2-test-docs/docs/01-install">choose an installation method</a>.</p>
 </div>
 <div class="text-center my-4 py-5 px-3 bg-secondary border border-primary rounded-lg chulapa-overlay-img" style="background-repeat: repeat;
 background-size: auto;
 background-image: url(https://dieghernan.github.io/chulapa/assets/img/iconbanner/banner.svg)">
- <p><i class="fas fa-code fa-3x" aria-hidden="true"></i></p><h2 class="font-weight-light  py-3">First-class features</h2>
+ <p><i class="fas fa-code fa-3x" aria-hidden="true"></i></p>
+ <h2 class="font-weight-light  py-3">First-class features</h2>
  <p class="lead font-weight-light py-2">Add search, comments, galleries, video and mathematical notation when your site needs them.</p>
 </div>
 <div class="text-center my-4 py-5 px-3 bg-secondary border border-primary rounded-lg chulapa-overlay-img"  style="background-image: url(https://dieghernan.github.io/chulapa/assets/img/iconbanner/bolt.svg)">
- <p><i class="fa-brands fa-searchengin fa-3x" aria-hidden="true"></i></p><h2 class="font-weight-light py-3">Check your published site</h2>
+ <p><i class="fa-brands fa-searchengin fa-3x" aria-hidden="true"></i></p>
+ <h2 class="font-weight-light py-3">Check your published site</h2>
  <p class="lead font-weight-light py-2">Performance depends on your content, images and integrations. Follow the <a href="/chulapa2-test-docs/docs/06-accessibility-performance">accessibility and performance checks</a> on your own site.</p>
 </div>
 <div class="text-center my-4 py-5 px-3 bg-secondary border border-primary rounded-lg chulapa-overlay-img"  style="
 background-image: url(https://dieghernan.github.io/chulapa/assets/img/iconbanner/palette.svg)">
- <p><i class="fas fa-cogs fa-3x" aria-hidden="true"></i></p><h2 class="font-weight-light py-3">One theme, a thousand looks</h2>
+ <p><i class="fas fa-cogs fa-3x" aria-hidden="true"></i></p>
+ <h2 class="font-weight-light py-3">One theme, a thousand looks</h2>
  <p class="lead font-weight-light py-2"><a href="/chulapa2-test-docs/docs/22-choose-skin">Choose a skin</a>, <a href="/chulapa2-test-docs/docs/23-change-color">change a color</a> or explore the <span class="chulapa">Chulapa</span> <a href="/chulapa2-test-docs/docs/27-autothemer">Autothemer</a>.</p>
 </div>
 <div class="text-center my-4 py-5 px-3 bg-secondary border border-primary rounded-lg chulapa-overlay-img"  style="background-image: url(https://dieghernan.github.io/chulapa/assets/img/iconbanner/th.svg)">
- <p><i class="fas fa-puzzle-piece fa-3x" aria-hidden="true"></i></p><h2 class="font-weight-light py-3">Layouts for everything</h2>
+ <p><i class="fas fa-puzzle-piece fa-3x" aria-hidden="true"></i></p>
+ <h2 class="font-weight-light py-3">Layouts for everything</h2>
  <p class="lead font-weight-light py-2">Blogs, portfolios, projects, archives, image galleries... Use our collection of built-in layouts with lots of additional components</p>
 </div>
 </div>

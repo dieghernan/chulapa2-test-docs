@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/57-jekyll-feed",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/57-jekyll-feed",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-publishing" }
+            ],
             "inLanguage": "en-US",
             "name": "Keep a jekyll-feed subscription address",
             "description": "Use this guide when your existing site uses jekyll-feed, especially if readers already subscribe to /feed.xml. If you only need a new subscription feed, use the built-in feeds without another plugin.",
@@ -209,7 +212,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -218,9 +221,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -229,11 +232,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/57-jekyll-feed" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -263,7 +266,9 @@
             <div class="e-content">
               <p>Use this guide when your existing site uses <code class="language-plaintext highlighter-rouge">jekyll-feed</code>, especially if readers
 already subscribe to <code class="language-plaintext highlighter-rouge">/feed.xml</code>. If you only need a new subscription feed, use
-<a href="./56-publish-feeds">the built-in feeds</a> without another plugin.</p><h2 id="check-the-plugin-and-its-address" aria-label="Check the plugin and its address">Check the plugin and its address<a href="#check-the-plugin-and-its-address" class="chulapa-heading-anchor" title="Permalink to Check the plugin and its address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the plugin and its address</span></a></h2>
+<a href="./56-publish-feeds">the built-in feeds</a> without another plugin.</p>
+
+<h2 id="check-the-plugin-and-its-address" aria-label="Check the plugin and its address">Check the plugin and its address<a href="#check-the-plugin-and-its-address" class="chulapa-heading-anchor" title="Permalink to Check the plugin and its address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the plugin and its address</span></a></h2>
 
 <p>Keep your existing <code class="language-plaintext highlighter-rouge">jekyll-feed</code> dependency and plugin entry. If it is not yet
 installed but you need it, follow its <a href="https://github.com/jekyll/jekyll-feed#installation">installation guide</a>
@@ -283,7 +288,9 @@ use that path as a quick replacement or assume the last generated file is stable
 collision before publishing. This guide covers coexistence at separate URLs;
 it does not provide a switch to disable the theme’s feeds. Review existing
 local overrides and the plugin’s configuration rather than inventing a YAML
-flag or simply deleting a URL readers use.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+flag or simply deleting a URL readers use.</p>
+
+<h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch and wait for <strong>Actions</strong> to succeed. Open the
 existing subscription URL on the published site, including <code class="language-plaintext highlighter-rouge">baseurl</code> for a
@@ -344,8 +351,7 @@ to control it with the theme’s <code class="language-plaintext highlighter-rou
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/56-publish-feeds">Publish posts in the built-in feeds</a></p>
                     <p class="card-text small mb-0">Include articles and share a subscription address</p>

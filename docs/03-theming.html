@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -261,7 +261,9 @@ settings, read <a href="./26-appearance-precedence">How skins and overrides inte
 For custom Sass and the Codeply sandbox, use <a href="./28-custom-skin">Adapt a Sass skin</a>.</p>
 
 <p>Settings belong in <code class="language-plaintext highlighter-rouge">_config.yml</code> and compile into CSS during the build. Local
-preview needs a Jekyll restart after configuration changes.</p><h2 id="skins" aria-label="Skins">Skins<a href="#skins" class="chulapa-heading-anchor" title="Permalink to Skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Skins</span></a></h2>
+preview needs a Jekyll restart after configuration changes.</p>
+
+<h2 id="skins" aria-label="Skins">Skins<a href="#skins" class="chulapa-heading-anchor" title="Permalink to Skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Skins</span></a></h2>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -291,7 +293,9 @@ preview needs a Jekyll restart after configuration changes.</p><h2 id="skins" ar
 </table></div>
 
 <p>The <a href="../skins">skin catalog</a> provides the named previews. Its current-site
-preview is not a skin named <code class="language-plaintext highlighter-rouge">current</code>. Procedure: <a href="./22-choose-skin">Choose a skin</a>.</p><h3 id="optional-lightdark-selector" aria-label="Optional light/dark selector">Optional light/dark selector<a href="#optional-lightdark-selector" class="chulapa-heading-anchor" title="Permalink to Optional light/dark selector"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Optional light/dark selector</span></a></h3>
+preview is not a skin named <code class="language-plaintext highlighter-rouge">current</code>. Procedure: <a href="./22-choose-skin">Choose a skin</a>.</p>
+
+<h3 id="optional-lightdark-selector" aria-label="Optional light/dark selector">Optional light/dark selector<a href="#optional-lightdark-selector" class="chulapa-heading-anchor" title="Permalink to Optional light/dark selector"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Optional light/dark selector</span></a></h3>
 
 <p>In <strong>2.2.0</strong>, a separate <code class="language-plaintext highlighter-rouge">chulapa-skin-dark</code> mapping enables a
 Light/Dark/Auto dropdown in all navigation styles. It accepts the same <code class="language-plaintext highlighter-rouge">skin</code>,
@@ -301,7 +305,9 @@ settings have independent defaults. Without this mapping, or when all its fields
 are blank, switching is disabled.
 Light is the initial default and Auto follows the device preference. The browser
 remembers the visitor’s choice. Without JavaScript, the first skin remains
-available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-dark">setup and checks</a>.</p><h2 id="load-google-fonts" aria-label="Load Google Fonts">Load Google Fonts<a href="#load-google-fonts" class="chulapa-heading-anchor" title="Permalink to Load Google Fonts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Load Google Fonts</span></a></h2>
+available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-dark">setup and checks</a>.</p>
+
+<h2 id="load-google-fonts" aria-label="Load Google Fonts">Load Google Fonts<a href="#load-google-fonts" class="chulapa-heading-anchor" title="Permalink to Load Google Fonts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Load Google Fonts</span></a></h2>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -327,12 +333,16 @@ available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-d
 </table></div>
 
 <p>Loading a stylesheet does not apply its families. Other font providers use the
-existing custom-head hook. Procedure: <a href="./24-change-fonts">Change fonts</a>.</p><h2 id="code-highlighting" aria-label="Code highlighting">Code highlighting<a href="#code-highlighting" class="chulapa-heading-anchor" title="Permalink to Code highlighting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Code highlighting</span></a></h2>
+existing custom-head hook. Procedure: <a href="./24-change-fonts">Change fonts</a>.</p>
+
+<h2 id="code-highlighting" aria-label="Code highlighting">Code highlighting<a href="#code-highlighting" class="chulapa-heading-anchor" title="Permalink to Code highlighting"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Code highlighting</span></a></h2>
 
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.highlight</code> selects a highlighting stylesheet; its default is
 <code class="language-plaintext highlighter-rouge">default</code>. The setting selects appearance, while Rouge performs syntax
 highlighting. <a href="./syntax-highlighting">Style specimens</a> show the available styles.
-Procedure: <a href="./25-code-highlighting">Change code highlighting</a>.</p><h2 id="autothemer" aria-label="Autothemer">Autothemer<a href="#autothemer" class="chulapa-heading-anchor" title="Permalink to Autothemer"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Autothemer</span></a></h2>
+Procedure: <a href="./25-code-highlighting">Change code highlighting</a>.</p>
+
+<h2 id="autothemer" aria-label="Autothemer">Autothemer<a href="#autothemer" class="chulapa-heading-anchor" title="Permalink to Autothemer"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Autothemer</span></a></h2>
 
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.autothemer</code> enables the palette-generation step after skin and
 <code class="language-plaintext highlighter-rouge">vars</code> when set to the YAML boolean <code class="language-plaintext highlighter-rouge">true</code>; omit it or use <code class="language-plaintext highlighter-rouge">false</code> to disable
@@ -341,7 +351,9 @@ Bootstrap 4’s <code class="language-plaintext highlighter-rouge">#007bff</code
 
 <p>Existing skin and <code class="language-plaintext highlighter-rouge">vars</code> assignments remain in effect. Procedure:
 <a href="./27-autothemer">Enable Autothemer</a>. Rationale:
-<a href="./26-appearance-precedence">How skins and overrides interact</a>.</p><h2 id="variables" aria-label="Variables">Variables<a href="#variables" class="chulapa-heading-anchor" title="Permalink to Variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables</span></a></h2>
+<a href="./26-appearance-precedence">How skins and overrides interact</a>.</p>
+
+<h2 id="variables" aria-label="Variables">Variables<a href="#variables" class="chulapa-heading-anchor" title="Permalink to Variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Variables</span></a></h2>
 
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.vars</code> is a mapping of supported Bootstrap/theme Sass variable names
 to Sass expressions. Names omit the leading <code class="language-plaintext highlighter-rouge">$</code> and trailing <code class="language-plaintext highlighter-rouge">;</code>. Hex colors,
@@ -415,8 +427,7 @@ Custom CSS handles rules without exposed variables; see
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin">Adapt a Sass skin</a></p>
                     <p class="card-text small mb-0">Preview existing Sass assignments and apply them to your site</p>
@@ -424,8 +435,7 @@ Custom CSS handles rules without exposed variables; see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/variable-dictionary">Variables dictionary</a></p>
                     <p class="card-text small mb-0">Selected variable names, value types and constraints</p>
@@ -433,8 +443,7 @@ Custom CSS handles rules without exposed variables; see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/26-appearance-precedence">How skins and overrides interact</a></p>
                     <p class="card-text small mb-0">Understand which appearance settings take effect</p>
@@ -442,8 +451,7 @@ Custom CSS handles rules without exposed variables; see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/syntax-highlighting">Syntax highlighting reference</a></p>
                     <p class="card-text small mb-0">Available styles and rendered code specimens</p>
@@ -451,8 +459,7 @@ Custom CSS handles rules without exposed variables; see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
                     <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
@@ -460,8 +467,7 @@ Custom CSS handles rules without exposed variables; see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/27-autothemer">Enable Autothemer</a></p>
                     <p class="card-text small mb-0">Generate colors that your skin has not already assigned</p>

@@ -242,7 +242,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -251,9 +251,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -261,9 +261,9 @@
     <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" hidden>
-<data class="dt-published" value="2020-05-15T00:00:00+02:00" hidden></data>
+      <data class="dt-published" value="2020-05-15T00:00:00+02:00" hidden></data>
       <header class="chulapa-header text-start">
-        <img class="chulapa-header-banner d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
+        <img class="chulapa-header-banner" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
              alt="">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -317,7 +317,9 @@
           <article class="col-12 lg:col-8 py-5">
             <div class="e-content">
               <p>Welcome to <span class="chulapa">Chulapa</span>. This is another Jekyll theme
-that you can use for creating your site.</p><h2 id="motivation" aria-label="Motivation">Motivation<a href="#motivation" class="chulapa-heading-anchor" title="Permalink to Motivation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Motivation</span></a></h2>
+that you can use for creating your site.</p>
+
+<h2 id="motivation" aria-label="Motivation">Motivation<a href="#motivation" class="chulapa-heading-anchor" title="Permalink to Motivation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Motivation</span></a></h2>
 
 <p>In the last couple of years I created some tiny websites using GitHub Pages.
 However, I was not very happy with some of the thousands of Jekyll themes
@@ -330,7 +332,9 @@ available, since I didn’t find one that met all my requirements:</p>
   <li>Feed</li>
 </ul>
 
-<p>So, as a way to challenge myself, I decided to build this one from scratch. My main references were <a href="https://beautifuljekyll.com/">Beautiful Jekyll</a> and <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a>, that are two pretty good options, much more mature than this one and with hundreds of users. So, why not learn from them? There are pieces and components of these themes on this one.</p><h2 id="one-theme-a-thousand-looks" aria-label="One theme, a thousand looks">One theme, a thousand looks<a href="#one-theme-a-thousand-looks" class="chulapa-heading-anchor" title="Permalink to One theme, a thousand looks"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to One theme, a thousand looks</span></a></h2>
+<p>So, as a way to challenge myself, I decided to build this one from scratch. My main references were <a href="https://beautifuljekyll.com/">Beautiful Jekyll</a> and <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a>, that are two pretty good options, much more mature than this one and with hundreds of users. So, why not learn from them? There are pieces and components of these themes on this one.</p>
+
+<h2 id="one-theme-a-thousand-looks" aria-label="One theme, a thousand looks">One theme, a thousand looks<a href="#one-theme-a-thousand-looks" class="chulapa-heading-anchor" title="Permalink to One theme, a thousand looks"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to One theme, a thousand looks</span></a></h2>
 
 <p>Without prior knowledge of CSS, I taught myself about rules, specificities,
 flexboxes, etc. through implementing <strong>Bootstrap v4</strong> as the CSS base of <span class="chulapa">Chulapa</span>.</p>
@@ -341,7 +345,9 @@ the site without needing to write CSS or SCSS. On top of that, implementing
 Bootstrap themes from third parties is fast and reliable.</p>
 
 <p>The huge advantage is that, if you give it a go, you can use <span class="chulapa">Chulapa</span> in any site you want but still define a unique
-look to each of them. No one could notice that the theme is the same!</p><h2 id="next-steps" aria-label="Next steps">Next steps<a href="#next-steps" class="chulapa-heading-anchor" title="Permalink to Next steps"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Next steps</span></a></h2>
+look to each of them. No one could notice that the theme is the same!</p>
+
+<h2 id="next-steps" aria-label="Next steps">Next steps<a href="#next-steps" class="chulapa-heading-anchor" title="Permalink to Next steps"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Next steps</span></a></h2>
 
 <p>When this post was written in May 2020, <span class="chulapa">Chulapa</span> was still in development. Stable releases are now available; see the <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/01-install">installation guide</a> for setup instructions.</p>
 
@@ -382,38 +388,26 @@ look to each of them. No one could notice that the theme is the same!</p><h2 id=
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></p>
                     <p class="card-text small mb-0">Reading series, copyable citations, callouts and more ways to subscribe</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></p>
                     <p class="card-text small mb-0">Dark mode, diagrams, galleries and new starter examples</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-10-22T00:00:00+02:00">October 22, 2026</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></p>
                     <p class="card-text small mb-0">New looks, more search options and better metadata</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time>
                   </div>
                 </div>
               </li>

@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/54-add-icon",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/54-add-icon",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-site-content" }
+            ],
             "inLanguage": "en-US",
             "name": "Add a Font Awesome icon to an article",
             "description": "Use this guide on an existing site using the theme’s stylesheets. Font Awesome is already loaded; do not add another script or stylesheet to the article.",
@@ -217,7 +220,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -226,9 +229,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -237,11 +240,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/54-add-icon" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -270,7 +273,9 @@
           <article class="col-12 lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Use this guide on an existing site using the theme’s stylesheets. Font Awesome
-is already loaded; do not add another script or stylesheet to the article.</p><h2 id="insert-the-icon" aria-label="Insert the icon">Insert the icon<a href="#insert-the-icon" class="chulapa-heading-anchor" title="Permalink to Insert the icon"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the icon</span></a></h2>
+is already loaded; do not add another script or stylesheet to the article.</p>
+
+<h2 id="insert-the-icon" aria-label="Insert the icon">Insert the icon<a href="#insert-the-icon" class="chulapa-heading-anchor" title="Permalink to Insert the icon"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the icon</span></a></h2>
 
 <p>Edit a post or page’s <code class="language-plaintext highlighter-rouge">.md</code> file. Below its front matter (the settings between
 <code class="language-plaintext highlighter-rouge">---</code> lines), paste this complete example, keeping the surrounding text:</p>
@@ -287,7 +292,9 @@ accessible name with an icon alone.</p>
 <p>To choose another icon, use the <a href="https://fontawesome.com/search?ic=free">Font Awesome catalog</a>.
 Copy the classes for a free icon available in your configured version; a paid
 icon or a class from a different version may not display. Replace only the
-example’s classes and text, retaining <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> for decorative icons.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+example’s classes and text, retaining <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> for decorative icons.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Commit the article on the publishing branch, wait for <strong>Actions</strong> to succeed and
 open the published page. The GitHub Markdown preview does not establish that
@@ -346,8 +353,7 @@ Do not add duplicate loaders as a workaround.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
                     <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
@@ -355,8 +361,7 @@ Do not add duplicate loaders as a workaround.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/52-add-favicon">Add a favicon</a></p>
                     <p class="card-text small mb-0">Publish an icon with a repository-safe address</p>

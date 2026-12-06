@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/13-giscus-comments" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -254,7 +254,9 @@
               <p>Use this guide for an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code> and a GitHub repository
 you can configure for giscus. You need a public repository with Discussions enabled
 and the giscus app installed, as described by <a href="https://giscus.app/">giscus setup</a>.
-People posting comments through giscus sign in with GitHub.</p><h2 id="connect-giscus" aria-label="Connect giscus">Connect giscus<a href="#connect-giscus" class="chulapa-heading-anchor" title="Permalink to Connect giscus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect giscus</span></a></h2>
+People posting comments through giscus sign in with GitHub.</p>
+
+<h2 id="connect-giscus" aria-label="Connect giscus">Connect giscus<a href="#connect-giscus" class="chulapa-heading-anchor" title="Permalink to Connect giscus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Connect giscus</span></a></h2>
 
 <ol>
   <li>Open <a href="https://giscus.app/">giscus setup</a>, select your repository and discussion
@@ -287,7 +289,9 @@ then open the article on your public website.</li>
 
 <p>If you already have giscus discussions, keep their repository, category and page
 mapping choices unless you intend to change thread matching. Switching providers
-does not migrate comments between services.</p><h2 id="verify-the-comments-area" aria-label="Verify the comments area">Verify the comments area<a href="#verify-the-comments-area" class="chulapa-heading-anchor" title="Permalink to Verify the comments area"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the comments area</span></a></h2>
+does not migrate comments between services.</p>
+
+<h2 id="verify-the-comments-area" aria-label="Verify the comments area">Verify the comments area<a href="#verify-the-comments-area" class="chulapa-heading-anchor" title="Permalink to Verify the comments area"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the comments area</span></a></h2>
 
 <p>Scroll below the article and check that the giscus interface loads. Sign in and,
 if appropriate, leave a test comment; confirm it appears in the selected repository’s
@@ -350,8 +354,7 @@ remain in <a href="./02-config#comments">the comments reference</a>.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/41-cusdis-comments">Connect an existing self-hosted Cusdis service</a></p>
                     <p class="card-text small mb-0">Configure the host and application ID for one post</p>
@@ -359,8 +362,7 @@ remain in <a href="./02-config#comments">the comments reference</a>.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/40-welcomments-comments">Connect Welcomments</a></p>
                     <p class="card-text small mb-0">Keep theme templates while connecting an existing website</p>
@@ -368,8 +370,7 @@ remain in <a href="./02-config#comments">the comments reference</a>.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/39-cactus-comments">Connect Cactus comments</a></p>
                     <p class="card-text small mb-0">Enable an already registered Cactus site on one post</p>
@@ -377,8 +378,7 @@ remain in <a href="./02-config#comments">the comments reference</a>.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/38-disqus-comments">Connect Disqus comments</a></p>
                     <p class="card-text small mb-0">Enable an existing Disqus site on one post</p>

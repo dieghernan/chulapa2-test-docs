@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/39-cactus-comments" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -260,7 +260,9 @@ URL-encodes page paths and encodes underscores as <code class="language-plaintex
 <a href="https://cactus.chat/docs/client/introduction/">client requirements</a> that exclude
 <code class="language-plaintext highlighter-rouge">/</code> and <code class="language-plaintext highlighter-rouge">_</code>. This fix is absent from v2.1.0; use the local correction below on
 that release. Before upgrading an existing integration, record its current IDs
-and verify thread matching; the new mapping does not move old conversations.</p><h2 id="select-cactus" aria-label="Select Cactus">Select Cactus<a href="#select-cactus" class="chulapa-heading-anchor" title="Permalink to Select Cactus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Cactus</span></a></h2>
+and verify thread matching; the new mapping does not move old conversations.</p>
+
+<h2 id="select-cactus" aria-label="Select Cactus">Select Cactus<a href="#select-cactus" class="chulapa-heading-anchor" title="Permalink to Select Cactus"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Select Cactus</span></a></h2>
 
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example site name and preserve unrelated settings:</p>
@@ -270,7 +272,9 @@ Replace the example site name and preserve unrelated settings:</p>
   <span class="na">cactus_shortname</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_REGISTERED_SITE_NAME"</span>
 </code></pre></div></div>
 
-<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p><h2 id="correct-the-conversation-identifier" aria-label="Correct the conversation identifier">Correct the conversation identifier<a href="#correct-the-conversation-identifier" class="chulapa-heading-anchor" title="Permalink to Correct the conversation identifier"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the conversation identifier</span></a></h2>
+<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p>
+
+<h2 id="correct-the-conversation-identifier" aria-label="Correct the conversation identifier">Correct the conversation identifier<a href="#correct-the-conversation-identifier" class="chulapa-heading-anchor" title="Permalink to Correct the conversation identifier"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Correct the conversation identifier</span></a></h2>
 
 <p>On v2.1.0, copy <code class="language-plaintext highlighter-rouge">_includes/components/cactus.html</code> from your installed theme version into
 the same path in your repository. The <a href="https://github.com/dieghernan/chulapa/blob/main/_includes/components/cactus.html">development source</a>
@@ -293,7 +297,9 @@ A local adapter already using this exact mapping needs no second encoding step.<
 the IDs used by your existing integration and check their matching before
 publishing this override. If they differ, arrange migration with the provider
 or retain the existing valid mapping in your local adapter. Changing the theme’s
-identifier does not move Matrix conversations automatically.</p><h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
+identifier does not move Matrix conversations automatically.</p>
+
+<h2 id="enable-one-post" aria-label="Enable one post">Enable one post<a href="#enable-one-post" class="chulapa-heading-anchor" title="Permalink to Enable one post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable one post</span></a></h2>
 
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
@@ -303,7 +309,9 @@ its existing <code class="language-plaintext highlighter-rouge">---</code> lines
 
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p><h2 id="verify-the-discussion" aria-label="Verify the discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
+on your public website.</p>
+
+<h2 id="verify-the-discussion" aria-label="Verify the discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-heading-anchor" title="Permalink to Verify the discussion"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Verify the discussion</span></a></h2>
 
 <p>Scroll below the article and check that the comment interface loads. If
 appropriate, submit a test comment through the provider’s interface and verify
@@ -368,8 +376,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/41-cusdis-comments">Connect an existing self-hosted Cusdis service</a></p>
                     <p class="card-text small mb-0">Configure the host and application ID for one post</p>
@@ -377,8 +384,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/40-welcomments-comments">Connect Welcomments</a></p>
                     <p class="card-text small mb-0">Keep theme templates while connecting an existing website</p>
@@ -386,8 +392,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/38-disqus-comments">Connect Disqus comments</a></p>
                     <p class="card-text small mb-0">Enable an existing Disqus site on one post</p>
@@ -395,8 +400,7 @@ Other providers and exact fields are in <a href="./02-config#comments">the comme
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/13-giscus-comments">Enable giscus comments on a post</a></p>
                     <p class="card-text small mb-0">Connect GitHub Discussions and verify one published article</p>

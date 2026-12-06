@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/19-google-analytics" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -254,7 +254,9 @@
               <p>Use this guide when your site is published and you have a Google Analytics 4
 property with a web data stream for it. In <a href="https://analytics.google.com/">Google Analytics</a>,
 open <strong>Admin &gt; Data streams</strong>, select that web stream and copy its
-<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p><h2 id="set-the-measurement-id" aria-label="Set the measurement ID">Set the measurement ID<a href="#set-the-measurement-id" class="chulapa-heading-anchor" title="Permalink to Set the measurement ID"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the measurement ID</span></a></h2>
+<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p>
+
+<h2 id="set-the-measurement-id" aria-label="Set the measurement ID">Set the measurement ID<a href="#set-the-measurement-id" class="chulapa-heading-anchor" title="Permalink to Set the measurement ID"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the measurement ID</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
 Edit the existing <code class="language-plaintext highlighter-rouge">gtag_id</code> entry, or add it once if absent:</p>
@@ -268,7 +270,9 @@ Do not paste an additional Google tag into your custom includes; the theme adds
 it from this setting. Remove a manually inserted duplicate of the same tracker.</p>
 
 <p>If you want only Google Analytics, leave <code class="language-plaintext highlighter-rouge">goatcounter</code> empty. The two integrations
-are independent; configuring both loads both services.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+are independent; configuring both loads both services.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Visit a page and check the <strong>Realtime</strong> report in the matching Analytics property.
@@ -327,8 +331,7 @@ ID also loads it during local preview.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/18-goatcounter">Enable GoatCounter analytics</a></p>
                     <p class="card-text small mb-0">Count visits on an existing published site</p>
@@ -336,8 +339,7 @@ ID also loads it during local preview.</p>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/02-config">Global settings</a></p>
                     <p class="card-text small mb-0">Site-wide options, defaults and integration settings</p>

@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-maintenance" }
+            ],
             "inLanguage": "en-US",
             "name": "Find changes missing from your website",
             "description": "Use this guide when you have edited your site’s files but the public website still shows old content or a new article is missing. Keep the existing setup while checking the steps below.",
@@ -211,7 +214,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -220,9 +223,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -231,11 +234,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/42-unpublished-changes" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -265,7 +268,9 @@
             <div class="e-content">
               <p>Use this guide when you have edited your site’s files but the public website
 still shows old content or a new article is missing. Keep the existing setup
-while checking the steps below.</p><h2 id="check-the-saved-edit-and-branch" aria-label="Check the saved edit and branch">Check the saved edit and branch<a href="#check-the-saved-edit-and-branch" class="chulapa-heading-anchor" title="Permalink to Check the saved edit and branch"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the saved edit and branch</span></a></h2>
+while checking the steps below.</p>
+
+<h2 id="check-the-saved-edit-and-branch" aria-label="Check the saved edit and branch">Check the saved edit and branch<a href="#check-the-saved-edit-and-branch" class="chulapa-heading-anchor" title="Permalink to Check the saved edit and branch"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the saved edit and branch</span></a></h2>
 
 <p>In the repository’s <strong>Code</strong> tab, open the edited file. Confirm that your change
 is saved in a commit, not only in the editor. Check the branch selector: the
@@ -274,7 +279,9 @@ workflow or <strong>Settings &gt; Pages</strong> for its source.</p>
 
 <p>If your edit is on a separate branch or an unmerged pull request, use your
 normal review/merge process to place it on the publishing branch. A preview
-site and the public website can show different commits.</p><h2 id="check-the-publishing-run" aria-label="Check the publishing run">Check the publishing run<a href="#check-the-publishing-run" class="chulapa-heading-anchor" title="Permalink to Check the publishing run"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the publishing run</span></a></h2>
+site and the public website can show different commits.</p>
+
+<h2 id="check-the-publishing-run" aria-label="Check the publishing run">Check the publishing run<a href="#check-the-publishing-run" class="chulapa-heading-anchor" title="Permalink to Check the publishing run"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the publishing run</span></a></h2>
 
 <p>Open <strong>Actions</strong> and find the publishing run for that commit and branch. Wait
 for it to finish. If it fails, open the failed step and read the first relevant
@@ -287,7 +294,9 @@ and confirm with <strong>Run workflow</strong>. Enable workflows first if GitHub
 
 <p>For a <code class="language-plaintext highlighter-rouge">_config.yml</code> syntax error, follow <a href="./43-yaml-errors">Fix a YAML configuration error</a>.
 For missing plugins or theme dependencies, use your
-<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p><h2 id="check-the-right-website" aria-label="Check the right website">Check the right website<a href="#check-the-right-website" class="chulapa-heading-anchor" title="Permalink to Check the right website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the right website</span></a></h2>
+<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p>
+
+<h2 id="check-the-right-website" aria-label="Check the right website">Check the right website<a href="#check-the-right-website" class="chulapa-heading-anchor" title="Permalink to Check the right website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check the right website</span></a></h2>
 
 <p>Open the website address in <strong>Settings &gt; Pages</strong>, then refresh the affected
 page. Check that you are visiting the public site rather than GitHub’s file
@@ -295,7 +304,9 @@ preview or another deployment. For a project site, retain its repository path.
 If the build succeeded but publication failed, inspect the deployment step too.</p>
 
 <p>For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. A successful
-local build alone does not publish those files to GitHub Pages.</p><h2 id="check-a-missing-post" aria-label="Check a missing post">Check a missing post<a href="#check-a-missing-post" class="chulapa-heading-anchor" title="Permalink to Check a missing post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a missing post</span></a></h2>
+local build alone does not publish those files to GitHub Pages.</p>
+
+<h2 id="check-a-missing-post" aria-label="Check a missing post">Check a missing post<a href="#check-a-missing-post" class="chulapa-heading-anchor" title="Permalink to Check a missing post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check a missing post</span></a></h2>
 
 <p>Verify the file is in <code class="language-plaintext highlighter-rouge">_posts/</code> and named <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-title.md</code>, with a real,
 non-future date. Check any explicit <code class="language-plaintext highlighter-rouge">date</code> or <code class="language-plaintext highlighter-rouge">published: false</code> in its settings
@@ -355,8 +366,7 @@ wait for a successful deployment and verify the changed text or article again.</
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/47-publishing-explained">How publishing fits together</a></p>
                     <p class="card-text small mb-0">The relationship between your files, the theme and the live website</p>
@@ -364,8 +374,7 @@ wait for a successful deployment and verify the changed text or article again.</
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/43-yaml-errors">Fix a YAML configuration error</a></p>
                     <p class="card-text small mb-0">Correct the edit that stopped the site build</p>
@@ -373,8 +382,7 @@ wait for a successful deployment and verify the changed text or article again.</
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/64-post-sharing">Set a post’s sharing text and images</a></p>
                     <p class="card-text small mb-0">Prepare metadata without changing the visible article</p>
@@ -382,8 +390,7 @@ wait for a successful deployment and verify the changed text or article again.</
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/62-canonical-article">Point a republished article to its original URL</a></p>
                     <p class="card-text small mb-0">Set a canonical URL without changing the copied page’s address</p>
@@ -391,8 +398,7 @@ wait for a successful deployment and verify the changed text or article again.</
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>
@@ -400,8 +406,7 @@ wait for a successful deployment and verify the changed text or article again.</
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></p>
                     <p class="card-text small mb-0">Add an article to an existing site</p>

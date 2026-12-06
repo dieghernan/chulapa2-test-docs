@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/06-accessibility-performance",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/06-accessibility-performance",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-maintenance" }
+            ],
             "inLanguage": "en-US",
             "name": "Accessibility and performance",
             "description": "Verify your published pages with a keyboard, narrow screens and real content.",
@@ -211,7 +214,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -220,9 +223,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -231,11 +234,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/06-accessibility-performance" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -272,14 +275,18 @@ with any galleries, videos or comments you use.</p>
 
 <p>Some expected controls require v2.2.0, not the v2.1.0 gem or pin.
 Compare your installed version with <a href="./48-accessibility-reference">the behavior reference</a>.
-These checks do not establish WCAG compliance by themselves.</p><h2 id="check-your-own-pages" aria-label="Check your own pages">Check your own pages<a href="#check-your-own-pages" class="chulapa-heading-anchor" title="Permalink to Check your own pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check your own pages</span></a></h2>
+These checks do not establish WCAG compliance by themselves.</p>
+
+<h2 id="check-your-own-pages" aria-label="Check your own pages">Check your own pages<a href="#check-your-own-pages" class="chulapa-heading-anchor" title="Permalink to Check your own pages"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Check your own pages</span></a></h2>
 
 <p>Open those pages at a narrow phone width and enlarge their text. Confirm that
 content remains readable and controls stay reachable. Check long headings and
 your actual images, not only short sample content. Repeat after fixing a problem.</p>
 
 <p>Use the steps below for each representative page. Record the page, browser,
-viewport and problem so you can verify the same case after changing it.</p><h2 id="keyboard-navigation" aria-label="Keyboard navigation">Keyboard navigation<a href="#keyboard-navigation" class="chulapa-heading-anchor" title="Permalink to Keyboard navigation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Keyboard navigation</span></a></h2>
+viewport and problem so you can verify the same case after changing it.</p>
+
+<h2 id="keyboard-navigation" aria-label="Keyboard navigation">Keyboard navigation<a href="#keyboard-navigation" class="chulapa-heading-anchor" title="Permalink to Keyboard navigation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Keyboard navigation</span></a></h2>
 
 <ol>
   <li>Use Tab without a mouse. Confirm you can see which link or control has focus.
@@ -298,7 +305,9 @@ other widgets too.</li>
 <p>For exact supported behaviors and fallback limits, use
 <a href="./48-accessibility-reference#keyboard-navigation">the keyboard reference</a>.
 If you use custom layouts or widgets, check their headings, labels and controls
-as well as the theme’s own navigation.</p><h2 id="colors-and-content" aria-label="Colors and content">Colors and content<a href="#colors-and-content" class="chulapa-heading-anchor" title="Permalink to Colors and content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Colors and content</span></a></h2>
+as well as the theme’s own navigation.</p>
+
+<h2 id="colors-and-content" aria-label="Colors and content">Colors and content<a href="#colors-and-content" class="chulapa-heading-anchor" title="Permalink to Colors and content"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Colors and content</span></a></h2>
 
 <p>Check text and link contrast on the actual backgrounds after changing colors.
 Confirm that links remain distinguishable without relying only on color and
@@ -315,13 +324,17 @@ provide captions/transcripts where needed. Give Mermaid diagrams <code class="la
 <p>Enable reduced motion in your device/browser settings and reload an automatically
 cycling carousel. Check that it starts paused, that play/pause is operable and
 that the chosen state survives interaction as described by
-<a href="./48-accessibility-reference#colors-content-and-motion">the motion reference</a>.</p><h2 id="pwa-and-offline-behavior" aria-label="PWA and offline behavior">PWA and offline behavior<a href="#pwa-and-offline-behavior" class="chulapa-heading-anchor" title="Permalink to PWA and offline behavior"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PWA and offline behavior</span></a></h2>
+<a href="./48-accessibility-reference#colors-content-and-motion">the motion reference</a>.</p>
+
+<h2 id="pwa-and-offline-behavior" aria-label="PWA and offline behavior">PWA and offline behavior<a href="#pwa-and-offline-behavior" class="chulapa-heading-anchor" title="Permalink to PWA and offline behavior"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PWA and offline behavior</span></a></h2>
 
 <p>Do not infer offline support from a favicon, manifest or an app-like window.
 The theme provides no built-in offline mode; see
 <a href="./48-accessibility-reference#pwa-and-offline-behavior">offline constraints</a>.
 If you added a separate offline implementation, disconnect the network and test
-the published pages and integrations before promising that behavior to visitors.</p><h2 id="resource-loading" aria-label="Resource loading">Resource loading<a href="#resource-loading" class="chulapa-heading-anchor" title="Permalink to Resource loading"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Resource loading</span></a></h2>
+the published pages and integrations before promising that behavior to visitors.</p>
+
+<h2 id="resource-loading" aria-label="Resource loading">Resource loading<a href="#resource-loading" class="chulapa-heading-anchor" title="Permalink to Resource loading"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Resource loading</span></a></h2>
 
 <p>Check loading on the published home page and an article using your real images
 and enabled integrations. Resize large photographs before uploading. Remove
@@ -332,7 +345,9 @@ behavior. Check comments on an enabled post and confirm that any configured
 analytics matches your intended setup. For expected loading behavior and version
 limits, use <a href="./48-accessibility-reference#resource-loading">the resource reference</a>.</p>
 
-<p>A score measured on the demo cannot replace these checks on your own site.</p><h2 id="review-coverage" aria-label="Review coverage">Review coverage<a href="#review-coverage" class="chulapa-heading-anchor" title="Permalink to Review coverage"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Review coverage</span></a></h2>
+<p>A score measured on the demo cannot replace these checks on your own site.</p>
+
+<h2 id="review-coverage" aria-label="Review coverage">Review coverage<a href="#review-coverage" class="chulapa-heading-anchor" title="Permalink to Review coverage"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Review coverage</span></a></h2>
 
 <p>After correcting a problem, repeat the affected steps on the same pages and
 check related controls. Include custom headings/labels and third-party widgets
@@ -386,8 +401,7 @@ is a separate reference; a passing theme suite does not test your whole site.</p
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/48-accessibility-reference">Accessibility and resource-loading reference</a></p>
                     <p class="card-text small mb-0">Expected behavior, version boundaries and limits</p>

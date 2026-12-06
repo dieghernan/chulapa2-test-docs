@@ -283,15 +283,6 @@ SOFTWARE.
   --bs-btn-color: #c83b4a;
   --bs-btn-border-color: #c83b4a;
 }
-  
-
-
-
-
-
-& :where(blockquote) {
-  background-color: color-mix(in srgb, light-dark(white, var(--bs-bg-body)) 80%, var(--bs-primary-base));
-}
 }
     
 :root:where([data-bs-theme="dark"]) {
@@ -485,10 +476,6 @@ SOFTWARE.
 
 
 
-
-& :where(blockquote) {
-  background-color: color-mix(in srgb, light-dark(white, var(--bs-bg-body)) 80%, var(--bs-primary-base));
-}
 color-scheme: dark;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
 --bs-bg-body: light-dark(

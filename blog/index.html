@@ -192,7 +192,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -201,9 +201,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -224,11 +224,17 @@
     <section class="col-12 md:col-8 md:offset-2" aria-label="Posts">
     <ul class="list-unstyled d-flex flex-column gap-3 chulapa-indexcards">
   <li class="card chulapa-indexcard h-entry">
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
       <img class="chulapa-indexcard-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/why-chulapa.jpg" alt="" loading="lazy">
     </div>
     <div class="chulapa-indexcard-content">
-      <article class="card-body">
+      <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h2>
         <p class="fw-medium mb-0">From Madrid’s ceramic street signs to a typeface, a Jekyll theme and a blog</p>
         <p class="mb-0 p-summary">Chulapa takes its name from a typeface inspired by Madrid’s ceramic street signs. Here’s how those letters connect the blog to San Isidro, La Paloma and a dance that fits on one tile.</p>
@@ -244,11 +250,17 @@
     </div>
   </li>
   <li class="card chulapa-indexcard h-entry">
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
       <img class="chulapa-indexcard-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
     </div>
     <div class="chulapa-indexcard-content">
-      <article class="card-body">
+      <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h2>
         <p class="fw-medium mb-0">Reading series, copyable citations, callouts and more ways to subscribe</p>
         <p class="mb-0 p-summary">Chulapa v2.3.0 adds reading series, APA and BibTeX citations, CSS callouts and JSON Feed. It also improves search, keyboard navigation and the starter examples.</p>
@@ -265,11 +277,16 @@
     </div>
   </li>
   <li class="card chulapa-indexcard h-entry">
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Alex Rivera</span>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink#guest-author">Alex Rivera</a>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
       <img class="chulapa-indexcard-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" loading="lazy">
     </div>
     <div class="chulapa-indexcard-content">
-      <article class="card-body">
+      <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></h2>
         <p class="fw-medium mb-0">Post features and media in <span class="chulapa">Chulapa</span></p>
         <p class="mb-0 p-summary">Explore callouts, tabs, tables and other editorial examples alongside post navigation, citations and media.</p>
@@ -287,11 +304,17 @@
     </div>
   </li>
   <li class="card chulapa-indexcard h-entry">
+    <span class="p-author h-card" hidden>
+      <span class="p-name">dieghernan</span>
+      <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <span class="p-region">Madrid, Spain</span>
+    </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
       <img class="chulapa-indexcard-img u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" loading="lazy">
     </div>
     <div class="chulapa-indexcard-content">
-      <article class="card-body">
+      <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h2>
         <p class="fw-medium mb-0">Dark mode, diagrams, galleries and new starter examples</p>
         <p class="mb-0 p-summary">Chulapa v2.2.0 is out, with support for light and dark skins, Mermaid diagrams, PhotoSwipe galleries, new starter examples and several improvements across the theme.</p>

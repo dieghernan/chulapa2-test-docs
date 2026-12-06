@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/09-run-starter" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -263,7 +263,9 @@ For a first site without installing software, use <a href="./00-start">the brows
 <p>The project example’s “Getting started” section is placeholder copy for the
 project you are presenting, not an installation procedure for this theme.
 The demos show annotated sources inside the documentation site; your copy uses
-the example’s own skin and generates its own article/project links.</p><h2 id="prepare-your-copy" aria-label="Prepare your copy">Prepare your copy<a href="#prepare-your-copy" class="chulapa-heading-anchor" title="Permalink to Prepare your copy"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prepare your copy</span></a></h2>
+the example’s own skin and generates its own article/project links.</p>
+
+<h2 id="prepare-your-copy" aria-label="Prepare your copy">Prepare your copy<a href="#prepare-your-copy" class="chulapa-heading-anchor" title="Permalink to Prepare your copy"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prepare your copy</span></a></h2>
 
 <ol>
   <li>Copy the <strong>contents</strong> of your selected example folder into your own site
@@ -277,7 +279,9 @@ to <code class="language-plaintext highlighter-rouge">/my-blog</code> for that r
 Keep the supplied <code class="language-plaintext highlighter-rouge">@v2.3.0</code> pin in <code class="language-plaintext highlighter-rouge">remote_theme</code> for reproducible builds.
 Change the tag when you want to upgrade the theme.
 Mermaid is available in v2.2.0 and later; it is absent from v2.1.0.</li>
-</ol><h2 id="preview-the-site" aria-label="Preview the site">Preview the site<a href="#preview-the-site" class="chulapa-heading-anchor" title="Permalink to Preview the site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the site</span></a></h2>
+</ol>
+
+<h2 id="preview-the-site" aria-label="Preview the site">Preview the site<a href="#preview-the-site" class="chulapa-heading-anchor" title="Permalink to Preview the site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview the site</span></a></h2>
 
 <p>From your copied site’s directory, run:</p>
 
@@ -294,7 +298,9 @@ rendered diagram, equation and TOC links. Mermaid requires a modern browser with
 JavaScript modules/ES2024 support and access to jsDelivr; it is not included in
 v2.1.0. See <a href="./04-layouts#mermaid-diagrams">diagram requirements</a> and
 <a href="./04-layouts#options">page feature options</a>. For the portfolio, open both project cards;
-for the project landing page, check both buttons after replacing placeholder links.</p><h2 id="publish-the-site" aria-label="Publish the site">Publish the site<a href="#publish-the-site" class="chulapa-heading-anchor" title="Permalink to Publish the site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish the site</span></a></h2>
+for the project landing page, check both buttons after replacing placeholder links.</p>
+
+<h2 id="publish-the-site" aria-label="Publish the site">Publish the site<a href="#publish-the-site" class="chulapa-heading-anchor" title="Permalink to Publish the site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish the site</span></a></h2>
 
 <p>Follow <a href="./20-remote-theme#publish-and-check">remote-theme publishing</a> to configure
 GitHub Actions for your copy. The example folders do not include a publishing
@@ -348,8 +354,7 @@ Check the same content and links on the public site, including its repository pa
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/08-starter-examples">Starter examples reference</a></p>
                     <p class="card-text small mb-0">Small site sources and annotated demonstrations</p>
@@ -357,8 +362,7 @@ Check the same content and links on the public site, including its repository pa
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/55-check-theme-version">Check which theme version your site uses</a></p>
                     <p class="card-text small mb-0">Identify the selected release before troubleshooting or upgrading</p>
@@ -366,8 +370,7 @@ Check the same content and links on the public site, including its repository pa
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/46-migration-fields">Migration field mappings</a></p>
                     <p class="card-text small mb-0">Legacy patterns, supported fields and integration constraints</p>
@@ -375,8 +378,7 @@ Check the same content and links on the public site, including its repository pa
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/21-gem-theme">Install using the theme gem</a></p>
                     <p class="card-text small mb-0">Add the released theme to an existing Jekyll site</p>
@@ -384,8 +386,7 @@ Check the same content and links on the public site, including its repository pa
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/20-remote-theme">Install using a remote theme</a></p>
                     <p class="card-text small mb-0">Add the theme to an existing Jekyll site</p>
@@ -393,8 +394,7 @@ Check the same content and links on the public site, including its repository pa
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/07-migration">Migrating from another Jekyll theme</a></p>
                     <p class="card-text small mb-0">Keep your content and URLs while switching themes</p>

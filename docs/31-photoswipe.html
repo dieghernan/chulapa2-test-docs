@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/31-photoswipe",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/31-photoswipe",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-media" }
+            ],
             "inLanguage": "en-US",
             "name": "Enable PhotoSwipe on a gallery",
             "description": "Use this guide for an existing gallery or carousel.",
@@ -212,7 +215,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -221,9 +224,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -232,11 +235,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/31-photoswipe" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -268,7 +271,9 @@
 <a href="./30-add-carousel">carousel</a>.</p>
 
 <p class="callout-note"><strong>Version requirement:</strong> PhotoSwipe is available in v2.2.0 and later. It is
-absent from the v2.1.0 gem or a remote theme pinned to that release.</p><h2 id="enable-the-viewer" aria-label="Enable the viewer">Enable the viewer<a href="#enable-the-viewer" class="chulapa-heading-anchor" title="Permalink to Enable the viewer"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable the viewer</span></a></h2>
+absent from the v2.1.0 gem or a remote theme pinned to that release.</p>
+
+<h2 id="enable-the-viewer" aria-label="Enable the viewer">Enable the viewer<a href="#enable-the-viewer" class="chulapa-heading-anchor" title="Permalink to Enable the viewer"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Enable the viewer</span></a></h2>
 
 <p>In the Markdown body of your page, find its existing gallery include and add
 <code class="language-plaintext highlighter-rouge">photoswipe=true</code>, preserving the other parameters. For example:</p>
@@ -283,7 +288,9 @@ absent from the v2.1.0 gem or a remote theme pinned to that release.</p><h2 id="
 
 <p>Use the boolean <code class="language-plaintext highlighter-rouge">true</code> without quotes. This is an include parameter, not a page
 or site YAML setting. If your site has a Content Security Policy, allow scripts
-and styles from <code class="language-plaintext highlighter-rouge">https://cdn.jsdelivr.net</code>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+and styles from <code class="language-plaintext highlighter-rouge">https://cdn.jsdelivr.net</code>.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open
 the updated site.</p>
@@ -343,8 +350,7 @@ loading behavior and accessibility constraints, see
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/30-add-carousel">Add a manual slideshow</a></p>
                     <p class="card-text small mb-0">Display an image group with previous and next controls</p>
@@ -352,8 +358,7 @@ loading behavior and accessibility constraints, see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/29-add-gallery">Add a photo gallery</a></p>
                     <p class="card-text small mb-0">Group uploaded photographs in a masonry gallery</p>
@@ -361,8 +366,7 @@ loading behavior and accessibility constraints, see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/50-add-caption">Add a caption below an image</a></p>
                     <p class="card-text small mb-0">Keep the visible caption separate from alternative text</p>
@@ -370,8 +374,7 @@ loading behavior and accessibility constraints, see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/17-add-image">Add an image to a post or page</a></p>
                     <p class="card-text small mb-0">Upload a photograph and display it in your content</p>
@@ -379,8 +382,7 @@ loading behavior and accessibility constraints, see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/32-embed-video">Embed a video</a></p>
                     <p class="card-text small mb-0">Add a named YouTube player to a post or page</p>
@@ -388,8 +390,7 @@ loading behavior and accessibility constraints, see
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/markdown-cheatsheet">Markdown cheatsheet</a></p>
                     <p class="card-text small mb-0">Syntax specimens and rendered output</p>

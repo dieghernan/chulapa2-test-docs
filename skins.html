@@ -192,7 +192,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -201,9 +201,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -212,13 +212,13 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/skins" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0 chulapa-hero-photo">
-        <img class="position-absolute top-0 start-0 z-n1 d-block w-100 h-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid.jpg"
+        <img class="chulapa-hero-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid.jpg"
              alt="">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -241,7 +241,7 @@
 
 <p>See the same examples in the <a href="/chulapa2-test-docs/skins/current">documentation site’s current skin</a>.</p>
 
-<p class="lead"><strong>28</strong> skins available!</p>
+<p class="lead"><strong>31</strong> skins available!</p>
 
 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 mx-auto">
 <div class="col mb-3">
@@ -251,6 +251,15 @@
      <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">Navi</span><br /><span class="small font-weight-light font-italic text-secondary"> by dieghernan</span></p></div>
     <div class="card-footer text-center bg-transparent border-top-0">
     <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/navi" class="btn btn-primary btn-sm" aria-label="Preview Navi skin">Preview</a>
+    </div>
+  </div>
+</div><div class="col mb-3">
+  <div class="card h-100 border">
+  <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/united">
+ <img class="card-img-top img-fluid" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/united.webp" width="960" height="540" loading="lazy" alt="United skin: typography, buttons and components" /></a>
+     <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">United</span><br /><span class="small font-weight-light font-italic text-secondary"> by Bootswatch</span></p></div>
+    <div class="card-footer text-center bg-transparent border-top-0">
+    <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/united" class="btn btn-primary btn-sm" aria-label="Preview United skin">Preview</a>
     </div>
   </div>
 </div><div class="col mb-3">
@@ -372,6 +381,15 @@
   </div>
 </div><div class="col mb-3">
   <div class="card h-100 border">
+  <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/universal">
+ <img class="card-img-top img-fluid" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/universal.webp" width="960" height="540" loading="lazy" alt="Universal skin: typography, buttons and components" /></a>
+     <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">Universal</span><br /><span class="small font-weight-light font-italic text-secondary"> by Bootstrapious; adapted for <span class="chulapa">Chulapa</span> by dieghernan</span></p></div>
+    <div class="card-footer text-center bg-transparent border-top-0">
+    <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/universal" class="btn btn-primary btn-sm" aria-label="Preview Universal skin">Preview</a>
+    </div>
+  </div>
+</div><div class="col mb-3">
+  <div class="card h-100 border">
   <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/academia">
  <img class="card-img-top img-fluid" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/academia.webp" width="960" height="540" loading="lazy" alt="Academia skin: typography, buttons and components" /></a>
      <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">Academia</span><br /><span class="small font-weight-light font-italic text-secondary"> by dieghernan</span></p></div>
@@ -476,6 +494,15 @@
      <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">Sunset</span><br /><span class="small font-weight-light font-italic text-secondary"> by Tophat Themes</span></p></div>
     <div class="card-footer text-center bg-transparent border-top-0">
     <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/sunset" class="btn btn-primary btn-sm" aria-label="Preview Sunset skin">Preview</a>
+    </div>
+  </div>
+</div><div class="col mb-3">
+  <div class="card h-100 border">
+  <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/journal">
+ <img class="card-img-top img-fluid" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/skinspreview/journal.webp" width="960" height="540" loading="lazy" alt="Journal skin: typography, buttons and components" /></a>
+     <div class="card-body text-center border-top"><p class="card-text text-right"><span class="font-weight-bold lead">Journal</span><br /><span class="small font-weight-light font-italic text-secondary"> by Bootswatch</span></p></div>
+    <div class="card-footer text-center bg-transparent border-top-0">
+    <a href="https://dieghernan.github.io/chulapa2-test-docs/skins/journal" class="btn btn-primary btn-sm" aria-label="Preview Journal skin">Preview</a>
     </div>
   </div>
 </div><div class="col mb-3">

@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/00-start",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-first-site" }
+            ],
             "inLanguage": "en-US",
             "name": "Publish your first site with Chulapa",
             "description": "Create a blog from the template, change its title and edit a sample article, then open your published website.",
@@ -208,7 +211,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -217,9 +220,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -228,11 +231,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/00-start" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -262,7 +265,9 @@
             <div class="e-content">
               <p>By the end of this tutorial, you will open a public blog with your own site title
 and an edited article. Use the supplied example throughout; you can choose colors
-and add photographs after publishing.</p><h2 id="start-with-the-github-template" aria-label="Start with the GitHub template">Start with the GitHub template<a href="#start-with-the-github-template" class="chulapa-heading-anchor" title="Permalink to Start with the GitHub template"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Start with the GitHub template</span></a></h2>
+and add photographs after publishing.</p>
+
+<h2 id="start-with-the-github-template" aria-label="Start with the GitHub template">Start with the GitHub template<a href="#start-with-the-github-template" class="chulapa-heading-anchor" title="Permalink to Start with the GitHub template"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Start with the GitHub template</span></a></h2>
 
 <p>Sign in to a free <a href="https://github.com/signup">GitHub account</a> and use your browser,
 preferably on a computer. No software installation is needed.
@@ -270,19 +275,25 @@ The <a href="https://dieghernan.github.io/chulapa-101/"><span class="chulapa">Ch
 shows the blog you will personalize.</p>
 
 <p>Your copy will be public. Do not add passwords, private photographs or other
-information you do not want to share.</p><h3 id="1-create-your-site" aria-label="1. Create your site">1. Create your site<a href="#1-create-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Create your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Create your site</span></a></h3>
+information you do not want to share.</p>
+
+<h3 id="1-create-your-site" aria-label="1. Create your site">1. Create your site<a href="#1-create-your-site" class="chulapa-heading-anchor" title="Permalink to 1. Create your site"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 1. Create your site</span></a></h3>
 
 <p><a href="https://github.com/dieghernan/chulapa-101/generate">Open the template</a>.
 In <strong>Repository name</strong>, enter <code class="language-plaintext highlighter-rouge">my-blog</code>, choose <strong>Public</strong> and create the repository.
 A repository is the folder containing your site’s files on GitHub.</p>
 
-<p><strong>Check:</strong> the repository belongs to your account and shows a list of files.</p><h3 id="2-enable-publishing" aria-label="2. Enable publishing">2. Enable publishing<a href="#2-enable-publishing" class="chulapa-heading-anchor" title="Permalink to 2. Enable publishing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Enable publishing</span></a></h3>
+<p><strong>Check:</strong> the repository belongs to your account and shows a list of files.</p>
+
+<h3 id="2-enable-publishing" aria-label="2. Enable publishing">2. Enable publishing<a href="#2-enable-publishing" class="chulapa-heading-anchor" title="Permalink to 2. Enable publishing"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 2. Enable publishing</span></a></h3>
 
 <p>In your new repository, open <strong>Settings &gt; Pages</strong>. Under <strong>Build and deployment</strong>,
 select <strong>GitHub Actions</strong> as the source. The template already includes the files
 needed to publish; you do not need to add a workflow.</p>
 
-<p><strong>Check:</strong> Pages shows GitHub Actions as its publishing source.</p><h3 id="3-name-your-blog" aria-label="3. Name your blog">3. Name your blog<a href="#3-name-your-blog" class="chulapa-heading-anchor" title="Permalink to 3. Name your blog"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Name your blog</span></a></h3>
+<p><strong>Check:</strong> Pages shows GitHub Actions as its publishing source.</p>
+
+<h3 id="3-name-your-blog" aria-label="3. Name your blog">3. Name your blog<a href="#3-name-your-blog" class="chulapa-heading-anchor" title="Permalink to 3. Name your blog"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 3. Name your blog</span></a></h3>
 
 <p>Return to <strong>Code</strong>, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil button. This is the
 file for your site settings. Find these existing entries and replace their values.
@@ -314,7 +325,9 @@ starts automatically. You can edit the article while it runs.</p>
 <p>Keep the filename <code class="language-plaintext highlighter-rouge">index.html</code> and all other content. Save with <strong>Commit changes</strong>
 on the same branch. This changes the heading visitors see on your home page.</p>
 
-<p><strong>Check:</strong> both saved files contain “My first blog” as their title.</p><h3 id="4-write-your-first-post" aria-label="4. Write your first post">4. Write your first post<a href="#4-write-your-first-post" class="chulapa-heading-anchor" title="Permalink to 4. Write your first post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Write your first post</span></a></h3>
+<p><strong>Check:</strong> both saved files contain “My first blog” as their title.</p>
+
+<h3 id="4-write-your-first-post" aria-label="4. Write your first post">4. Write your first post<a href="#4-write-your-first-post" class="chulapa-heading-anchor" title="Permalink to 4. Write your first post"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 4. Write your first post</span></a></h3>
 
 <p>In <strong>Code</strong>, open <code class="language-plaintext highlighter-rouge">_posts/</code>, choose a sample article and click the pencil button.
 Keep its filename and the settings between the two <code class="language-plaintext highlighter-rouge">---</code> lines. Change only its
@@ -330,7 +343,9 @@ Keep its filename and the settings between the two <code class="language-plainte
 
 <p>Click <strong>Commit changes</strong> and save to the same default branch.</p>
 
-<p><strong>Check:</strong> the saved article contains your title and sentence.</p><h3 id="5-open-your-published-website" aria-label="5. Open your published website">5. Open your published website<a href="#5-open-your-published-website" class="chulapa-heading-anchor" title="Permalink to 5. Open your published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Open your published website</span></a></h3>
+<p><strong>Check:</strong> the saved article contains your title and sentence.</p>
+
+<h3 id="5-open-your-published-website" aria-label="5. Open your published website">5. Open your published website<a href="#5-open-your-published-website" class="chulapa-heading-anchor" title="Permalink to 5. Open your published website"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to 5. Open your published website</span></a></h3>
 
 <p>Open <strong>Actions</strong> and find the publishing run for your latest saved change. Wait
 for it to finish successfully. Publishing may take a few minutes.</p>
@@ -349,7 +364,9 @@ shows “Hello, this is my website” with your sentence below it.</p>
 
 <p>If the run fails or your changes do not appear, follow
 <a href="./42-unpublished-changes">the publishing checks</a>, then return here
-to check the result.</p><h2 id="what-to-do-next" aria-label="What to do next">What to do next<a href="#what-to-do-next" class="chulapa-heading-anchor" title="Permalink to What to do next"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What to do next</span></a></h2>
+to check the result.</p>
+
+<h2 id="what-to-do-next" aria-label="What to do next">What to do next<a href="#what-to-do-next" class="chulapa-heading-anchor" title="Permalink to What to do next"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What to do next</span></a></h2>
 
 <p>Before sharing the site, replace the remaining sample articles and the example
 biography and contact details in <code class="language-plaintext highlighter-rouge">_pages/about.md</code>. Review the <code class="language-plaintext highlighter-rouge">author:</code> settings

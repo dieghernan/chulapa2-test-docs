@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/variable-dictionary" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -269,7 +269,9 @@ or <a href="./24-change-fonts">Change fonts</a>. Mapping syntax specimen:</p>
     <span class="na">enable-rounded</span><span class="pi">:</span> <span class="kc">false</span>
 </code></pre></div></div>
 
-<p>Precedence and inherited values: <a href="./26-appearance-precedence">How skins and overrides interact</a>.</p><h2 id="chulapa-specific-variables" aria-label="Chulapa-specific variables"><span class="chulapa">Chulapa</span>-specific variables<a href="#chulapa-specific-variables" class="chulapa-heading-anchor" title="Permalink to Chulapa-specific variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chulapa-specific variables</span></a></h2>
+<p>Precedence and inherited values: <a href="./26-appearance-precedence">How skins and overrides interact</a>.</p>
+
+<h2 id="chulapa-specific-variables" aria-label="Chulapa-specific variables"><span class="chulapa">Chulapa</span>-specific variables<a href="#chulapa-specific-variables" class="chulapa-heading-anchor" title="Permalink to Chulapa-specific variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chulapa-specific variables</span></a></h2>
 
 <div class="table-responsive"><table class="table table-sm table-striped">
   <thead>
@@ -428,7 +430,9 @@ instead. The <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/chul
 includes these calculated values.</p>
 
 <p>These inputs belong to site configuration, not article settings.
-Page options: <a href="./04-layouts">Layouts and snippets</a>.</p><h2 id="selected-bootstrap-variables" aria-label="Selected Bootstrap variables">Selected Bootstrap variables<a href="#selected-bootstrap-variables" class="chulapa-heading-anchor" title="Permalink to Selected Bootstrap variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Selected Bootstrap variables</span></a></h2>
+Page options: <a href="./04-layouts">Layouts and snippets</a>.</p>
+
+<h2 id="selected-bootstrap-variables" aria-label="Selected Bootstrap variables">Selected Bootstrap variables<a href="#selected-bootstrap-variables" class="chulapa-heading-anchor" title="Permalink to Selected Bootstrap variables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Selected Bootstrap variables</span></a></h2>
 
 <p>See the full set of variables <a href="https://raw.githubusercontent.com/dieghernan/chulapa/main/_sass/bootstrap/_variables.scss">here</a>.</p>
 
@@ -537,7 +541,9 @@ Page options: <a href="./04-layouts">Layouts and snippets</a>.</p><h2 id="select
       <td style="text-align: left">Color for carousel indicators</td>
     </tr>
   </tbody>
-</table></div><h3 id="color-map" aria-label="Color map">Color map<a href="#color-map" class="chulapa-heading-anchor" title="Permalink to Color map"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Color map</span></a></h3>
+</table></div>
+
+<h3 id="color-map" aria-label="Color map">Color map<a href="#color-map" class="chulapa-heading-anchor" title="Permalink to Color map"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Color map</span></a></h3>
 
 <p>The <a href="https://getbootstrap.com/docs/4.6/getting-started/theming/#color">Bootstrap color palette</a> can be customized using these Sass variables:</p>
 
@@ -641,8 +647,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/03-theming">Theming <span class="chulapa">Chulapa</span></a></p>
                     <p class="card-text small mb-0">Appearance settings reference</p>
@@ -650,8 +655,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/53-chulapa-font">Use the <span class="chulapa">Chulapa</span> font</a></p>
                     <p class="card-text small mb-0">Apply the bundled font to headings or selected text</p>
@@ -659,8 +663,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/28-custom-skin">Adapt a Sass skin</a></p>
                     <p class="card-text small mb-0">Preview existing Sass assignments and apply them to your site</p>
@@ -668,8 +671,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/27-autothemer">Enable Autothemer</a></p>
                     <p class="card-text small mb-0">Generate colors that your skin has not already assigned</p>
@@ -677,8 +679,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/26-appearance-precedence">How skins and overrides interact</a></p>
                     <p class="card-text small mb-0">Understand which appearance settings take effect</p>
@@ -686,8 +687,7 @@ necessarily change that skin’s <code class="language-plaintext highlighter-rou
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/24-change-fonts">Change the fonts</a></p>
                     <p class="card-text small mb-0">Load a font stylesheet and apply its families</p>

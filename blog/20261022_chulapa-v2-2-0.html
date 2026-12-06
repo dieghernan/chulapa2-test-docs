@@ -242,7 +242,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -251,9 +251,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -261,9 +261,9 @@
     <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg" alt="" hidden>
-<data class="dt-published" value="2026-10-22T00:00:00+02:00" hidden></data>
+      <data class="dt-published" value="2026-10-22T00:00:00+02:00" hidden></data>
       <header class="chulapa-header text-start">
-        <img class="chulapa-header-banner d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg"
+        <img class="chulapa-header-banner" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-2-0.jpg"
              alt="">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -324,7 +324,9 @@ some time: a light/dark skin selector, Mermaid diagrams, PhotoSwipe galleries
 and complete starter examples. There are also several smaller changes around
 navigation, accessibility and the bundled skins.</p>
 
-<p>Here is a quick overview of what is new.</p><h2 id="light-and-dark-skins" aria-label="Light and dark skins">Light and dark skins<a href="#light-and-dark-skins" class="chulapa-heading-anchor" title="Permalink to Light and dark skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Light and dark skins</span></a></h2>
+<p>Here is a quick overview of what is new.</p>
+
+<h2 id="light-and-dark-skins" aria-label="Light and dark skins">Light and dark skins<a href="#light-and-dark-skins" class="chulapa-heading-anchor" title="Permalink to Light and dark skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Light and dark skins</span></a></h2>
 
 <p><span class="chulapa">Chulapa</span> can now let visitors choose between light,
 dark and automatic appearances.</p>
@@ -337,7 +339,9 @@ page is displayed.</p>
 <p>This is completely opt-in. If you do not configure a dark skin, your site works
 as before and no additional styles or scripts for the selector are loaded.</p>
 
-<p>See <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/22-choose-skin#let-visitors-switch-between-light-and-dark">how to configure light and dark skins</a>.</p><h2 id="mermaid-diagrams" aria-label="Mermaid diagrams">Mermaid diagrams<a href="#mermaid-diagrams" class="chulapa-heading-anchor" title="Permalink to Mermaid diagrams"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid diagrams</span></a></h2>
+<p>See <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/22-choose-skin#let-visitors-switch-between-light-and-dark">how to configure light and dark skins</a>.</p>
+
+<h2 id="mermaid-diagrams" aria-label="Mermaid diagrams">Mermaid diagrams<a href="#mermaid-diagrams" class="chulapa-heading-anchor" title="Permalink to Mermaid diagrams"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid diagrams</span></a></h2>
 
 <p>Another addition in v2.2.0 is support for
 <a href="https://mermaid.js.org/">Mermaid</a> diagrams.</p>
@@ -350,7 +354,9 @@ directly in your Markdown content.</p>
 source remains available.</p>
 
 <p>The <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/33-add-diagram">Mermaid guide</a> has all the
-details.</p><h2 id="photoswipe-galleries" aria-label="PhotoSwipe galleries">PhotoSwipe galleries<a href="#photoswipe-galleries" class="chulapa-heading-anchor" title="Permalink to PhotoSwipe galleries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PhotoSwipe galleries</span></a></h2>
+details.</p>
+
+<h2 id="photoswipe-galleries" aria-label="PhotoSwipe galleries">PhotoSwipe galleries<a href="#photoswipe-galleries" class="chulapa-heading-anchor" title="Permalink to PhotoSwipe galleries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PhotoSwipe galleries</span></a></h2>
 
 <p>Masonry galleries and carousels can now use PhotoSwipe to provide a zoomable
 image viewer.</p>
@@ -360,7 +366,9 @@ preferences and the original image link as a fallback.</p>
 
 <p>You can see how to
 <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/31-photoswipe">enable PhotoSwipe</a> or check the
-<a href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">live demo</a>.</p><h2 id="goatcounter-analytics" aria-label="GoatCounter analytics">GoatCounter analytics<a href="#goatcounter-analytics" class="chulapa-heading-anchor" title="Permalink to GoatCounter analytics"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to GoatCounter analytics</span></a></h2>
+<a href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">live demo</a>.</p>
+
+<h2 id="goatcounter-analytics" aria-label="GoatCounter analytics">GoatCounter analytics<a href="#goatcounter-analytics" class="chulapa-heading-anchor" title="Permalink to GoatCounter analytics"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to GoatCounter analytics</span></a></h2>
 
 <p>v2.2.0 also adds support for
 <a href="https://www.goatcounter.com/">GoatCounter</a> as a lightweight analytics option.</p>
@@ -369,7 +377,9 @@ preferences and the original image link as a fallback.</p>
 asynchronously only in production builds.</p>
 
 <p>See the <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/18-goatcounter">GoatCounter setup guide</a>
-for the configuration details.</p><h2 id="navigation-and-new-skins" aria-label="Navigation and new skins">Navigation and new skins<a href="#navigation-and-new-skins" class="chulapa-heading-anchor" title="Permalink to Navigation and new skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navigation and new skins</span></a></h2>
+for the configuration details.</p>
+
+<h2 id="navigation-and-new-skins" aria-label="Navigation and new skins">Navigation and new skins<a href="#navigation-and-new-skins" class="chulapa-heading-anchor" title="Permalink to Navigation and new skins"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navigation and new skins</span></a></h2>
 
 <p>There are a few other visible changes.</p>
 
@@ -383,7 +393,9 @@ benchmark, so it is worth checking the result if you use one of these skins or
 custom colors.</p>
 
 <p>You can compare all of them in the
-<a href="https://dieghernan.github.io/chulapa2-test-docs/skins">skin previews</a>.</p><h2 id="starter-examples" aria-label="Starter examples">Starter examples<a href="#starter-examples" class="chulapa-heading-anchor" title="Permalink to Starter examples"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Starter examples</span></a></h2>
+<a href="https://dieghernan.github.io/chulapa2-test-docs/skins">skin previews</a>.</p>
+
+<h2 id="starter-examples" aria-label="Starter examples">Starter examples<a href="#starter-examples" class="chulapa-heading-anchor" title="Permalink to Starter examples"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Starter examples</span></a></h2>
 
 <p>One thing that was missing from the documentation was a simple way to see how a
 complete <span class="chulapa">Chulapa</span> site fits together.</p>
@@ -401,7 +413,9 @@ complete <span class="chulapa">Chulapa</span> site fits together.</p>
 the site, together with a working demo.</p>
 
 <p>See the <a href="https://dieghernan.github.io/chulapa2-test-docs/docs/08-starter-examples">starter examples</a> or
-browse the <a href="https://dieghernan.github.io/chulapa2-test-docs/demo">demos</a>.</p><h2 id="updating-to-v220" aria-label="Updating to v2.2.0">Updating to v2.2.0<a href="#updating-to-v220" class="chulapa-heading-anchor" title="Permalink to Updating to v2.2.0"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Updating to v2.2.0</span></a></h2>
+browse the <a href="https://dieghernan.github.io/chulapa2-test-docs/demo">demos</a>.</p>
+
+<h2 id="updating-to-v220" aria-label="Updating to v2.2.0">Updating to v2.2.0<a href="#updating-to-v220" class="chulapa-heading-anchor" title="Permalink to Updating to v2.2.0"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Updating to v2.2.0</span></a></h2>
 
 <p>For sites using the remote theme, update <code class="language-plaintext highlighter-rouge">_config.yml</code>:</p>
 
@@ -472,38 +486,26 @@ have the complete list of changes.</p>
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-3-0-v2.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></p>
                     <p class="card-text small mb-0">Reading series, copyable citations, callouts and more ways to subscribe</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-11-20T00:00:00+01:00">November 20, 2026</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-v2-1-0.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261009_chulapa-v2-1-0"><span class="chulapa">Chulapa</span> v2.1.0: more control over your site</a></p>
                     <p class="card-text small mb-0">New looks, more search options and better metadata</p>
                   </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2026-10-09T00:00:00+02:00">October 09, 2026</time>
-                  </div>
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/welcome-chulapa-og.jpg" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome">Welcome</a></p>
                     <p class="card-text small mb-0">Why I built a Jekyll theme for my GitHub Pages sites</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-05-15T00:00:00+02:00">May 15, 2020</time>
                   </div>
                 </div>
               </li>

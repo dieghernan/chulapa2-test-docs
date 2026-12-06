@@ -199,7 +199,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -208,9 +208,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -219,11 +219,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/18-goatcounter" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -254,7 +254,9 @@
               <p>Use this guide when your site is already published and you have created a site
 in <a href="https://www.goatcounter.com/">GoatCounter</a>.</p>
 
-<p class="callout-note">This integration requires <span class="chulapa">Chulapa</span> v2.2.0. It is not included in the v2.1.0 release or gem.</p><h2 id="set-the-counting-address" aria-label="Set the counting address">Set the counting address<a href="#set-the-counting-address" class="chulapa-heading-anchor" title="Permalink to Set the counting address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the counting address</span></a></h2>
+<p class="callout-note">This integration requires <span class="chulapa">Chulapa</span> v2.2.0. It is not included in the v2.1.0 release or gem.</p>
+
+<h2 id="set-the-counting-address" aria-label="Set the counting address">Set the counting address<a href="#set-the-counting-address" class="chulapa-heading-anchor" title="Permalink to Set the counting address"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Set the counting address</span></a></h2>
 
 <p>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
 Find the existing <code class="language-plaintext highlighter-rouge">goatcounter</code> setting and edit it, or add it once if absent:</p>
@@ -271,7 +273,9 @@ No API key or extra Jekyll plugin is needed.</p>
 <p>If you want GoatCounter alone, clear existing <code class="language-plaintext highlighter-rouge">gtag_id</code> and <code class="language-plaintext highlighter-rouge">analytics_id</code>
 values. Otherwise the Google snippets also load. Remove any manually inserted
 copy of the same GoatCounter script from your custom includes to avoid counting
-a visit twice. Preserve unrelated settings.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
+a visit twice. Preserve unrelated settings.</p>
+
+<h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-heading-anchor" title="Permalink to Publish and check"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and check</span></a></h2>
 
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Visit a page and check your GoatCounter dashboard; the visit may take a little
@@ -286,7 +290,9 @@ locally with Jekyll, the equivalent build command is:</p>
 </code></pre></div></div>
 
 <p>Normal local preview does not load this tracker, and GoatCounter ignores localhost
-by default. Verify the published site instead.</p><h2 id="if-no-visit-appears" aria-label="If no visit appears">If no visit appears<a href="#if-no-visit-appears" class="chulapa-heading-anchor" title="Permalink to If no visit appears"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to If no visit appears</span></a></h2>
+by default. Verify the published site instead.</p>
+
+<h2 id="if-no-visit-appears" aria-label="If no visit appears">If no visit appears<a href="#if-no-visit-appears" class="chulapa-heading-anchor" title="Permalink to If no visit appears"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to If no visit appears</span></a></h2>
 
 <ul>
   <li>Check the theme version, production build and exact HTTPS counting address.</li>
@@ -346,8 +352,7 @@ For supported values and version constraints, use
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/19-google-analytics">Enable Google Analytics 4</a></p>
                     <p class="card-text small mb-0">Connect a published site to an existing GA4 web stream</p>
@@ -355,8 +360,7 @@ For supported values and version constraints, use
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/02-config">Global settings</a></p>
                     <p class="card-text small mb-0">Site-wide options, defaults and integration settings</p>

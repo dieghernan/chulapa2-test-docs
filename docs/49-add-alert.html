@@ -33,7 +33,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/docs/49-add-alert",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/docs/49-add-alert",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#series-site-content" }
+            ],
             "inLanguage": "en-US",
             "name": "Add an information or warning box",
             "description": "Use this guide for an existing Markdown post or page. Open its file in your repository and edit the article body, below the settings block between --- lines. The example uses the sample site’s kramdown Markdown parser.",
@@ -217,7 +220,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
@@ -226,9 +229,9 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-test-docs/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
@@ -237,11 +240,11 @@
       <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/49-add-alert" hidden></a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
       <span class="p-author h-card" hidden>
-  <span class="p-name">dieghernan</span>
-  <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-  <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">dieghernan</span>
+        <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
+        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -271,7 +274,9 @@
             <div class="e-content">
               <p>Use this guide for an existing Markdown post or page. Open its file in your
 repository and edit the article body, below the settings block between <code class="language-plaintext highlighter-rouge">---</code>
-lines. The example uses the sample site’s kramdown Markdown parser.</p><h2 id="insert-the-message" aria-label="Insert the message">Insert the message<a href="#insert-the-message" class="chulapa-heading-anchor" title="Permalink to Insert the message"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the message</span></a></h2>
+lines. The example uses the sample site’s kramdown Markdown parser.</p>
+
+<h2 id="insert-the-message" aria-label="Insert the message">Insert the message<a href="#insert-the-message" class="chulapa-heading-anchor" title="Permalink to Insert the message"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Insert the message</span></a></h2>
 
 <p>Separate the message from the preceding paragraph or list with a blank line.
 Place the attribute line immediately after the message, without a blank line
@@ -284,7 +289,9 @@ between them:</p>
 <p>Replace the message with your text. Use ordinary paragraphs for routine prose;
 for a concrete mistake readers need to avoid or fix, replace <code class="language-plaintext highlighter-rouge">alert-info</code> with
 <code class="language-plaintext highlighter-rouge">alert-warning</code>. Keep the spacing classes and keep the box short. Additional
-styles are in <a href="https://getbootstrap.com/docs/4.6/components/alerts/">Bootstrap’s alert reference</a>.</p><h2 id="add-a-callout-with-several-paragraphs" aria-label="Add a callout with several paragraphs">Add a callout with several paragraphs<a href="#add-a-callout-with-several-paragraphs" class="chulapa-heading-anchor" title="Permalink to Add a callout with several paragraphs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add a callout with several paragraphs</span></a></h2>
+styles are in <a href="https://getbootstrap.com/docs/4.6/components/alerts/">Bootstrap’s alert reference</a>.</p>
+
+<h2 id="add-a-callout-with-several-paragraphs" aria-label="Add a callout with several paragraphs">Add a callout with several paragraphs<a href="#add-a-callout-with-several-paragraphs" class="chulapa-heading-anchor" title="Permalink to Add a callout with several paragraphs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Add a callout with several paragraphs</span></a></h2>
 
 <p>Use the same alert classes on a container and add <code class="language-plaintext highlighter-rouge">markdown="1"</code> so kramdown
 formats the text inside it. Keep the opening and closing tags on their own
@@ -299,7 +306,9 @@ You can include a second paragraph or a list.
 </code></pre></div></div>
 
 <p>See the rendered <a href="./components#alert">callout example</a>. GitHub-style
-<code class="language-plaintext highlighter-rouge">&gt; [!NOTE]</code> syntax renders as a quote in the sample site’s kramdown setup.</p><h2 id="use-a-callout" aria-label="Use a callout">Use a callout<a href="#use-a-callout" class="chulapa-heading-anchor" title="Permalink to Use a callout"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use a callout</span></a></h2>
+<code class="language-plaintext highlighter-rouge">&gt; [!NOTE]</code> syntax renders as a quote in the sample site’s kramdown setup.</p>
+
+<h2 id="use-a-callout" aria-label="Use a callout">Use a callout<a href="#use-a-callout" class="chulapa-heading-anchor" title="Permalink to Use a callout"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Use a callout</span></a></h2>
 
 <p>In v2.3.0, replace the alert classes with one callout class.
 CSS adds a title and a Font Awesome icon. The background uses the skin color
@@ -367,7 +376,9 @@ the paragraph:</p>
 
 <p>See the <a href="./components#callouts">five previews</a> for a copyable example.
 To see callouts in another skin, open its preview from the <a href="../skins">skin gallery</a>
-and scroll to <strong>Callouts</strong> under <strong><span class="chulapa">Chulapa</span> components</strong>.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
+and scroll to <strong>Callouts</strong> under <strong><span class="chulapa">Chulapa</span> components</strong>.</p>
+
+<h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-heading-anchor" title="Permalink to Publish and verify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Publish and verify</span></a></h2>
 
 <p>Commit to the publishing branch and wait for <strong>Actions</strong> to succeed. Open the
 published article and check that the message is a padded box and the following
@@ -427,8 +438,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
             </div>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/markdown-cheatsheet">Markdown cheatsheet</a></p>
                     <p class="card-text small mb-0">Syntax specimens and rendered output</p>
@@ -436,8 +446,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></p>
                     <p class="card-text small mb-0">Translate month and weekday names in your content</p>
@@ -445,8 +454,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/58-content-toc">Add a table of contents inside an article</a></p>
                     <p class="card-text small mb-0">Insert heading links into the Markdown content</p>
@@ -454,8 +462,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></p>
                     <p class="card-text small mb-0">Link a source note from a sentence in your text</p>
@@ -463,8 +470,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/33-add-diagram">Add a Mermaid diagram</a></p>
                     <p class="card-text small mb-0">Render an accessible flowchart in a post or page</p>
@@ -472,8 +478,7 @@ line directly attached. For an old public page, use <a href="./42-unpublished-ch
                 </div>
               </li>
               <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" loading="lazy">
+                <div class="card chulapa-related h-100">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></p>
                     <p class="card-text small mb-0">Publish a standalone page on an existing site</p>
