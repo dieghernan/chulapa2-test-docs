@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-04 -->
+    <!-- Page build 2026-12-06 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -39,7 +39,7 @@
         "@graph": [
           {
             "@type": "WebPage",
-            "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#webpage",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome",
             "url": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome",
             "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#website" },
             "inLanguage": "en-US",
@@ -47,6 +47,7 @@
             "description": "The first post introduces Chulapa and explains how Bootstrap and a few configuration settings let each site have its own look without writing CSS.",
             "primaryImageOfPage": {
               "@type": "ImageObject",
+              "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#primaryimage",
               "url": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
             },
             "breadcrumb": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#breadcrumb" },
@@ -55,25 +56,12 @@
           {
             "@type": "BlogPosting",
             "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#article",
-            "mainEntityOfPage": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#webpage" },
+            "mainEntityOfPage": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome" },
             "headline": "Welcome",
             "inLanguage": "en-US",
             "description": "The first post introduces Chulapa and explains how Bootstrap and a few configuration settings let each site have its own look without writing CSS.",
             "datePublished": "2020-05-15T00:00:00+02:00",
-            "author": {
-              "@type": "Person",
-              "name": "dieghernan",
-              "image": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png",
-              "homeLocation": {
-                "@type": "Place",
-                "name": "Madrid, Spain"
-              },
-              "sameAs": [
-                "https://github.com/dieghernan/",
-                "https://dieghernan.github.io/",
-                "https://stackoverflow.com/users/7877917/dieghernan"
-              ]
-            },
+            "author": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#author" },
             "keywords": [
               "news",
               "bootstrap",
@@ -83,6 +71,21 @@
               "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/chulapa-madrid-hd.webp"
             ],
             "publisher": { "@id": "https://dieghernan.github.io/chulapa2-test-docs/#publisher" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://dieghernan.github.io/chulapa2-test-docs/#author",
+            "name": "dieghernan",
+            "image": "https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Madrid, Spain"
+            },
+            "sameAs": [
+              "https://github.com/dieghernan/",
+              "https://dieghernan.github.io/",
+              "https://stackoverflow.com/users/7877917/dieghernan"
+            ]
           },
           {
             "@type": "Person",
@@ -97,12 +100,14 @@
             "itemListElement": [
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#breadcrumb-1",
                 "position": 1,
                 "name": "Blog",
                 "item": "https://dieghernan.github.io/chulapa2-test-docs/blog/"
               },
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/chulapa2-test-docs/blog/20200515_welcome#breadcrumb-2",
                 "position": 2,
                 "name": "Welcome"
               }
