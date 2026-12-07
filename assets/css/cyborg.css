@@ -39,7 +39,7 @@
 }
 
       /*!
- * Bootswatch Cyborg 4.6.2, adapted for chulapa2.
+ * Bootswatch Cyborg 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -69,7 +69,6 @@ color-scheme: dark;
 --bs-heading-color: #fff;
 --bs-body-font-family: Roboto, system-ui, sans-serif;
 --bs-heading-font-family: Roboto, system-ui, sans-serif;
---bs-body-font-size: 0.875rem;
 --bs-primary-base: #2a9fd6;
 --bs-secondary-base: #555;
 --bs-success-base: #77b300;
@@ -325,7 +324,7 @@ color-scheme: dark;
 }
 
       /*!
- * Bootswatch Cyborg 4.6.2, adapted for chulapa2.
+ * Bootswatch Cyborg 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -355,7 +354,6 @@ color-scheme: dark;
 --bs-heading-color: #fff;
 --bs-body-font-family: Roboto, system-ui, sans-serif;
 --bs-heading-font-family: Roboto, system-ui, sans-serif;
---bs-body-font-size: 0.875rem;
 --bs-primary-base: #2a9fd6;
 --bs-secondary-base: #555;
 --bs-success-base: #77b300;

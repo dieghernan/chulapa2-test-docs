@@ -39,7 +39,7 @@
 }
 
       /*!
- * Bootswatch Litera 4.6.2, adapted for chulapa2.
+ * Bootswatch Litera 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -65,7 +65,7 @@ THE SOFTWARE.
 */
 color-scheme: light;
 --bs-fg-body: #343a40;
---bs-body-font-size: 1.063rem;
+--bs-body-font-size: 1.1rem;
 --bs-heading-font-weight: 700;
 --bs-primary-base: #4582ec;
 --bs-secondary-base: #adb5bd;
@@ -413,7 +413,7 @@ color-scheme: light;
 }
 
       /*!
- * Bootswatch Litera 4.6.2, adapted for chulapa2.
+ * Bootswatch Litera 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -439,7 +439,7 @@ THE SOFTWARE.
 */
 color-scheme: light;
 --bs-fg-body: #343a40;
---bs-body-font-size: 1.063rem;
+--bs-body-font-size: 1.1rem;
 --bs-heading-font-weight: 700;
 --bs-primary-base: #4582ec;
 --bs-secondary-base: #adb5bd;

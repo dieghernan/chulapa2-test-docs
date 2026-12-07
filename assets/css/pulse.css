@@ -39,7 +39,7 @@
 }
 
       /*!
- * Bootswatch Pulse 4.6.2, adapted for chulapa2.
+ * Bootswatch Pulse 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -65,7 +65,6 @@ THE SOFTWARE.
 */
 color-scheme: light;
 --bs-fg-body: #444;
---bs-body-font-size: 0.875rem;
 
 --bs-radius-1: 0;
 
@@ -352,7 +351,7 @@ color-scheme: light;
 }
 
       /*!
- * Bootswatch Pulse 4.6.2, adapted for chulapa2.
+ * Bootswatch Pulse 5.3.8, adapted for chulapa2.
 The MIT License (MIT)
 
 Copyright (c) 2013 Thomas Park
@@ -378,7 +377,6 @@ THE SOFTWARE.
 */
 color-scheme: light;
 --bs-fg-body: #444;
---bs-body-font-size: 0.875rem;
 
 --bs-radius-1: 0;
 
