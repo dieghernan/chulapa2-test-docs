@@ -118,9 +118,11 @@ https://dieghernan.github.io/chulapa2-test-docs/skins/electro
 https://dieghernan.github.io/chulapa2-test-docs/skins/mickie
 https://dieghernan.github.io/chulapa2-test-docs/skins/focal
 https://dieghernan.github.io/chulapa2-test-docs/skins/skeeblu
+https://dieghernan.github.io/chulapa2-test-docs/skins/cyborg
 https://dieghernan.github.io/chulapa2-test-docs/skins/media
 https://dieghernan.github.io/chulapa2-test-docs/skins/darkly
 https://dieghernan.github.io/chulapa2-test-docs/skins/flatly
+https://dieghernan.github.io/chulapa2-test-docs/skins/solar
 https://dieghernan.github.io/chulapa2-test-docs/skins/listen
 https://dieghernan.github.io/chulapa2-test-docs/skins/butterfly
 https://dieghernan.github.io/chulapa2-test-docs/skins/butterfly-dark
@@ -128,6 +130,7 @@ https://dieghernan.github.io/chulapa2-test-docs/skins/butterfly-dim
 https://dieghernan.github.io/chulapa2-test-docs/skins/united
 https://dieghernan.github.io/chulapa2-test-docs/skins/navi
 https://dieghernan.github.io/chulapa2-test-docs/skins/cerulean
+https://dieghernan.github.io/chulapa2-test-docs/skins/litera
 https://dieghernan.github.io/chulapa2-test-docs/skins/pulse
 https://dieghernan.github.io/chulapa2-test-docs/archive
 https://dieghernan.github.io/chulapa2-test-docs/categories
