@@ -161,11 +161,6 @@
 
 
 
-& :where(blockquote) {
-  background-color: rgb(3.2, 26.2, 50.8);
-  color: rgb(243.05, 248.8, 254.95);
-}
-
 & :where(.table thead) {
   --bs-table-bg: #1083fe;
   --bs-table-color: black;

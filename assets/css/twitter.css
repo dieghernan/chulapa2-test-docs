@@ -173,11 +173,6 @@
 }
 
 
-& :where(blockquote) {
-  background-color: rgb(209.8, 235, 252);
-  color: rgb(5.8, 31, 48);
-}
-
 & :where(.table thead) {
   --bs-table-bg: #1d9bf0;
   --bs-table-color: black;
@@ -354,11 +349,6 @@
   mask-image: none;
 }
 
-
-& :where(blockquote) {
-  background-color: rgb(5.8, 31, 48);
-  color: rgb(184.8, 192.05, 196.3);
-}
 
 & :where(.table thead) {
   --bs-table-bg: #1d9bf0;

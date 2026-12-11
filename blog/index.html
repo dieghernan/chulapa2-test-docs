@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -66,6 +66,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-test-docs/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
     <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -77,7 +80,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crete+Round&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/custom.css">
   </head>
   <body class="d-flex flex-column min-vh-100">
@@ -97,7 +100,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -165,7 +169,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -186,19 +191,29 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
           <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
             <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
@@ -227,7 +242,7 @@
     <span class="p-author h-card" hidden>
       <span class="p-name">dieghernan</span>
       <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <data class="u-photo" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png"></data>
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
@@ -237,7 +252,7 @@
       <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_why-chulapa">Why this blog is called <span class="chulapa">Chulapa</span></a></h2>
         <p class="fw-medium mb-0">From Madrid’s ceramic street signs to a typeface, a Jekyll theme and a blog</p>
-        <p class="mb-0 p-summary">Chulapa takes its name from a typeface inspired by Madrid’s ceramic street signs. Here’s how those letters connect the blog to San Isidro, La Paloma and a dance that fits on one tile.</p>
+        <p class="mb-0 p-summary"><span class="chulapa">Chulapa</span> takes its name from a typeface inspired by Madrid’s ceramic street signs. Here’s how those letters connect the blog to San Isidro, La Paloma and a dance that fits on one tile.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
         <p class="small fst-italic text-end mb-2"><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">20/11/2026</time>
@@ -253,7 +268,7 @@
     <span class="p-author h-card" hidden>
       <span class="p-name">dieghernan</span>
       <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <data class="u-photo" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png"></data>
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
@@ -263,7 +278,7 @@
       <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0">Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</a></h2>
         <p class="fw-medium mb-0">Reading series, copyable citations, callouts and more ways to subscribe</p>
-        <p class="mb-0 p-summary">Chulapa v2.3.0 adds reading series, APA and BibTeX citations, CSS callouts and JSON Feed. It also improves search, keyboard navigation and the starter examples.</p>
+        <p class="mb-0 p-summary"><span class="chulapa">Chulapa</span> v2.3.0 adds reading series, APA and BibTeX citations, CSS callouts and JSON Feed. It also improves search, keyboard navigation and the starter examples.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
         <p class="small fst-italic text-end mb-2"><time class="dt-published" datetime="2026-11-20T00:00:00+01:00">20/11/2026</time>
@@ -307,7 +322,7 @@
     <span class="p-author h-card" hidden>
       <span class="p-name">dieghernan</span>
       <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-      <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+      <data class="u-photo" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png"></data>
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-image" aria-hidden="true">
@@ -317,7 +332,7 @@
       <article class="card-body gap-2">
         <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0"><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</a></h2>
         <p class="fw-medium mb-0">Dark mode, diagrams, galleries and new starter examples</p>
-        <p class="mb-0 p-summary">Chulapa v2.2.0 is out, with support for light and dark skins, Mermaid diagrams, PhotoSwipe galleries, new starter examples and several improvements across the theme.</p>
+        <p class="mb-0 p-summary"><span class="chulapa">Chulapa</span> v2.2.0 is out, with support for light and dark skins, Mermaid diagrams, PhotoSwipe galleries, new starter examples and several improvements across the theme.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
         <p class="small fst-italic text-end mb-2"><time class="dt-published" datetime="2026-10-22T00:00:00+02:00">22/10/2026</time>
@@ -363,10 +378,10 @@
                 </ul>
             </nav>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>

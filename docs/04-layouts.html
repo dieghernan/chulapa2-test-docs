@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -73,6 +73,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-test-docs/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
     <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -84,7 +87,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crete+Round&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/custom.css">
     <script defer id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"
             integrity="sha384-OrHfGTnIbkl0do3N76qW/uWr38o91N05sbSPuYBPLH+hG8X/dNSrjZf3AGjzrCwC" crossorigin="anonymous"></script>
@@ -106,7 +109,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -174,7 +178,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -195,19 +200,29 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
           <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
             <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
@@ -218,12 +233,12 @@
       </dialog>
     </header>
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/04-layouts" hidden></a>
-      <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" alt="" hidden>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/docs/04-layouts" hidden>https://dieghernan.github.io/chulapa2-test-docs/docs/04-layouts</a>
+      <data class="u-photo u-featured" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-docs.png" hidden></data>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
         <a class="u-url" href="https://github.com/dieghernan/">dieghernan</a>
-        <img class="u-photo" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png" alt="">
+        <data class="u-photo" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/dieghernan-avatar.png"></data>
         <span class="p-region">Madrid, Spain</span>
       </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
@@ -239,13 +254,13 @@
       <div class="container">
         <div class="row my-1 small">
           <div class="col lg:col-8 lg:offset-2">
-            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+            <nav class="chulapa-breadcrumb" aria-label="Breadcrumb">
               <ol class="breadcrumb">
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/">Home</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/docs">Docs</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/docs/04-layouts">Layouts and snippets</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/docs/04-layouts"><span>Layouts and snippets</span></a></li>
               </ol>
             </nav>
           </div>
@@ -1152,45 +1167,45 @@ See <a href="./23-change-color">Change a color</a> for editing steps.</p>
 
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-1218" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="2000">
   <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/mindaugas-petrutis-RxEHnSDyH5I-unsplash.jpg" alt="" loading="lazy" />
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/leigh-cooper-ImiT5XEi3Wk-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/patri-k5C0uJ6AIvo-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/quique-olivar-CRMjqDZwxS4-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 7 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/david-monje-YwrD58FfX9g-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 8 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 9 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/fran-velasco-2OZrVix-nek-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/quique-olivar-CRMjqDZwxS4-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/city-spain-dense-17658.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 7 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 8 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/mindaugas-petrutis-RxEHnSDyH5I-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 9 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/patri-k5C0uJ6AIvo-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 10 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="" loading="lazy" />
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/leigh-cooper-ImiT5XEi3Wk-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 11 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/yellow-and-beige-high-rise-building-3254729.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 12 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 13 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="" loading="lazy" />
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/david-monje-YwrD58FfX9g-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 14 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 15 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 16 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 17 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="" loading="lazy" />
-    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 18 of 20">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 15 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/mario-gutierrez-dH7GC5QqO7Y-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 16 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 17 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="" loading="lazy" />
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 18 of 20">
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 19 of 20">
       <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/jose-antonio-gallego-vazquez-oTy2TfgAVAc-unsplash.jpg" alt="" loading="lazy" />
     </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 20 of 20">
-      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/city-spain-dense-17658.jpg" alt="" loading="lazy" />
+      <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="" loading="lazy" />
     </div>
   </div>
   <div class="d-flex flex-wrap align-items-center justify-content-center gap-3">
@@ -1306,7 +1321,16 @@ explains where to find the video ID.</p>
   <meta itemprop="uploadDate" content="2019-07-27T21:44:00+02:00" />
   <meta itemprop="description" content="Exploring Menorca with a Mavic Pro drone in 2019." />
   <meta itemprop="duration" content="PT2M52S" />
-  <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+  <link itemprop="embedUrl" href="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" />
+  <div class="ratio-16x9 position-relative overflow-hidden rounded-5 bg-2" data-chulapa-youtube="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" data-video-title="Menorca - Isla Bonita" data-play-label="Play Menorca - Isla Bonita">
+    <img class="d-block w-100 h-100 object-fit-cover" src="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg" alt="" loading="lazy" decoding="async" />
+    <a class="chulapa-youtube-activation d-flex position-absolute top-0 start-0 w-100 h-100 align-items-center justify-content-center border-0 bg-transparent" href="https://www.youtube.com/watch?v=1hXYuWTWVww" aria-label="Watch Menorca - Isla Bonita on YouTube">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="72" height="72">
+        <path fill="#FF0033" d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"></path>
+        <path fill="#FFFFFF" d="M6.4 5.209v4.818l4.157-2.408z"></path>
+      </svg>
+    </a>
+  </div>
 </div>
 <script type="application/ld+json">
   {
@@ -1425,7 +1449,16 @@ Content Security Policy.</p>
   <meta itemprop="uploadDate" content="2019-07-27T21:44:00+02:00" />
   <meta itemprop="description" content="Exploring Menorca with a Mavic Pro drone in 2019." />
   <meta itemprop="duration" content="PT2M52S" />
-  <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+  <link itemprop="embedUrl" href="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" />
+  <div class="ratio-16x9 position-relative overflow-hidden rounded-5 bg-2" data-chulapa-youtube="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" data-video-title="Menorca - Isla Bonita" data-play-label="Play Menorca - Isla Bonita">
+    <img class="d-block w-100 h-100 object-fit-cover" src="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg" alt="" loading="lazy" decoding="async" />
+    <a class="chulapa-youtube-activation d-flex position-absolute top-0 start-0 w-100 h-100 align-items-center justify-content-center border-0 bg-transparent" href="https://www.youtube.com/watch?v=1hXYuWTWVww" aria-label="Watch Menorca - Isla Bonita on YouTube">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="72" height="72">
+        <path fill="#FF0033" d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"></path>
+        <path fill="#FFFFFF" d="M6.4 5.209v4.818l4.157-2.408z"></path>
+      </svg>
+    </a>
+  </div>
 </div>
 <script type="application/ld+json">
   {
@@ -1854,7 +1887,7 @@ For custom layouts, consult the
             <div class="d-flex flex-column gap-2">
               <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-tag small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="tags" aria-label="Tags">
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/docs/tags#docs" rel="tag">docs</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/docs/tags#content" rel="tag">content</a></li>
             </ul>
@@ -1865,10 +1898,10 @@ For custom layouts, consult the
       </div>
     </main>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
@@ -1887,9 +1920,15 @@ For custom layouts, consult the
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/carousel.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/ch_ytdefer/ch_ytdefer.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
-    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
+            data-label="Copy code to clipboard"
+            data-copied="Copied!"
+            data-copied-spoken="Code copied to clipboard"
+            data-failed="Unable to copy"
+            data-failed-spoken="Unable to copy code"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_mermaid.js"></script>
   </body>
 </html>

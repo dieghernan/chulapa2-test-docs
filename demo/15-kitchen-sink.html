@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -170,6 +170,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-test-docs/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/color-mode.js"></script>
     <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://chulapa.goatcounter.com/count"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -181,7 +184,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crete+Round&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-test-docs/assets/css/custom.css">
     <script defer id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"
             integrity="sha384-OrHfGTnIbkl0do3N76qW/uWr38o91N05sbSPuYBPLH+hG8X/dNSrjZf3AGjzrCwC" crossorigin="anonymous"></script>
@@ -203,7 +206,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span>Home</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -271,7 +275,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -292,19 +297,29 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
           <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-test-docs/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-test-docs/search" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
             <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
@@ -315,12 +330,12 @@
       </dialog>
     </header>
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" hidden></a>
-      <img class="u-photo u-featured" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" alt="" hidden>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink" hidden>https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink</a>
+      <data class="u-photo u-featured" value="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" hidden></data>
       <data class="dt-published" value="2026-11-14T00:00:00+01:00" hidden></data>
       <data class="dt-updated" value="2026-11-14T00:00:00+01:00" hidden></data>
       <header class="chulapa-header text-start">
-        <img class="chulapa-header-banner" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png"
+        <img class="chulapa-header-banner" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/site/banner-demos.png" fetchpriority="high"
              alt="">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -343,13 +358,13 @@
       <div class="container">
         <div class="row my-1 small">
           <div class="col lg:col-5 lg:offset-2">
-            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+            <nav class="chulapa-breadcrumb" aria-label="Breadcrumb">
               <ol class="breadcrumb">
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/">Home</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo">Demos</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink">Kitchen Sink</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-test-docs/demo/15-kitchen-sink"><span>Kitchen Sink</span></a></li>
               </ol>
             </nav>
             <p class="chulapa-page-date mb-0">
@@ -446,7 +461,7 @@ for setup.</p>
     <p class="mb-0">Part 1 of 2</p>
     <div class="chulapa-series-controls">
       <progress class="chulapa-series-progress" value="1" max="2" aria-label="Component demos progress, Part 1 of 2">1 of 2</progress>
-      <nav class="chulapa-series-nav d-grid grid-cols-2 gap-1" aria-label="Component demos previous and next">
+      <nav class="chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1" aria-label="Component demos previous and next">
         <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled=""><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous</button>
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/demo/13-mermaid" title="Mermaid diagrams">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: Mermaid diagrams</span></a>
       </nav>
@@ -455,8 +470,8 @@ for setup.</p>
       <summary>Series index<span class="visually-hidden">: Component demos</span></summary>
       <nav aria-label="Component demos">
         <ol class="mb-0 ps-6">
-        <li><span class="chulapa-series-item fw-bold" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></li>
+        <li><span class="chulapa-series-item fw-bold fg-3" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/demo/13-mermaid">Mermaid diagrams</a></li>
         </ol>
       </nav>
     </details>
@@ -466,7 +481,7 @@ for setup.</p>
     <p class="mb-0">Part 11 of 11</p>
     <div class="chulapa-series-controls">
       <progress class="chulapa-series-progress" value="11" max="11" aria-label="Site identity and content progress, Part 11 of 11">11 of 11</progress>
-      <nav class="chulapa-series-nav d-grid grid-cols-2 gap-1" aria-label="Site identity and content previous and next">
+      <nav class="chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1" aria-label="Site identity and content previous and next">
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-test-docs/docs/63-tag-category-clouds" title="Add tag and category indexes for your posts"><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous<span class="visually-hidden">: Add tag and category indexes for your posts</span></a>
         <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled="">Next<i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </nav>
@@ -475,17 +490,17 @@ for setup.</p>
       <summary>Series index<span class="visually-hidden">: Site identity and content</span></summary>
       <nav aria-label="Site identity and content">
         <ol class="mb-0 ps-6">
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/14-site-details">Change your site’s name and author</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/58-content-toc">Add a table of contents inside an article</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/49-add-alert">Add an information or warning box</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/50-add-caption">Add a caption below an image</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/54-add-icon">Add a Font Awesome icon to an article</a></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-test-docs/docs/63-tag-category-clouds">Add tag and category indexes for your posts</a></li>
-        <li><span class="chulapa-series-item fw-bold" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/14-site-details">Change your site’s name and author</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/15-create-post">Create and publish a post</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/16-create-page">Create a page and link it from the menu</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/61-localize-date">Display an article date in another language</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/58-content-toc">Add a table of contents inside an article</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/49-add-alert">Add an information or warning box</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/50-add-caption">Add a caption below an image</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/51-add-footnote">Add a footnote to an article</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/54-add-icon">Add a Font Awesome icon to an article</a></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-test-docs/docs/63-tag-category-clouds">Add tag and category indexes for your posts</a></li>
+        <li><span class="chulapa-series-item fw-bold fg-3" aria-current="page">Kitchen Sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
         </ol>
       </nav>
     </details>
@@ -700,7 +715,7 @@ opens the starter guide, and the secondary links lead to supporting material.</p
 <p>Select an image to open PhotoSwipe. Use the arrow keys to browse and press
 Escape to return to the gallery.</p>
 
-<div class="chulapa-masonry my-5" data-photoswipe-gallery="masonry">
+<div class="chulapa-masonry my-5" data-photoswipe-gallery="masonry" data-viewer-label="Image gallery" data-viewer-close="Close" data-viewer-zoom="Zoom" data-viewer-previous="Previous" data-viewer-next="Next" data-viewer-error="The image cannot be loaded.">
   <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" aria-label="Open image 1">
     <img class="chulapa-masonry-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
   </a>
@@ -717,7 +732,7 @@ Escape to return to the gallery.</p>
 <p>Use the previous and next controls to change slides, or open a slide to zoom
 in with PhotoSwipe.</p>
 
-<div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="false" data-photoswipe-gallery="carousel">
+<div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-173" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="false" data-photoswipe-gallery="carousel" data-viewer-label="Image gallery" data-viewer-close="Close" data-viewer-zoom="Zoom" data-viewer-previous="Previous" data-viewer-next="Next" data-viewer-error="The image cannot be loaded.">
   <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 3">
       <a class="chulapa-photoswipe-item d-block" href="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" aria-label="Open image 1">
         <img class="chulapa-carousel-img" src="https://dieghernan.github.io/chulapa2-test-docs/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="" loading="lazy" />
@@ -841,12 +856,12 @@ in with PhotoSwipe.</p>
             <li class="col-6">
               <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261022_chulapa-v2-2-0" rel="prev">
                 <i class="bi bi-chevron-left" aria-hidden="true"></i>
-                <span class="text-truncate"><span class="visually-hidden">Previous: </span>Chulapa v2.2.0: more ways to make your site yours</span>
+                <span class="text-truncate"><span class="visually-hidden">Previous: </span><span class="chulapa">Chulapa</span> v2.2.0: more ways to make your site yours</span>
               </a>
             </li>
             <li class="col-6 ms-auto">
               <a class="btn-solid theme-primary w-100 justify-content-end rounded-start-0 rounded-end" href="https://dieghernan.github.io/chulapa2-test-docs/blog/20261120_chulapa-v2-3-0" rel="next">
-                <span class="text-truncate"><span class="visually-hidden">Next: </span>Series, citations and feeds in Chulapa v2.3.0</span>
+                <span class="text-truncate"><span class="visually-hidden">Next: </span>Series, citations and feeds in <span class="chulapa">Chulapa</span> v2.3.0</span>
                 <i class="bi bi-chevron-right" aria-hidden="true"></i>
               </a>
             </li>
@@ -855,13 +870,13 @@ in with PhotoSwipe.</p>
             <div class="d-flex flex-column gap-2">
               <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-folder2-open small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Categories">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="categories" aria-label="Categories">
               <li><a class="badge theme-secondary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/category#demo" rel="tag">demo</a></li>
             </ul>
           </div>
               <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-tag small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="tags" aria-label="Tags">
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#layout-default" rel="tag">layout-default</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#header-post" rel="tag">header-post</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-test-docs/demo/tags#social-links" rel="tag">social-links</a></li>
@@ -948,23 +963,8 @@ in with PhotoSwipe.</p>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/02-plainpage-img">Plain page with image</a></p>
-                    <p class="card-text small mb-0">Expanding the layout</p>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/11-related">Related</a></p>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/07-guestauthor-no-avatar">Guest author</a></p>
-                    <p class="card-text small mb-0">But no location or image</p>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/14-photoswipe">PhotoSwipe image galleries</a></p>
+                    <p class="card-text small mb-0">Open, zoom and explore images</p>
                   </div>
                 </div>
               </li>
@@ -986,8 +986,23 @@ in with PhotoSwipe.</p>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/04-heroproject">Use MathJax</a></p>
-                    <p class="card-text small mb-0">Project page with a hero header</p>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/07-guestauthor-no-avatar">Guest author</a></p>
+                    <p class="card-text small mb-0">But no location or image</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/02-plainpage-img">Plain page with image</a></p>
+                    <p class="card-text small mb-0">Expanding the layout</p>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-test-docs/demo/11-related">Related</a></p>
                   </div>
                 </div>
               </li>
@@ -999,10 +1014,10 @@ in with PhotoSwipe.</p>
       </div>
     </main>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-test-docs/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/" title="My blog" aria-label="My blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
@@ -1024,7 +1039,12 @@ in with PhotoSwipe.</p>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_photoswipe.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_search.js"></script>
-    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
+            data-label="Copy code to clipboard"
+            data-copied="Copied!"
+            data-copied-spoken="Code copied to clipboard"
+            data-failed="Unable to copy"
+            data-failed-spoken="Unable to copy code"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-test-docs/assets/js/chulapa_mermaid.js"></script>
   </body>
 </html>
