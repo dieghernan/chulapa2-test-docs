@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,6 +39,7 @@
   }
 }
 
+      
       color-scheme: dark;
 --bs-heading-font-family: Comfortaa;
 --bs-body-font-size: 1.1rem;
@@ -46,11 +48,9 @@
 --bs-primary-base: #FF550B;
 --bs-secondary-base: #303030;
 --bs-success-base: #015668;
---bs-danger-base: #ff4661;
---bs-info-base: #0e7bbe;
+--bs-danger-base: #FF304F;
+--bs-info-base: #0F81C7;
 --bs-warning-base: #0DE2EA;
-/* Chulapa's Deeply set the previous and next links in its primary color. */
---chulapa-post-nav-color: var(--bs-primary-fg);
 
 /*!
 MIT License
@@ -182,14 +182,20 @@ SOFTWARE.
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
@@ -197,12 +203,16 @@ SOFTWARE.
 
 
 
-& :where(a:not([class])) {
-  text-decoration-thickness: 2px;
-}
 
-& :where(.alert) {
-  --bs-alert-border-width: 0;
+
+
+
+
+
+
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 
 
@@ -215,13 +225,14 @@ SOFTWARE.
 --tophat-deeply-panel: rgb(12.75, 12.75, 12.75);
 --tophat-deeply-recessed: rgb(21.628378378378386, 24.250000000000004, 26.871621621621628);
 --tophat-deeply-border: rgba(0, 0, 0, 0.6);
---chulapa-skin-nav-bg: black;
---chulapa-skin-nav-fg: rgb(127.5, 127.5, 127.5);
---chulapa-skin-nav-hover: rgb(191.25, 191.25, 191.25);
+/* TopHat's .navbar-dark.bg-primary, with Bootstrap 4's navbar-dark link colors
+   flattened on its #111111 surface. */
+--chulapa-skin-nav-bg: #111111;
+--chulapa-skin-nav-fg: rgb(136, 136, 136);
+--chulapa-skin-nav-hover: #fff;
 --chulapa-skin-nav-active: #fff;
 --chulapa-skin-nav-brand: #fff;
---chulapa-skin-nav-disabled: #333333;
---chulapa-skin-nav-hover-bg: rgb(25.5, 25.5, 25.5);
+--chulapa-skin-nav-disabled: rgb(76.5, 76.5, 76.5);
 
 & :where(.chulapa-navbar) {
   --bs-bg-1: var(--chulapa-skin-nav-bg);
@@ -234,32 +245,35 @@ SOFTWARE.
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
-& :where(.chulapa-navbar .nav-link:is(:hover, :focus-visible)) {
-  background-color: var(--chulapa-skin-nav-hover-bg);
-}
 
 
 
-& :where(.navbar.bg-primary) {
-  background-color: #111111;
-}
+
+
+
+
+
 
 & :where(.chulapa-navbar .navbar-toggler) {
-  --bs-btn-color: rgba(255, 255, 255, 0.4);
   --bs-btn-border-color: rgba(255, 255, 255, 0.1);
-  --bs-btn-bg: transparent;
 }
 
 & :where(.form-control) {
@@ -295,9 +309,9 @@ SOFTWARE.
   --bs-pagination-hover-bg: transparent;
   --bs-pagination-hover-border-color: var(--tophat-deeply-border);
   --bs-pagination-active-color: #fff;
-  --bs-pagination-active-bg: rgb(from var(--bs-primary-base) r g b / 0.9);
+  --bs-pagination-active-bg: transparent;
   --bs-pagination-active-border-color: var(--tophat-deeply-border);
-  --bs-pagination-disabled-bg: rgba(85, 85, 85, 0.3);
+  --bs-pagination-disabled-bg: transparent;
   --bs-pagination-disabled-border-color: var(--tophat-deeply-border);
 }
 
@@ -305,22 +319,9 @@ SOFTWARE.
   --bs-card-bg: var(--tophat-deeply-panel);
   --bs-card-border-color: var(--tophat-deeply-border);
   --bs-card-cap-bg: rgb(110.49999999999999, 110.49999999999999, 110.49999999999999);
-}
-
-& :where(.card .card-header, .card .card-footer) {
-  background-color: inherit;
-}
-
-& :where(.card.bg-primary, .card.theme-primary, .card.bg-light) {
-  --bs-card-color: var(--tophat-dark);
-}
-
-& :where(.card.bg-primary, .card.theme-primary) {
-  --bs-card-bg: var(--bs-primary-base);
-}
-
-& :where(.card.bg-light) {
-  --bs-card-bg: var(--tophat-light);
+  /* TopHat's #cccccc text reads at 3.18:1 on its gray card caps; white reads
+     at 5.1:1. */
+  --bs-card-cap-color: #fff;
 }
 
 & :where(.dialog) {
@@ -331,11 +332,6 @@ SOFTWARE.
 & :where(.progress) {
   --bs-progress-bg: var(--tophat-deeply-recessed);
   --bs-progress-box-shadow: inset 0 0.1rem 0.1rem rgba(0, 0, 0, 0.1);
-}
-
-& :where(.progress-bar) {
-  --bs-progress-bar-color: #6c757d;
-  color: var(--bs-progress-bar-color);
 }
 
 & :where(.list-group) {
@@ -351,177 +347,44 @@ SOFTWARE.
 }
 
 & :where(.breadcrumb) {
-  --bs-breadcrumb-bg: #212529;
   --bs-breadcrumb-link-active-color: #adb5bd;
 }
 
-& :where(.toast) {
-  --bs-toast-bg: rgba(85, 85, 85, 0.4);
-  --bs-toast-header-bg: var(--bs-toast-bg);
-}
-
-& :where(pre:not(.highlight pre)) {
-  background-color: var(--bs-fg-body);
-  color: var(--bs-bg-body);
-}
-
-& :where(.alert) {
-  --bs-theme-bg-subtle: var(--bs-theme-bg);
-  --bs-theme-fg: var(--bs-theme-contrast);
-  --bs-alert-link-color: var(--bs-theme-contrast, var(--bs-link-color));
-}
-
-& :where(.alert a) {
-  text-decoration: underline;
-}
-
 & :where(.table) {
-  --bs-table-color: #fff;
   --bs-table-border-color: rgba(255, 255, 255, 0.3);
 }
 
 & :where(.table-striped > tbody > tr:nth-of-type(odd) > *) {
-  --bs-table-bg-type: var(--deeply-table-stripe, rgba(255, 255, 255, 0.05));
+  --bs-table-bg-type: rgba(255, 255, 255, 0.05);
 }
 
 & :where(.table-hover > tbody > tr:hover > *) {
-  --bs-table-bg-state: var(--deeply-table-hover, rgba(255, 255, 255, 0.075));
+  --bs-table-bg-state: rgba(255, 255, 255, 0.075);
 }
 
 
 
-  
-& :where(.table:is(.theme-primary, .table-primary), .table :is(.theme-primary, .table-primary)) {
-  --bs-theme-bg-subtle: var(--bs-primary-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(240.5, 72.9385245902, 0);
+/* Use the skin's tinted alert surfaces, borders and corners, and keep the
+   callout's band, title and icon. */
+& :is(.callout-note, .callout-tip, .callout-important, .callout-warning,
+  .callout-caution):not(:where(.chulapa-landing *)) {
+  background-color: var(--_callout-subtle);
+  border-color: var(--_callout-border);
+  border-radius: var(--bs-radius-7);
 }
 
-  
-& :where(.table:is(.theme-secondary, .table-secondary), .table :is(.theme-secondary, .table-secondary)) {
-  --bs-theme-bg-subtle: var(--bs-secondary-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(124.5, 124.5, 124.5);
-}
-
-  
-& :where(.table:is(.theme-success, .table-success), .table :is(.theme-success, .table-success)) {
-  --bs-theme-bg-subtle: var(--bs-success-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(0.7571428571, 65.1142857143, 78.7428571429);
-}
-
-  
-& :where(.table:is(.theme-info, .table-info), .table :is(.theme-info, .table-info)) {
-  --bs-theme-bg-subtle: var(--bs-info-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(12.25, 107.625, 166.25);
-}
-
-  
-& :where(.table:is(.theme-danger, .table-danger), .table :is(.theme-danger, .table-danger)) {
-  --bs-theme-bg-subtle: var(--bs-danger-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(255, 44.5, 75.2216216216);
-}
-
-  
-& :where(.table:is(.theme-warning, .table-warning), .table :is(.theme-warning, .table-warning)) {
-  --bs-theme-bg-subtle: var(--bs-warning-base);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(11.6578947368, 202.6680161943, 209.8421052632);
-}
-
-
-& :where(.table.table-light, .table .table-light) {
-  --bs-theme-bg-subtle: var(--tophat-light);
-  --bs-theme-fg: var(--tophat-dark);
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: rgb(219.25, 219.25, 219.25);
-}
-
-& :where(.table.table-dark, .table .table-dark) {
-  --bs-theme-bg-subtle: var(--tophat-dark);
-  --bs-theme-fg: #fff;
-  --deeply-table-stripe: transparent;
-  --deeply-table-hover: black;
-}
-
-& :where(.table .table-active) {
-  --bs-table-bg-state: rgba(0, 0, 0, 0.075);
-  --deeply-table-hover: rgba(0, 0, 0, 0.075);
-}
-
-& :where(.table-hover .table-active:hover > *) {
-  --bs-table-color-state: rgb(70%, 70%, 70%);
-}
-
-
-
-
-  
-  
-  
-  
-  
-& :where(.theme-primary .btn-solid, .theme-primary.btn-solid) {
-  --bs-btn-color: #ffffff;
-  --bs-btn-hover-color: #ffffff;
-  --bs-btn-active-color: #ffffff;
-  --bs-btn-disabled-color: #ffffff;
-}
-  
-
-  
-  
-  
-  
-  
-& :where(.theme-danger .btn-solid, .theme-danger.btn-solid) {
-  --bs-btn-color: #ffffff;
-  --bs-btn-hover-color: #ffffff;
-  --bs-btn-active-color: #ffffff;
-  --bs-btn-disabled-color: #ffffff;
-}
-  
-
-
-
-
-
-
-  
-  
-  
-  
-  
-& :where(.theme-secondary .btn-outline, .theme-secondary.btn-outline) {
-  --bs-btn-color: #787878;
-  --bs-btn-border-color: #787878;
-}
-  
-
-  
-  
-  
-  
-  
-& :where(.theme-success .btn-outline, .theme-success.btn-outline) {
-  --bs-btn-color: #40808e;
-  --bs-btn-border-color: #40808e;
-}
+& .callout-note { --_callout-subtle: var(--bs-info-bg-subtle); --_callout-border: var(--bs-info-border); }
+& .callout-tip { --_callout-subtle: var(--bs-success-bg-subtle); --_callout-border: var(--bs-success-border); }
+& .callout-important { --_callout-subtle: var(--bs-primary-bg-subtle); --_callout-border: var(--bs-primary-border); }
+& .callout-warning { --_callout-subtle: var(--bs-warning-bg-subtle); --_callout-border: var(--bs-warning-border); }
+& .callout-caution { --_callout-subtle: var(--bs-danger-bg-subtle); --_callout-border: var(--bs-danger-border); }
 }
     
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -550,6 +413,7 @@ SOFTWARE.
   }
 }
 
+      
       color-scheme: dark;
 --bs-heading-font-family: Comfortaa;
 --bs-body-font-size: 1.1rem;
@@ -558,11 +422,9 @@ SOFTWARE.
 --bs-primary-base: #FF550B;
 --bs-secondary-base: #303030;
 --bs-success-base: #015668;
---bs-danger-base: #ff4661;
---bs-info-base: #0e7bbe;
+--bs-danger-base: #FF304F;
+--bs-info-base: #0F81C7;
 --bs-warning-base: #0DE2EA;
-/* Chulapa's Deeply set the previous and next links in its primary color. */
---chulapa-post-nav-color: var(--bs-primary-fg);
 
 /*!
 MIT License
@@ -694,14 +556,20 @@ SOFTWARE.
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
@@ -709,14 +577,34 @@ SOFTWARE.
 
 
 
-& :where(a:not([class])) {
-  text-decoration-thickness: 2px;
+
+
+
+
+
+
+
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 
-& :where(.alert) {
-  --bs-alert-border-width: 0;
+
+
+/* Use the skin's tinted alert surfaces, borders and corners, and keep the
+   callout's band, title and icon. */
+& :is(.callout-note, .callout-tip, .callout-important, .callout-warning,
+  .callout-caution):not(:where(.chulapa-landing *)) {
+  background-color: var(--_callout-subtle);
+  border-color: var(--_callout-border);
+  border-radius: var(--bs-radius-7);
 }
 
+& .callout-note { --_callout-subtle: var(--bs-info-bg-subtle); --_callout-border: var(--bs-info-border); }
+& .callout-tip { --_callout-subtle: var(--bs-success-bg-subtle); --_callout-border: var(--bs-success-border); }
+& .callout-important { --_callout-subtle: var(--bs-primary-bg-subtle); --_callout-border: var(--bs-primary-border); }
+& .callout-warning { --_callout-subtle: var(--bs-warning-bg-subtle); --_callout-border: var(--bs-warning-border); }
+& .callout-caution { --_callout-subtle: var(--bs-danger-bg-subtle); --_callout-border: var(--bs-danger-border); }
 
 color-scheme: light;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
@@ -760,7 +648,8 @@ color-scheme: light;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) min(l, 0.42) min(c, 0.14) h / 1);
@@ -775,16 +664,17 @@ color-scheme: light;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) min(l, 0.34) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) min(l, 0.42) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) min(l, 0.34) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

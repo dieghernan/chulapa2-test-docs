@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,12 +39,19 @@
   }
 }
 
+      
       color-scheme: dark;
---chulapa-footer-color: #c1c2c2;
+--chulapa-footer-color: #fff;
 --chulapa-footer-link-color: #1d9bf0;
 --chulapa-footer-link-hover-color: rgb(9.0980392157%, 48.6274509804%, 75.2941176471%);
 --bs-bg-body: #000;
---bs-fg-body: #c1c2c2;
+--bs-fg-body: #fff;
+/* X's neutral grays. */
+--bs-bg-1: #141414;
+--bs-bg-2: #1c1c1c;
+--bs-bg-3: #262626;
+--bs-bg-4: #383838;
+--bs-fg-3: #999999;
 --bs-code-color: #e9468e;
 --bs-body-font-family: "Libre Franklin", Roboto, Helvetica, Arial, sans-serif;
 --bs-heading-font-family: "Libre Franklin", Roboto, Helvetica, Arial, sans-serif;
@@ -65,7 +73,7 @@
 --bs-primary-fg-emphasis: color-mix(in srgb, var(--bs-primary-base) 15%, var(--bs-fg-body));
 --bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-primary-fg-emphasis);
---bs-primary-contrast: black;
+--bs-primary-contrast: white;
 
 --bs-secondary-bg: var(--bs-secondary-base);
 --bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 12%, var(--bs-bg-body));
@@ -74,7 +82,7 @@
 --bs-secondary-fg-emphasis: color-mix(in srgb, var(--bs-secondary-base) 15%, var(--bs-fg-body));
 --bs-secondary-border: var(--bs-secondary-fg);
 --bs-secondary-focus-ring: var(--bs-secondary-fg-emphasis);
---bs-secondary-contrast: black;
+--bs-secondary-contrast: white;
 
 --bs-success-bg: var(--bs-success-base);
 --bs-success-bg-subtle: color-mix(in srgb, var(--bs-success-base) 12%, var(--bs-bg-body));
@@ -83,7 +91,7 @@
 --bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-fg-body));
 --bs-success-border: var(--bs-success-fg);
 --bs-success-focus-ring: var(--bs-success-fg-emphasis);
---bs-success-contrast: black;
+--bs-success-contrast: white;
 
 --bs-warning-bg: var(--bs-warning-base);
 --bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 12%, var(--bs-bg-body));
@@ -92,7 +100,7 @@
 --bs-warning-fg-emphasis: color-mix(in srgb, var(--bs-warning-base) 15%, var(--bs-fg-body));
 --bs-warning-border: var(--bs-warning-fg);
 --bs-warning-focus-ring: var(--bs-warning-fg-emphasis);
---bs-warning-contrast: black;
+--bs-warning-contrast: white;
 
 --bs-danger-bg: var(--bs-danger-base);
 --bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 12%, var(--bs-bg-body));
@@ -101,7 +109,7 @@
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -129,13 +137,16 @@
   
 }
 
---bs-primary-bg: #177bbe;
---bs-success-bg: #00875a;
---bs-warning-bg: #bc5a00;
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-primary-bg: #177abc;
+--bs-secondary-bg: #687782;
+--bs-success-bg: #008659;
+--bs-warning-bg: #ba5900;
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: #000;
---chulapa-hero-color: #c1c2c2;
---chulapa-skin-nav-fg: #c1c2c2;
+--chulapa-hero-color: #fff;
+--chulapa-skin-nav-fg: #fff;
 --chulapa-skin-nav-hover: #1d9bf0;
 --chulapa-skin-nav-active: #1d9bf0;
 --chulapa-skin-nav-disabled: #333333;
@@ -150,16 +161,29 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
+
+
+
+
+
+
+
 
 
 
@@ -175,6 +199,7 @@
 & :where(.table thead) {
   --bs-table-bg: #1d9bf0;
   --bs-table-color: black;
+  --bs-table-striped-color: black;
 }
 
 & :where(.pagination) {
@@ -186,7 +211,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -215,6 +241,7 @@
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-color: #14171a;
 --chulapa-footer-link-color: #177bbe;
@@ -242,7 +269,7 @@
 --bs-primary-fg-emphasis: color-mix(in srgb, var(--bs-primary-base) 15%, var(--bs-fg-body));
 --bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-primary-fg-emphasis);
---bs-primary-contrast: black;
+--bs-primary-contrast: white;
 
 --bs-secondary-bg: var(--bs-secondary-base);
 --bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 12%, var(--bs-bg-body));
@@ -251,7 +278,7 @@
 --bs-secondary-fg-emphasis: color-mix(in srgb, var(--bs-secondary-base) 15%, var(--bs-fg-body));
 --bs-secondary-border: var(--bs-secondary-fg);
 --bs-secondary-focus-ring: var(--bs-secondary-fg-emphasis);
---bs-secondary-contrast: black;
+--bs-secondary-contrast: white;
 
 --bs-success-bg: var(--bs-success-base);
 --bs-success-bg-subtle: color-mix(in srgb, var(--bs-success-base) 12%, var(--bs-bg-body));
@@ -260,7 +287,7 @@
 --bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-fg-body));
 --bs-success-border: var(--bs-success-fg);
 --bs-success-focus-ring: var(--bs-success-fg-emphasis);
---bs-success-contrast: black;
+--bs-success-contrast: white;
 
 --bs-warning-bg: var(--bs-warning-base);
 --bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 12%, var(--bs-bg-body));
@@ -269,7 +296,7 @@
 --bs-warning-fg-emphasis: color-mix(in srgb, var(--bs-warning-base) 15%, var(--bs-fg-body));
 --bs-warning-border: var(--bs-warning-fg);
 --bs-warning-focus-ring: var(--bs-warning-fg-emphasis);
---bs-warning-contrast: black;
+--bs-warning-contrast: white;
 
 --bs-danger-bg: var(--bs-danger-base);
 --bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 12%, var(--bs-bg-body));
@@ -278,7 +305,7 @@
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -306,11 +333,15 @@
   
 }
 
---bs-primary-bg: #177bbe;
---bs-success-bg: #00875a;
---bs-warning-bg: #bc5a00;
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-primary-bg: #177abc;
+--bs-secondary-bg: #687782;
+--bs-success-bg: #008659;
+--bs-warning-bg: #ba5900;
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: #fff;
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-hero-bg: var(--bs-primary-base);
 --chulapa-hero-color: #000000;
 --chulapa-skin-nav-fg: #14171a;
@@ -328,16 +359,29 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
+
+
+
+
+
+
+
 
 
 
@@ -353,6 +397,7 @@
 & :where(.table thead) {
   --bs-table-bg: #1d9bf0;
   --bs-table-color: black;
+  --bs-table-striped-color: black;
 }
 
 & :where(.pagination) {

@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,6 +39,7 @@
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-color: rgb(26.7205882353%, 22.4362745098%, 20.6323529412%);
 
@@ -163,35 +165,58 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
-& :where(h1, h2, h3, h4, footer, blockquote, button:not(.nav-link), legend, label, .alert, .card-header, .nav-tabs, .nav-pills, .badge, .breadcrumb, .pagination) {
+
+
+
+
+
+
+
+/* The Project link keeps a 3:1 boundary on the light page. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
+}
+
+/* As in Chulapa, link buttons also take the Chulapa typeface. The navbar
+   keeps the body font. */
+& :where(h1, h2, h3, h4, footer, blockquote, button:not(.nav-link), legend, label, .alert, .btn, .card-header, .nav-tabs, .nav-pills, .badge, .breadcrumb, .pagination) {
   font-family: var(--bs-heading-font-family);
   font-variant-ligatures: common-ligatures discretionary-ligatures;
 }
 
-/* Chulapa's own skin drew the series panel with square corners. */
-& :where(.chulapa-series-indices) {
-  border-radius: 0;
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 }
     
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -220,6 +245,7 @@
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-color: rgb(26.7205882353%, 22.4362745098%, 20.6323529412%);
 
@@ -345,28 +371,50 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
-& :where(h1, h2, h3, h4, footer, blockquote, button:not(.nav-link), legend, label, .alert, .card-header, .nav-tabs, .nav-pills, .badge, .breadcrumb, .pagination) {
+
+
+
+
+
+
+
+/* The Project link keeps a 3:1 boundary on the light page. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
+}
+
+/* As in Chulapa, link buttons also take the Chulapa typeface. The navbar
+   keeps the body font. */
+& :where(h1, h2, h3, h4, footer, blockquote, button:not(.nav-link), legend, label, .alert, .btn, .card-header, .nav-tabs, .nav-pills, .badge, .breadcrumb, .pagination) {
   font-family: var(--bs-heading-font-family);
   font-variant-ligatures: common-ligatures discretionary-ligatures;
 }
 
-/* Chulapa's own skin drew the series panel with square corners. */
-& :where(.chulapa-series-indices) {
-  border-radius: 0;
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 color-scheme: dark;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
@@ -410,7 +458,8 @@ color-scheme: dark;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) max(l, 0.78) min(c, 0.14) h / 1);
@@ -425,16 +474,17 @@ color-scheme: dark;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) max(l, 0.86) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) max(l, 0.78) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) max(l, 0.86) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

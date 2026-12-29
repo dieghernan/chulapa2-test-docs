@@ -14,7 +14,7 @@
     <copyright>(c) 2026, dieghernan</copyright>
     
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0100</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 06:19:16 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:07:38 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/chulapa2-test-docs/rss.xml" rel="self" type="application/rss+xml" />
@@ -142,7 +142,7 @@ chotis&lt;/a&gt;
 · &lt;a href=&quot;https://www.esmadrid.com/file/189655/download?token=GQKiDHDY&quot;&gt;Gran Vía’s musical
 history&lt;/a&gt;&lt;/p&gt;
 
-&lt;iframe class=&quot;chulapa-spotify d-block w-100 rounded-5 border-0 my-5&quot; src=&quot;https://open.spotify.com/embed/track/5UIiMI6l7cRSXueD3P5LRF&quot; title=&quot;Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&quot; height=&quot;152&quot; loading=&quot;lazy&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&quot;&gt;&lt;/iframe&gt;
+&lt;iframe class=&quot;chulapa-spotify d-block w-100 border-0 my-5&quot; src=&quot;https://open.spotify.com/embed/track/5UIiMI6l7cRSXueD3P5LRF&quot; title=&quot;Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&quot; height=&quot;152&quot; loading=&quot;lazy&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&quot;&gt;&lt;/iframe&gt;
 &lt;p class=&quot;visually-hidden-focusable&quot;&gt;&lt;a href=&quot;https://open.spotify.com/track/5UIiMI6l7cRSXueD3P5LRF&quot;&gt;Open Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;I started with a typeface for a Jekyll theme. I still like that following its

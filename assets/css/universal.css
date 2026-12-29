@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,11 +39,39 @@
   }
 }
 
-      /*! Universal, adapted from Bootstrapious as in Chulapa. */
+      
+      /*!
+ * Universal: the violet style of hugo-universal-theme, a port of
+ * Bootstrapious Universal, as adapted in Chulapa.
+The MIT License (MIT)
+
+Copyright (c) 2016 DevCows
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
 color-scheme: light;
 --bs-fg-body: #212529;
 --bs-body-font-family: Roboto, system-ui, sans-serif;
 --bs-heading-font-family: Roboto, system-ui, sans-serif;
+--chulapa-heading-letter-spacing: 0.08em;
+--chulapa-heading-text-transform: uppercase;
 --bs-heading-font-weight: 700;
 --bs-font-mono: "Roboto Mono", ui-monospace, monospace;
 --bs-primary-base: #986dbd;
@@ -132,11 +161,12 @@ color-scheme: light;
 }
 
 
-/* Chulapa's white navbar used 50% gray links, below 4.5:1. They take the
-   lightest readable gray, with the original hover and a readable active
-   purple. */
+/* The Hugo theme's navbar links are #555555. Its hover adds a #cab3dd
+   background, 3.91:1 with the link text, so the links darken instead. The
+   active link takes the readable purple of the outline buttons. */
 --chulapa-skin-nav-bg: #fff;
---chulapa-skin-nav-fg: #767676;
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
+--chulapa-skin-nav-fg: #555555;
 --chulapa-skin-nav-hover: #404040;
 --chulapa-skin-nav-active: #8962aa;
 --chulapa-skin-nav-brand: #000;
@@ -159,23 +189,36 @@ color-scheme: light;
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
+
+
+
+
+
+
+
 & :where(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: var(--chulapa-heading-letter-spacing);
+  text-transform: var(--chulapa-heading-text-transform);
 }
 
 & :where(.chulapa-navbar :is(.navbar-brand, .nav-link)) {
@@ -195,9 +238,24 @@ color-scheme: light;
   text-align: center;
 }
 
+/* Chulapa's Universal hid the header divider. */
+& :where(.chulapa-hero-divider) {
+  display: none;
+}
+
+/* The Hugo theme's white label measures 3.99:1 on the purple. chulapa2's
+   article Project link takes a black label; Bootstrap's buttons keep the
+   original white. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-color: var(--bs-black);
+  --bs-btn-hover-color: var(--bs-black);
+  --bs-btn-active-color: var(--bs-black);
+}
+
 & :where(a:not([class]):is(:hover, :focus-visible)) {
   text-decoration: underline;
 }
+
 
 
 
@@ -306,7 +364,8 @@ color-scheme: light;
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -335,11 +394,39 @@ color-scheme: light;
   }
 }
 
-      /*! Universal, adapted from Bootstrapious as in Chulapa. */
+      
+      /*!
+ * Universal: the violet style of hugo-universal-theme, a port of
+ * Bootstrapious Universal, as adapted in Chulapa.
+The MIT License (MIT)
+
+Copyright (c) 2016 DevCows
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
 color-scheme: light;
 --bs-fg-body: #212529;
 --bs-body-font-family: Roboto, system-ui, sans-serif;
 --bs-heading-font-family: Roboto, system-ui, sans-serif;
+--chulapa-heading-letter-spacing: 0.08em;
+--chulapa-heading-text-transform: uppercase;
 --bs-heading-font-weight: 700;
 --bs-font-mono: "Roboto Mono", ui-monospace, monospace;
 --bs-primary-base: #986dbd;
@@ -429,11 +516,12 @@ color-scheme: light;
 }
 
 
-/* Chulapa's white navbar used 50% gray links, below 4.5:1. They take the
-   lightest readable gray, with the original hover and a readable active
-   purple. */
+/* The Hugo theme's navbar links are #555555. Its hover adds a #cab3dd
+   background, 3.91:1 with the link text, so the links darken instead. The
+   active link takes the readable purple of the outline buttons. */
 --chulapa-skin-nav-bg: #fff;
---chulapa-skin-nav-fg: #767676;
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
+--chulapa-skin-nav-fg: #555555;
 --chulapa-skin-nav-hover: #404040;
 --chulapa-skin-nav-active: #8962aa;
 --chulapa-skin-nav-brand: #000;
@@ -456,23 +544,36 @@ color-scheme: light;
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
+
+
+
+
+
+
+
 & :where(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: var(--chulapa-heading-letter-spacing);
+  text-transform: var(--chulapa-heading-text-transform);
 }
 
 & :where(.chulapa-navbar :is(.navbar-brand, .nav-link)) {
@@ -490,6 +591,20 @@ color-scheme: light;
 
 & :where(.chulapa-header) {
   text-align: center;
+}
+
+/* Chulapa's Universal hid the header divider. */
+& :where(.chulapa-hero-divider) {
+  display: none;
+}
+
+/* The Hugo theme's white label measures 3.99:1 on the purple. chulapa2's
+   article Project link takes a black label; Bootstrap's buttons keep the
+   original white. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-color: var(--bs-black);
+  --bs-btn-hover-color: var(--bs-black);
+  --bs-btn-active-color: var(--bs-black);
 }
 
 & :where(a:not([class]):is(:hover, :focus-visible)) {
@@ -539,7 +654,8 @@ color-scheme: dark;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) max(l, 0.78) min(c, 0.14) h / 1);
@@ -554,16 +670,17 @@ color-scheme: dark;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) max(l, 0.86) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) max(l, 0.78) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) max(l, 0.86) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

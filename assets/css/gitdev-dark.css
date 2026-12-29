@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,11 +39,18 @@
   }
 }
 
+      
       color-scheme: dark;
 --chulapa-footer-link-hover-color: rgb(34.6054901961%, 57.9764705882%, 84.6650980392%);
 --bs-bg-body: #24292f;
 --bs-fg-body: #ffffff;
---bs-fg-3: #8b949e;
+/* Slate surfaces, lighter than the page. */
+--bs-bg-1: #2a3037;
+--bs-bg-2: #323841;
+--bs-bg-3: #3a414b;
+--bs-bg-4: #4a525d;
+--bs-fg-3: #a9b2bd;
+--bs-border-color: #444c56;
 --bs-primary-base: #373e47;
 --bs-primary-fg: #a8b3c1;
 --bs-link-color: #79b8ff;
@@ -56,7 +64,8 @@
 --gitdev-status-contrast: #24292f;
 --gitdev-navbar-bg: var(--bs-bg-body);
 --gitdev-navbar-hover: #8b949e;
-/* Chulapa's GitDev Dark highlighted the previous and next links in white. */
+/* Chulapa's GitDev Dark filled the previous and next links and the
+   pagination in white. chulapa2 keeps the fill on the pagination only. */
 --chulapa-post-nav-hover-bg: #ffffff;
 --chulapa-post-nav-hover-color: var(--bs-primary-base);
 
@@ -69,9 +78,16 @@
 --bs-primary-bg: var(--bs-primary-base);
 --bs-primary-contrast: white;
 --bs-primary-fg-emphasis: var(--bs-fg-body);
+--bs-primary-bg-subtle: color-mix(in srgb, var(--bs-primary-fg) 15%, var(--bs-bg-body));
+--bs-primary-bg-muted: color-mix(in srgb, var(--bs-primary-fg) 25%, var(--bs-bg-body));
+--bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-link-color);
 --chulapa-skin-nav-bg: var(--gitdev-navbar-bg);
 --chulapa-skin-nav-fg: #ffffff;
+--chulapa-skin-nav-hover: var(--gitdev-navbar-hover);
+--chulapa-skin-nav-active: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
+--chulapa-skin-nav-disabled: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
+--chulapa-skin-nav-brand: #ffffff;
 
 @supports (color: contrast-color(white)) {
   --bs-primary-contrast: contrast-color(var(--bs-primary-bg));
@@ -135,28 +151,72 @@
 }
 
 & :where(.chulapa-navbar) {
-  --bs-bg-1: var(--gitdev-navbar-bg);
-  --bs-navbar-color: #ffffff;
-  --bs-navbar-hover-color: var(--gitdev-navbar-hover);
-  --bs-navbar-active-color: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
-  --bs-navbar-disabled-color: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
-  --bs-navbar-brand-color: #ffffff;
-  --bs-navbar-brand-hover-color: #ffffff;
+  --bs-bg-1: var(--chulapa-skin-nav-bg);
+  --bs-navbar-color: var(--chulapa-skin-nav-fg);
+  --bs-navbar-brand-color: var(--chulapa-skin-nav-brand, var(--chulapa-skin-nav-fg));
+  --bs-navbar-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+  --bs-navbar-brand-hover-color: var(--chulapa-skin-nav-brand-hover, var(--chulapa-skin-nav-brand, var(--bs-navbar-hover-color)));
+  --bs-navbar-active-color: var(--chulapa-skin-nav-active, var(--bs-navbar-hover-color));
+  --bs-navbar-disabled-color: var(--chulapa-skin-nav-disabled, var(--bs-fg-3));
+  font-family: var(--bs-body-font-family);
+}
+
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
+& :where(.chulapa-navbar .drawer) {
+  --bs-drawer-bg: var(--chulapa-skin-nav-bg);
+  --bs-drawer-color: var(--chulapa-skin-nav-fg);
+}
+
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
+  --bs-btn-close-color: var(--chulapa-skin-nav-fg);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* As in Chulapa, the site footer takes the navbar's heavier face. */
+& :where(.chulapa-navbar, .chulapa-footer) {
   font-family: "Inter Tight", Roboto, sans-serif;
   font-weight: var(--bs-heading-font-weight);
 }
 
-& :where(.chulapa-navbar .drawer) {
-  --bs-drawer-bg: var(--gitdev-navbar-bg);
-  --bs-drawer-color: #ffffff;
+& .chulapa-navbar .btn-close:focus-visible {
+  outline-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: #ffffff;
-  --bs-btn-hover-color: var(--gitdev-navbar-hover);
-  --bs-btn-close-color: #ffffff;
+/* The Project link keeps a 3:1 boundary on the dark page. */
+&:where([data-bs-theme="dark"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
 }
 
+/* Chulapa's GitDev set the icons of links that keep the text color in the
+   link color. */
+& :where(.chulapa-author, .chulapa-share-links, .chulapa-cloud-entry, .chulapa-indexcard) .bi {
+  color: var(--bs-link-color);
+}
+
+
+/* Marked lines of code take the page's surface, because the function names
+   fall below 4.5:1 on the primary's tint. */
+& :where(.highlight) {
+  --bs-primary-bg-subtle: var(--bs-bg-body);
+}
 
 /* The series bar keeps GitDev Dark's lavender fill. */
 & :where(.chulapa-series-progress) {
@@ -167,7 +227,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -196,12 +257,13 @@
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-bg: #0d1117;
 --chulapa-footer-link-hover-color: rgb(28.6274509804%, 53.4117647059%, 81.8039215686%);
 --bs-bg-body: #ffffff;
 --bs-fg-body: #24292f;
---bs-fg-3: #6a788a;
+--bs-fg-3: #59636e;
 --bs-primary-base: #22272e;
 --bs-primary-fg: #22272e;
 --bs-link-color: #0969da;
@@ -224,9 +286,16 @@
 --bs-primary-bg: var(--bs-primary-base);
 --bs-primary-contrast: white;
 --bs-primary-fg-emphasis: var(--bs-fg-body);
+--bs-primary-bg-subtle: color-mix(in srgb, var(--bs-primary-fg) 15%, var(--bs-bg-body));
+--bs-primary-bg-muted: color-mix(in srgb, var(--bs-primary-fg) 25%, var(--bs-bg-body));
+--bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-link-color);
 --chulapa-skin-nav-bg: var(--gitdev-navbar-bg);
 --chulapa-skin-nav-fg: #ffffff;
+--chulapa-skin-nav-hover: var(--gitdev-navbar-hover);
+--chulapa-skin-nav-active: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
+--chulapa-skin-nav-disabled: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
+--chulapa-skin-nav-brand: #ffffff;
 
 @supports (color: contrast-color(white)) {
   --bs-primary-contrast: contrast-color(var(--bs-primary-bg));
@@ -290,26 +359,64 @@
 }
 
 & :where(.chulapa-navbar) {
-  --bs-bg-1: var(--gitdev-navbar-bg);
-  --bs-navbar-color: #ffffff;
-  --bs-navbar-hover-color: var(--gitdev-navbar-hover);
-  --bs-navbar-active-color: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
-  --bs-navbar-disabled-color: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
-  --bs-navbar-brand-color: #ffffff;
-  --bs-navbar-brand-hover-color: #ffffff;
+  --bs-bg-1: var(--chulapa-skin-nav-bg);
+  --bs-navbar-color: var(--chulapa-skin-nav-fg);
+  --bs-navbar-brand-color: var(--chulapa-skin-nav-brand, var(--chulapa-skin-nav-fg));
+  --bs-navbar-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+  --bs-navbar-brand-hover-color: var(--chulapa-skin-nav-brand-hover, var(--chulapa-skin-nav-brand, var(--bs-navbar-hover-color)));
+  --bs-navbar-active-color: var(--chulapa-skin-nav-active, var(--bs-navbar-hover-color));
+  --bs-navbar-disabled-color: var(--chulapa-skin-nav-disabled, var(--bs-fg-3));
+  font-family: var(--bs-body-font-family);
+}
+
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
+& :where(.chulapa-navbar .drawer) {
+  --bs-drawer-bg: var(--chulapa-skin-nav-bg);
+  --bs-drawer-color: var(--chulapa-skin-nav-fg);
+}
+
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
+  --bs-btn-close-color: var(--chulapa-skin-nav-fg);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* As in Chulapa, the site footer takes the navbar's heavier face. */
+& :where(.chulapa-navbar, .chulapa-footer) {
   font-family: "Inter Tight", Roboto, sans-serif;
   font-weight: var(--bs-heading-font-weight);
 }
 
-& :where(.chulapa-navbar .drawer) {
-  --bs-drawer-bg: var(--gitdev-navbar-bg);
-  --bs-drawer-color: #ffffff;
+& .chulapa-navbar .btn-close:focus-visible {
+  outline-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: #ffffff;
-  --bs-btn-hover-color: var(--gitdev-navbar-hover);
-  --bs-btn-close-color: #ffffff;
+/* The Project link keeps a 3:1 boundary on the dark page. */
+&:where([data-bs-theme="dark"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
+}
+
+/* Chulapa's GitDev set the icons of links that keep the text color in the
+   link color. */
+& :where(.chulapa-author, .chulapa-share-links, .chulapa-cloud-entry, .chulapa-indexcard) .bi {
+  color: var(--bs-link-color);
 }
 }
     

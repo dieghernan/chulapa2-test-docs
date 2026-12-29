@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,13 +39,14 @@
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-blend: 0;
 --bs-body-font-family: Open Sans;
 --bs-heading-font-family: 'Autour One';
 --tophat-light: #FDFBF7;
 --tophat-dark: #555555;
---bs-primary-base: #528078;
+--bs-primary-base: #528165;
 --bs-secondary-base: #eed75a;
 --bs-success-base: #FEC100;
 --bs-danger-base: #703B3B;
@@ -181,23 +183,40 @@ SOFTWARE.
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
---bs-primary-bg: #517e77;
---chulapa-hero-color: #000000;
 
+
+
+
+
+
+
+
+
+--chulapa-skin-nav-brand: #ffffff;
+--chulapa-skin-nav-fg: var(--tophat-light);
+--chulapa-skin-nav-hover: #ffffff;
+--chulapa-skin-nav-active: #ffffff;
+--chulapa-hero-color: var(--tophat-light);
 
 
 
@@ -219,74 +238,36 @@ SOFTWARE.
 
 
 
-  
-  
-  
-  
-  
-& :where(.theme-primary .btn-outline, .theme-primary.btn-outline) {
-  --bs-btn-color: #4e7a72;
-  --bs-btn-border-color: #4e7a72;
+
+
+
+/* A lighter tint keeps the note readable on Hollar's landing surface. */
+& .chulapa-landing .callout-note {
+  background-color: color-mix(in oklab, var(--chulapa-callout-accent) 4%, var(--bs-bg-body));
 }
-  
 
-  
-  
-  
-  
-  
-& :where(.theme-secondary .btn-outline, .theme-secondary.btn-outline) {
-  --bs-btn-color: #837632;
-  --bs-btn-border-color: #837632;
+
+/* Use the skin's tinted alert surfaces, borders and corners, and keep the
+   callout's band, title and icon. */
+& :is(.callout-note, .callout-tip, .callout-important, .callout-warning,
+  .callout-caution):not(:where(.chulapa-landing *)) {
+  background-color: var(--_callout-subtle);
+  border-color: var(--_callout-border);
+  border-radius: var(--bs-radius-7);
 }
-  
 
-  
-  
-  
-  
-  
-& :where(.theme-success .btn-outline, .theme-success.btn-outline) {
-  --bs-btn-color: #8c6a00;
-  --bs-btn-border-color: #8c6a00;
-}
-  
-
-  
-  
-  
-  
-  
-& :where(.theme-info .btn-outline, .theme-info.btn-outline) {
-  --bs-btn-color: #367f50;
-  --bs-btn-border-color: #367f50;
-}
-  
-
-  
-  
-  
-  
-  
-& :where(.theme-warning .btn-outline, .theme-warning.btn-outline) {
-  --bs-btn-color: #807434;
-  --bs-btn-border-color: #807434;
-}
-  
-
-
-
-
-
-& :where(.card.bg-primary, .card.bg-secondary) {
-  --bs-card-color: #fff;
-}
+& .callout-note { --_callout-subtle: var(--bs-info-bg-subtle); --_callout-border: var(--bs-info-border); }
+& .callout-tip { --_callout-subtle: var(--bs-success-bg-subtle); --_callout-border: var(--bs-success-border); }
+& .callout-important { --_callout-subtle: var(--bs-primary-bg-subtle); --_callout-border: var(--bs-primary-border); }
+& .callout-warning { --_callout-subtle: var(--bs-warning-bg-subtle); --_callout-border: var(--bs-warning-border); }
+& .callout-caution { --_callout-subtle: var(--bs-danger-bg-subtle); --_callout-border: var(--bs-danger-border); }
 }
     
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -315,13 +296,14 @@ SOFTWARE.
   }
 }
 
+      
       color-scheme: light;
 --chulapa-footer-blend: 0;
 --bs-body-font-family: Open Sans;
 --bs-heading-font-family: 'Autour One';
 --tophat-light: #FDFBF7;
 --tophat-dark: #555555;
---bs-primary-base: #528078;
+--bs-primary-base: #528165;
 --bs-secondary-base: #eed75a;
 --bs-success-base: #FEC100;
 --bs-danger-base: #703B3B;
@@ -458,28 +440,51 @@ SOFTWARE.
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
 
---bs-primary-bg: #517e77;
---chulapa-hero-color: #000000;
 
 
 
-& :where(.card.bg-primary, .card.bg-secondary) {
-  --bs-card-color: #fff;
+
+
+
+
+
+
+
+/* Use the skin's tinted alert surfaces, borders and corners, and keep the
+   callout's band, title and icon. */
+& :is(.callout-note, .callout-tip, .callout-important, .callout-warning,
+  .callout-caution):not(:where(.chulapa-landing *)) {
+  background-color: var(--_callout-subtle);
+  border-color: var(--_callout-border);
+  border-radius: var(--bs-radius-7);
 }
+
+& .callout-note { --_callout-subtle: var(--bs-info-bg-subtle); --_callout-border: var(--bs-info-border); }
+& .callout-tip { --_callout-subtle: var(--bs-success-bg-subtle); --_callout-border: var(--bs-success-border); }
+& .callout-important { --_callout-subtle: var(--bs-primary-bg-subtle); --_callout-border: var(--bs-primary-border); }
+& .callout-warning { --_callout-subtle: var(--bs-warning-bg-subtle); --_callout-border: var(--bs-warning-border); }
+& .callout-caution { --_callout-subtle: var(--bs-danger-bg-subtle); --_callout-border: var(--bs-danger-border); }
+
 color-scheme: dark;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
 --bs-bg-body: light-dark(
@@ -522,7 +527,8 @@ color-scheme: dark;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) max(l, 0.78) min(c, 0.14) h / 1);
@@ -537,16 +543,17 @@ color-scheme: dark;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) max(l, 0.86) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) max(l, 0.78) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) max(l, 0.86) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

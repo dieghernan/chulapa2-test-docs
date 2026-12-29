@@ -3,13 +3,14 @@
 
 /* listen */
 
-@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
 
 /* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,16 +39,24 @@
   }
 }
 
+      
       color-scheme: dark;
 --chulapa-footer-color: #c1c2c2;
 --chulapa-footer-link-color: #1ed760;
 --chulapa-footer-link-hover-color: rgb(10.8235294118%, 68.862745098%, 31.5294117647%);
 --bs-bg-body: #121212;
 --bs-fg-body: #c1c2c2;
+/* Bootstrap's raised surfaces are bluish and hard to tell from this page. */
+--bs-bg-1: #1f1f1f;
+--bs-bg-2: #242424;
+--bs-bg-3: #2a2a2a;
+--bs-bg-4: #3e3e3e;
+--bs-fg-3: #a7a7a7;
 --bs-code-color: light-dark(var(--bs-fg-2), #e9468e);
---bs-body-font-family: "Raleway", Helvetica, Arial, sans-serif;
---bs-heading-font-family: "Raleway", Helvetica, Arial, sans-serif;
---bs-heading-font-weight: 800;
+--bs-body-font-family: "Figtree", Helvetica, Arial, sans-serif;
+--bs-heading-font-family: "Figtree", Helvetica, Arial, sans-serif;
+--bs-heading-font-weight: 700;
+--bs-heading-color: #ffffff;
 --bs-link-hover-color: rgb(67.2040816327, 228.7959183673, 124.8530612245);
 --bs-primary-base: #1ed760;
 --bs-secondary-base: #757575;
@@ -101,7 +110,7 @@
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -129,9 +138,11 @@
   
 }
 
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: #121212;
---chulapa-hero-color: #c1c2c2;
+--chulapa-hero-color: #ffffff;
 --chulapa-skin-nav-fg: #c1c2c2;
 --chulapa-skin-nav-hover: #1ed760;
 --chulapa-skin-nav-active: #1ed760;
@@ -147,19 +158,39 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
+
+
+
+
+
+
+
+
+/* The Project link keeps a 3:1 boundary on the light page. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
+}
 
 & :where(.table thead) {
   --bs-table-bg: #1ed760;
@@ -173,13 +204,29 @@
 
 & :where(:not(.chulapa)) {
   font-variant-ligatures: none;
+}
+
+/* Headings on the green surface take its label color. */
+& :where(.list-group-item.active) {
+  --bs-heading-color: currentcolor;
+}
+
+& :where(.btn, .btn-solid, .btn-outline, .btn-subtle, .btn-text, .btn-icon) {
+  --bs-btn-border-radius: var(--bs-radius-pill);
+}
+
+
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 }
     
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -208,16 +255,24 @@
   }
 }
 
+      
       color-scheme: dark;
 --chulapa-footer-color: #c1c2c2;
 --chulapa-footer-link-color: #1ed760;
 --chulapa-footer-link-hover-color: rgb(10.8235294118%, 68.862745098%, 31.5294117647%);
 --bs-bg-body: #121212;
 --bs-fg-body: #c1c2c2;
+/* Bootstrap's raised surfaces are bluish and hard to tell from this page. */
+--bs-bg-1: #1f1f1f;
+--bs-bg-2: #242424;
+--bs-bg-3: #2a2a2a;
+--bs-bg-4: #3e3e3e;
+--bs-fg-3: #a7a7a7;
 --bs-code-color: light-dark(var(--bs-fg-2), #e9468e);
---bs-body-font-family: "Raleway", Helvetica, Arial, sans-serif;
---bs-heading-font-family: "Raleway", Helvetica, Arial, sans-serif;
---bs-heading-font-weight: 800;
+--bs-body-font-family: "Figtree", Helvetica, Arial, sans-serif;
+--bs-heading-font-family: "Figtree", Helvetica, Arial, sans-serif;
+--bs-heading-font-weight: 700;
+--bs-heading-color: #ffffff;
 --bs-link-hover-color: rgb(67.2040816327, 228.7959183673, 124.8530612245);
 --bs-primary-base: #1ed760;
 --bs-secondary-base: #757575;
@@ -271,7 +326,7 @@
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -299,9 +354,11 @@
   
 }
 
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: #121212;
---chulapa-hero-color: #c1c2c2;
+--chulapa-hero-color: #ffffff;
 --chulapa-skin-nav-fg: #c1c2c2;
 --chulapa-skin-nav-hover: #1ed760;
 --chulapa-skin-nav-active: #1ed760;
@@ -317,19 +374,39 @@
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
 
 
 
+
+
+
+
+
+
+
+
+/* The Project link keeps a 3:1 boundary on the light page. */
+&:where([data-bs-theme="light"]) .chulapa-header .btn-solid.theme-primary {
+  --bs-btn-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-hover-border-color: var(--bs-primary-fg-emphasis);
+  --bs-btn-active-border-color: var(--bs-primary-fg-emphasis);
+}
 
 & :where(.table thead) {
   --bs-table-bg: #1ed760;
@@ -343,6 +420,21 @@
 
 & :where(:not(.chulapa)) {
   font-variant-ligatures: none;
+}
+
+/* Headings on the green surface take its label color. */
+& :where(.list-group-item.active) {
+  --bs-heading-color: currentcolor;
+}
+
+& :where(.btn, .btn-solid, .btn-outline, .btn-subtle, .btn-text, .btn-icon) {
+  --bs-btn-border-radius: var(--bs-radius-pill);
+}
+
+
+/* The primary is light, so progress labels take its own label color. */
+& :where(.progress, .progress-stacked) {
+  --bs-progress-bar-color: var(--bs-primary-contrast);
 }
 color-scheme: light;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
@@ -386,7 +478,8 @@ color-scheme: light;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) min(l, 0.42) min(c, 0.14) h / 1);
@@ -401,16 +494,17 @@ color-scheme: light;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) min(l, 0.34) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) min(l, 0.42) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) min(l, 0.34) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

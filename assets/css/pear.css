@@ -9,7 +9,8 @@
 :root:where([data-bs-theme="light"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -38,6 +39,7 @@
   }
 }
 
+      
       color-scheme: light;
 font-variant-ligatures: none;
 --bs-bg-body: rgb(243.55, 251.65, 250.05);
@@ -63,7 +65,7 @@ font-variant-ligatures: none;
 --bs-primary-fg-emphasis: color-mix(in srgb, var(--bs-primary-base) 15%, var(--bs-fg-body));
 --bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-primary-fg-emphasis);
---bs-primary-contrast: black;
+--bs-primary-contrast: white;
 
 --bs-secondary-bg: var(--bs-secondary-base);
 --bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 12%, var(--bs-bg-body));
@@ -81,7 +83,7 @@ font-variant-ligatures: none;
 --bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-fg-body));
 --bs-success-border: var(--bs-success-fg);
 --bs-success-focus-ring: var(--bs-success-fg-emphasis);
---bs-success-contrast: black;
+--bs-success-contrast: white;
 
 --bs-warning-bg: var(--bs-warning-base);
 --bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 12%, var(--bs-bg-body));
@@ -99,7 +101,7 @@ font-variant-ligatures: none;
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -108,7 +110,7 @@ font-variant-ligatures: none;
 --bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-fg-body));
 --bs-info-border: var(--bs-info-fg);
 --bs-info-focus-ring: var(--bs-info-fg-emphasis);
---bs-info-contrast: black;
+--bs-info-contrast: white;
 
 
 @supports (color: contrast-color(white)) {
@@ -127,9 +129,11 @@ font-variant-ligatures: none;
   
 }
 
---bs-primary-bg: #12856f;
---bs-success-bg: #208738;
---bs-info-bg: #198192;
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-primary-bg: #12846e;
+--bs-success-bg: #208637;
+--bs-info-bg: #198091;
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: var(--bs-primary-base);
 --chulapa-skin-nav-fg: #094337;
@@ -148,16 +152,29 @@ font-variant-ligatures: none;
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
+
+
+
+
+
+
+
 
 
 
@@ -168,12 +185,19 @@ font-variant-ligatures: none;
 
 & :where(.btn-sm) { --bs-btn-border-radius: 1rem; }
 & :where(.btn-lg) { --bs-btn-border-radius: 10rem; }
+
+/* Project buttons. */
+
+& .chulapa-header .chulapa-btn-project {
+  --bs-btn-border-radius: 1rem;
+}
 }
     
 :root:where([data-bs-theme="dark"]) {
   & :where(.chulapa-series-progress) {
     --bs-progress-bar-bg: color-mix(in oklch, var(--bs-primary-base) 30%, var(--bs-primary-fg));
-  }--bs-control-checked-bg: var(--bs-primary-bg);
+  }
+        --bs-control-checked-bg: var(--bs-primary-bg);
 --bs-control-active-bg: var(--bs-primary-bg);
 
 & :where(.switch) {
@@ -202,6 +226,7 @@ font-variant-ligatures: none;
   }
 }
 
+      
       color-scheme: light;
 font-variant-ligatures: none;
 --bs-bg-body: rgb(243.55, 251.65, 250.05);
@@ -227,7 +252,7 @@ font-variant-ligatures: none;
 --bs-primary-fg-emphasis: color-mix(in srgb, var(--bs-primary-base) 15%, var(--bs-fg-body));
 --bs-primary-border: var(--bs-primary-fg);
 --bs-primary-focus-ring: var(--bs-primary-fg-emphasis);
---bs-primary-contrast: black;
+--bs-primary-contrast: white;
 
 --bs-secondary-bg: var(--bs-secondary-base);
 --bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 12%, var(--bs-bg-body));
@@ -245,7 +270,7 @@ font-variant-ligatures: none;
 --bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-fg-body));
 --bs-success-border: var(--bs-success-fg);
 --bs-success-focus-ring: var(--bs-success-fg-emphasis);
---bs-success-contrast: black;
+--bs-success-contrast: white;
 
 --bs-warning-bg: var(--bs-warning-base);
 --bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 12%, var(--bs-bg-body));
@@ -263,7 +288,7 @@ font-variant-ligatures: none;
 --bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-fg-body));
 --bs-danger-border: var(--bs-danger-fg);
 --bs-danger-focus-ring: var(--bs-danger-fg-emphasis);
---bs-danger-contrast: black;
+--bs-danger-contrast: white;
 
 --bs-info-bg: var(--bs-info-base);
 --bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 12%, var(--bs-bg-body));
@@ -272,7 +297,7 @@ font-variant-ligatures: none;
 --bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-fg-body));
 --bs-info-border: var(--bs-info-fg);
 --bs-info-focus-ring: var(--bs-info-fg-emphasis);
---bs-info-contrast: black;
+--bs-info-contrast: white;
 
 
 @supports (color: contrast-color(white)) {
@@ -291,9 +316,11 @@ font-variant-ligatures: none;
   
 }
 
---bs-primary-bg: #12856f;
---bs-success-bg: #208738;
---bs-info-bg: #198192;
+/* A hair darker than the palette, so that contrast-color() picks white labels. */
+--bs-primary-bg: #12846e;
+--bs-success-bg: #208637;
+--bs-info-bg: #198091;
+--bs-danger-bg: color-mix(in srgb, var(--bs-danger-base) 99%, black);
 
 --chulapa-skin-nav-bg: var(--bs-primary-base);
 --chulapa-skin-nav-fg: #094337;
@@ -312,16 +339,29 @@ font-variant-ligatures: none;
   font-family: var(--bs-body-font-family);
 }
 
+/* The line under the site navbar shows only in skins that set its color:
+   those whose light navbar matches the page, and those whose source draws
+   one. */
+& :where(.chulapa-navbar.border-bottom) {
+  border-block-end-color: var(--chulapa-skin-nav-border, transparent);
+}
+
 & :where(.chulapa-navbar .drawer) {
   --bs-drawer-bg: var(--chulapa-skin-nav-bg);
   --bs-drawer-color: var(--chulapa-skin-nav-fg);
 }
 
-& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
-  --bs-btn-color: var(--chulapa-skin-nav-fg);
-  --bs-btn-hover-color: var(--chulapa-skin-nav-hover, var(--chulapa-skin-nav-fg));
+/* The toggler takes the navbar text color from layout.css. */
+& :where(.chulapa-navbar .btn-close) {
   --bs-btn-close-color: var(--chulapa-skin-nav-fg);
 }
+
+
+
+
+
+
+
 
 
 
@@ -332,7 +372,12 @@ font-variant-ligatures: none;
 
 & :where(.btn-sm) { --bs-btn-border-radius: 1rem; }
 & :where(.btn-lg) { --bs-btn-border-radius: 10rem; }
-color-scheme: dark;
+
+/* Project buttons. */
+
+& .chulapa-header .chulapa-btn-project {
+  --bs-btn-border-radius: 1rem;
+}color-scheme: dark;
 /* Tint semantic surfaces while retaining Bootstrap's primitive scales. */
 --bs-bg-body: light-dark(
   color-mix(in oklab, var(--bs-white) 96%, var(--bs-primary-base)),
@@ -374,7 +419,8 @@ color-scheme: dark;
 /* Skin heading colors suit the original scheme only. As in Bootstrap,
    `inherit` takes the root's unset value, so headings inherit the text
    color around them. This relies on the variant scope being the root
-   (#164). */
+   (#164). Bootswatch v6 skins set theirs for both modes with
+   `light-dark()`, so they keep them. */
 --bs-heading-color: inherit;
 /* Keep each role's hue and adjust only lightness, as the Auto Themer does. */
 --bs-primary-fg: oklch(from var(--bs-primary-base) max(l, 0.78) min(c, 0.14) h / 1);
@@ -389,16 +435,17 @@ color-scheme: dark;
 --bs-danger-fg-emphasis: oklch(from var(--bs-danger-base) max(l, 0.86) min(c, 0.14) h / 1);
 --bs-info-fg: oklch(from var(--bs-info-base) max(l, 0.78) min(c, 0.14) h / 1);
 --bs-info-fg-emphasis: oklch(from var(--bs-info-base) max(l, 0.86) min(c, 0.14) h / 1);
---bs-link-color: var(--bs-primary-fg);
+--bs-link-color: var(--chulapa-variant-link-color, var(--bs-primary-fg));
 /* Bootstrap underlines links in every state, so hover needs its own color. */
---bs-link-hover-color: var(--bs-primary-fg-emphasis);
+--bs-link-hover-color: var(--chulapa-variant-link-hover-color, var(--bs-primary-fg-emphasis));
 --chulapa-skin-nav-bg: var(--bs-bg-body);
+--chulapa-skin-nav-border: light-dark(var(--bs-border-color), transparent);
 --chulapa-skin-nav-fg: var(--bs-fg-body);
 --chulapa-skin-nav-brand: initial;
 --chulapa-skin-nav-brand-hover: initial;
 --chulapa-skin-nav-disabled: initial;
---chulapa-skin-nav-hover: var(--bs-link-hover-color);
---chulapa-skin-nav-active: var(--bs-link-color);
+--chulapa-skin-nav-hover: var(--chulapa-variant-nav-hover, var(--bs-link-hover-color));
+--chulapa-skin-nav-active: var(--chulapa-variant-nav-active, var(--bs-link-color));
 --chulapa-skin-nav-hover-bg: var(--bs-bg-2);
 --chulapa-footer-bg: initial;
 --chulapa-footer-color: initial;

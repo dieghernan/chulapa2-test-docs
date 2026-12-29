@@ -47,6 +47,47 @@ function measure(image, view) {
   });
 }
 
+// A lightweight preview has other dimensions than the image its link opens.
+function opensAnotherImage(link, image) {
+  return link.href !== (image.currentSrc || image.src);
+}
+
+// The module's script tag carries the viewer's labels in the page's language.
+function viewerText(root) {
+  const labels = root.querySelector("script[data-chulapa-photoswipe]")?.dataset ?? {};
+  return {
+    label: labels.viewerLabel || "Image gallery",
+    image: labels.viewerImage || "Image viewer",
+    openNumber: labels.viewerOpenNumber || "Open image %number%",
+    options: {
+      closeTitle: labels.viewerClose || "Close",
+      zoomTitle: labels.viewerZoom || "Zoom",
+      arrowPrevTitle: labels.viewerPrevious || "Previous",
+      arrowNextTitle: labels.viewerNext || "Next",
+      errorMsg: labels.viewerError || "The image cannot be loaded.",
+    },
+  };
+}
+
+// A gallery opens its linked images together. A linked image marked with
+// data-photoswipe="image" outside a gallery opens on its own.
+function photoSwipeGroups(root, text) {
+  const groups = Array.from(root.querySelectorAll("[data-photoswipe-gallery]"), (gallery) => ({
+    gallery,
+    links: Array.from(gallery.querySelectorAll("a.chulapa-photoswipe-item")),
+    label: text.label,
+  }));
+  const singles = Array.from(root.querySelectorAll('a[data-photoswipe="image"]'))
+    .filter((link) => !link.closest("[data-photoswipe-gallery]") && link.querySelector("img"));
+  singles.forEach((link, index) => {
+    // Name a link whose image has no alternative text, as the galleries do.
+    const named = link.getAttribute("aria-label") || link.textContent.trim() || link.querySelector("img[alt]:not([alt=''])");
+    if (!named) link.setAttribute("aria-label", text.openNumber.replace("%number%", index + 1));
+    groups.push({ gallery: link, links: [link], label: text.image });
+  });
+  return groups;
+}
+
 function initializePhotoSwipe(root = document) {
   const view = root.defaultView;
   let assets;
@@ -80,25 +121,14 @@ function initializePhotoSwipe(root = document) {
     return bootstrap;
   };
 
-  // The gallery carries the viewer's labels in the page's language.
-  const viewerText = ({ dataset }) => ({
-    label: dataset.viewerLabel || "Image gallery",
-    options: {
-      closeTitle: dataset.viewerClose || "Close",
-      zoomTitle: dataset.viewerZoom || "Zoom",
-      arrowPrevTitle: dataset.viewerPrevious || "Previous",
-      arrowNextTitle: dataset.viewerNext || "Next",
-      errorMsg: dataset.viewerError || "The image cannot be loaded.",
-    },
-  });
+  const text = viewerText(root);
+  const groups = photoSwipeGroups(root, text);
 
-  for (const gallery of root.querySelectorAll("[data-photoswipe-gallery]")) {
-    const text = viewerText(gallery);
-    const links = Array.from(gallery.querySelectorAll("a.chulapa-photoswipe-item"));
+  for (const { gallery, links, label } of groups) {
     if (!links.length) continue;
 
     gallery.addEventListener("click", async (event) => {
-      const target = event.target instanceof view.Element ? event.target.closest("a.chulapa-photoswipe-item") : null;
+      const target = event.target instanceof view.Element ? event.target.closest("a") : null;
       const index = links.indexOf(target);
       if (index < 0 || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
       event.preventDefault();
@@ -129,9 +159,6 @@ function initializePhotoSwipe(root = document) {
           const { Carousel } = bootstrapModule;
           carouselInstance = Carousel.getOrCreateInstance(carousel);
           carouselInstance.pause();
-          if (carousel.querySelector(".carousel-item-next, .carousel-item-prev")) {
-            await new Promise((resolve) => carousel.addEventListener("slid.bs.carousel", resolve, { once: true }));
-          }
         }
 
         const dataSource = links.map((link) => {
@@ -143,10 +170,10 @@ function initializePhotoSwipe(root = document) {
             element: link,
             width: img.naturalWidth || dimensions.width,
             height: img.naturalHeight || dimensions.height,
-            pendingDimensions: !img.naturalWidth || !img.naturalHeight,
+            pendingDimensions: !img.naturalWidth || !img.naturalHeight || opensAnotherImage(link, img),
           };
         });
-        Object.assign(dataSource[index], dimensions, { pendingDimensions: false });
+        Object.assign(dataSource[index], dimensions, { pendingDimensions: opensAnotherImage(target, image) });
 
         const reduced = view.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
         const description = (item) => item?.alt?.trim() ?? "";
@@ -191,39 +218,35 @@ function initializePhotoSwipe(root = document) {
         viewer.on("loadComplete", ({ content }) => {
           const item = dataSource[content.index];
           if (!item?.pendingDimensions || !content.element?.naturalWidth) return;
-          Object.assign(item, {
-            width: content.element.naturalWidth,
-            height: content.element.naturalHeight,
-            pendingDimensions: false,
-          });
-          view.requestAnimationFrame(() => {
+          const { naturalWidth: width, naturalHeight: height } = content.element;
+          const changed = width !== item.width || height !== item.height;
+          Object.assign(item, { width, height, pendingDimensions: false });
+          if (!changed) return;
+          const refresh = () => {
             if (!viewer.isDestroying) viewer.refreshSlideContent(content.index);
-          });
+          };
+          // Refreshing the slide would cut its opening animation short.
+          if (viewer.opener.isOpen) view.requestAnimationFrame(refresh);
+          else viewer.on("openingAnimationEnd", refresh);
         });
 
         viewer.on("destroy", () => {
           if (carousel) carousel.removeEventListener("slide.bs.carousel", stopSlide);
-          const restoreFocus = () => view.requestAnimationFrame(() => {
+          // Bring the opened image's slide back into view. Bootstrap 6
+          // scrolls the carousel and does not report a slide when it is
+          // already on that slide or looping, so nothing waits for it.
+          const slide = target.closest(".carousel-item");
+          if (carouselInstance && slide && !slide.classList.contains("active")) carouselInstance.to(index);
+          if (resumeCarousel) carouselInstance?.cycle();
+          view.requestAnimationFrame(() => {
             target.focus({ preventScroll: true });
             busy = false;
           });
-          const slide = target.closest(".carousel-item");
-
-          if (carousel && carouselInstance && slide && !slide.classList.contains("active")) {
-            carousel.addEventListener("slid.bs.carousel", () => {
-              if (resumeCarousel) carouselInstance.cycle();
-              restoreFocus();
-            }, { once: true });
-            carouselInstance.to(index);
-          } else {
-            if (resumeCarousel) carouselInstance?.cycle();
-            restoreFocus();
-          }
         });
 
         viewer.init();
         viewer.element.setAttribute("aria-modal", "true");
-        viewer.element.setAttribute("aria-label", text.label);
+        viewer.element.setAttribute("aria-label", label);
       } catch (error) {
         release();
         console.warn("Unable to open PhotoSwipe; opening the original image", error);
